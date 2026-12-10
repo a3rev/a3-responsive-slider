@@ -2,7 +2,7 @@
 Contributors: a3rev, mrnugyencongtuan, a3rev Software
 Tags: responsive slider, wordpress image slider, responsive image slider, image gallery
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Stable tag: 2.3.7
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -167,6 +167,7 @@ The manual installation method involves down loading our plugin and uploading it
 
 = 2.3.7 - 2026/12/10 =
 * Fix - WordPress 7.2: the a3 menu icon in the admin sidebar now lines up with its label instead of sitting too high
+* Tweak - Tested for compatibility with WordPress 7.2
 
 = 2.3.6 - 2026/06/30 =
 * Security - This release patches several security vulnerabilities

@@ -6,7 +6,7 @@ Version: 2.3.7
 Author: a3rev Software
 Author URI: https://a3rev.com/
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Text Domain: a3-responsive-slider
 Domain Path: /languages
 License: GPLv2 or later
