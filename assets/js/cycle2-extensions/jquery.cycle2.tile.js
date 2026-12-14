@@ -13,12 +13,12 @@ $.fn.cycle.transitions.tileBlind = {
         });
         opts.container.css('overflow', 'hidden');
         // set defaults
-        opts.tileDelay = opts.tileDelay || opts.fx == 'tileSlide' ? 100 : 125;
+        opts.tileDelay = opts.tileDelay || ( opts.fx == 'tileSlide' ? 100 : 125 );
         opts.tileCount = opts.tileCount || 7;
         opts.tileVertical = opts.tileVertical !== false;
 
         if (!opts.container.data('cycleTileInitialized')) {
-            opts.container.on('cycle-destroyed', $.proxy(this.onDestroy, opts.API));
+            opts.container.on('cycle-destroyed', this.onDestroy.bind( opts.API ));
             opts.container.data('cycleTileInitialized', true);
         }
     },
@@ -32,17 +32,20 @@ $.fn.cycle.transitions.tileBlind = {
             num = opts.tileCount,
             vert = opts.tileVertical,
             height = opts.container.height(),
-            width = opts.container.width();
+            width = opts.container.width(),
+            // the tiles are cut from the current slide, which can be smaller or larger than the slider
+            slideHeight = $curr.height() || height,
+            slideWidth = $curr.width() || width;
 
         if ( vert ) {
-            tileWidth = Math.floor(width / num);
-            lastTileWidth = width - (tileWidth * (num - 1));
-            tileHeight = lastTileHeight = height;
+            tileWidth = Math.floor(slideWidth / num);
+            lastTileWidth = slideWidth - (tileWidth * (num - 1));
+            tileHeight = lastTileHeight = slideHeight;
         }
         else {
-            tileWidth = lastTileWidth = width;
-            tileHeight = Math.floor(height / num);
-            lastTileHeight = height - (tileHeight * (num - 1));
+            tileWidth = lastTileWidth = slideWidth;
+            tileHeight = Math.floor(slideHeight / num);
+            lastTileHeight = slideHeight - (tileHeight * (num - 1));
         }
 
         // opts.speed = opts.speed / 2;

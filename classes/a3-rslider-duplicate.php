@@ -24,6 +24,8 @@ class Duplicate
 		if ( function_exists( 'duplicate_post_plugin_activation' ) ) return $actions;
 				
 		if ( $post->post_type != 'a3_slider' ) return $actions;
+
+		if ( ! current_user_can( 'edit_post', $post->ID ) ) return $actions;
 		
 		$actions['duplicate'] = '<a href="' . wp_nonce_url( admin_url( 'admin.php?action=duplicate_a3_slider&amp;post=' . $post->ID ), 'a3-duplicate-slider_' . $post->ID ) . '" title="' . __( "Make a duplicate from this slider", 'a3-responsive-slider' )
 			. '" rel="permalink">' .  __( "Duplicate", 'a3-responsive-slider' ) . '</a>';
@@ -63,7 +65,10 @@ class Duplicate
 	
 		// Copy the page and insert it
 		if ( isset( $post ) && $post != null ) {
-			$new_id = self::create_duplicate_from_item( $post );
+			if ( 'a3_slider' !== $post->post_type || ! current_user_can( 'edit_post', $post->ID ) ) {
+				wp_die( -1, 403 );
+			}
+			$new_id = self::create_duplicate_from_item( $post, 0, current_user_can( 'publish_posts' ) ? 'publish' : 'draft' );
 	
 			// If you have written a plugin which uses non-WP database tables to save
 			// information about a page you can hook this action to dupe that data.

@@ -27,8 +27,8 @@ class Hook_Filter
 		// For Desktop
 		wp_register_script( 'a3-cycle2-flip-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.flip'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), '2.1.6' );
 		wp_register_script( 'a3-cycle2-scrollVert-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.scrollVert'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), '2.1.6' );
-		wp_register_script( 'a3-cycle2-shuffle-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.shuffle'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), '2.1.6' );
-		wp_register_script( 'a3-cycle2-tile-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.tile'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), '2.1.6' );
+		wp_register_script( 'a3-cycle2-shuffle-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.shuffle'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), A3_RESPONSIVE_SLIDER_VERSION );
+		wp_register_script( 'a3-cycle2-tile-script', A3_RESPONSIVE_SLIDER_EXTENSION_JS_URL . '/jquery.cycle2.tile'. $suffix .'.js', array( 'jquery', 'a3-cycle2-script' ), A3_RESPONSIVE_SLIDER_VERSION );
 
 		wp_register_script( 'a3-rslider-frontend', A3_RESPONSIVE_SLIDER_JS_URL . '/a3-rslider-frontend.js', array( 'jquery', 'a3-cycle2-script' ), A3_RESPONSIVE_SLIDER_VERSION );
 

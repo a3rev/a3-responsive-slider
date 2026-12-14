@@ -39,6 +39,16 @@ $(function(){
 
 	a3_RSlider_Frontend.clickPauseResumEvent();
 
+	$(document).on( 'click', '.a3-rslider-image-url', function() {
+		var link = $(this).attr( 'data-a3-rslider-link' );
+		if ( ! link ) return;
+		if ( '_blank' === $(this).attr( 'data-a3-rslider-target' ) ) {
+			window.open( link, '_blank' );
+		} else {
+			window.location = link;
+		}
+	});
+
 	//a3_RSlider_Frontend.setHeightProportional();
 	$( window ).on('resize', function() {
 		//a3_RSlider_Frontend.setHeightProportional();
