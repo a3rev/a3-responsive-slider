@@ -1,2673 +1,2722 @@
+# Copyright (C) 2026 a3rev Software
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: A3 Responsive Slider\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-11-02 18:10+0700\n"
-"PO-Revision-Date: 2016-11-02 18:10+0700\n"
-"Last-Translator: Nguyen Cong Tuan <mr.nguyencongtuan@gmail.com>\n"
-"Language-Team: a3rev\n"
-"Language: en\n"
+"Project-Id-Version: a3 Responsive Slider 2.3.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/a3-responsive-slider\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-KeywordsList: __;_e\n"
-"X-Poedit-Basepath: ../\n"
-"X-Generator: Poedit 1.6.4\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-SearchPath-0: .\n"
+"POT-Creation-Date: 2026-12-14T05:04:31+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: a3-responsive-slider\n"
 
-#: admin/admin-interface.php:178
+#. Plugin Name of the plugin
+#: a3_responsive_slider.php
+#: widgets/class-rslider-widgets.php:25
+msgid "a3 Responsive Slider"
+msgstr ""
+
+#. Description of the plugin
+#: a3_responsive_slider.php
+msgid "Create unlimited robust and flexible responsive image sliders. Insert them by shortcode from the text editor on any post, custom post type or page or add widget. Auto Mobile touch swipe and a fully customizable skin."
+msgstr ""
+
+#. Author of the plugin
+#: a3_responsive_slider.php
+msgid "a3rev Software"
+msgstr ""
+
+#. Author URI of the plugin
+#: a3_responsive_slider.php
+msgid "https://a3rev.com/"
+msgstr ""
+
+#: admin/admin-interface.php:206
 msgid "Great! You have the latest version installed."
 msgstr ""
 
-#: admin/admin-interface.php:243
+#: admin/admin-interface.php:313
 msgid "Settings successfully saved."
 msgstr ""
 
-#: admin/admin-interface.php:251
+#: admin/admin-interface.php:321
 msgid "Error: Settings can not save."
 msgstr ""
 
-#: admin/admin-interface.php:259
+#: admin/admin-interface.php:329
 msgid "Settings successfully reseted."
 msgstr ""
 
-#: admin/admin-interface.php:280
+#: admin/admin-interface.php:351
 msgid "Thin"
 msgstr ""
 
-#: admin/admin-interface.php:281
+#: admin/admin-interface.php:352
 msgid "Thin/Italic"
 msgstr ""
 
-#: admin/admin-interface.php:282
+#: admin/admin-interface.php:353
 msgid "Normal"
 msgstr ""
 
-#: admin/admin-interface.php:283
+#: admin/admin-interface.php:354
 msgid "Italic"
 msgstr ""
 
-#: admin/admin-interface.php:284
+#: admin/admin-interface.php:355
 msgid "Bold"
 msgstr ""
 
-#: admin/admin-interface.php:285
+#: admin/admin-interface.php:356
 msgid "Bold/Italic"
 msgstr ""
 
-#: admin/admin-interface.php:295
+#: admin/admin-interface.php:366
 msgid "Solid"
 msgstr ""
 
-#: admin/admin-interface.php:296
+#: admin/admin-interface.php:367
 msgid "Double"
 msgstr ""
 
-#: admin/admin-interface.php:297
+#: admin/admin-interface.php:368
 msgid "Dashed"
 msgstr ""
 
-#: admin/admin-interface.php:298
+#: admin/admin-interface.php:369
 msgid "Dotted"
 msgstr ""
 
-#: admin/admin-interface.php:299
+#: admin/admin-interface.php:370
 msgid "Groove"
 msgstr ""
 
-#: admin/admin-interface.php:300
+#: admin/admin-interface.php:371
 msgid "Ridge"
 msgstr ""
 
-#: admin/admin-interface.php:301
+#: admin/admin-interface.php:372
 msgid "Inset"
 msgstr ""
 
-#: admin/admin-interface.php:302
+#: admin/admin-interface.php:373
 msgid "Outset"
 msgstr ""
 
-#: admin/admin-interface.php:1626 admin/admin-interface.php:1870
-#: admin/admin-interface.php:1970 admin/admin-interface.php:2139
-#: admin/admin-interface.php:2229 admin/admin-interface.php:2258
-#: admin/classes/a3-rslider-edit.php:264 admin/classes/a3-rslider-edit.php:342
-#: admin/classes/a3-rslider-edit.php:358 admin/classes/a3-rslider-edit.php:849
-#: admin/settings/template-1/caption-settings.php:193
-#: admin/settings/template-1/control-settings.php:193
-#: admin/settings/template-1/control-settings.php:211
-#: admin/settings/template-1/control-settings.php:217
-#: admin/settings/template-1/control-settings.php:279
-#: admin/settings/template-1/control-settings.php:285
-#: admin/settings/template-1/global-settings.php:221
-#: admin/settings/template-1/pager-settings.php:193
-#: admin/settings/template-1/pager-settings.php:211
-#: admin/settings/template-1/pager-settings.php:217
-#: admin/settings/template-1/title-settings.php:193
-#: admin/settings/template-2/caption-settings.php:208
-#: admin/settings/template-2/control-settings.php:208
-#: admin/settings/template-2/control-settings.php:226
-#: admin/settings/template-2/control-settings.php:232
-#: admin/settings/template-2/control-settings.php:294
-#: admin/settings/template-2/control-settings.php:300
-#: admin/settings/template-2/global-settings.php:215
-#: admin/settings/template-2/global-settings.php:232
-#: admin/settings/template-2/pager-settings.php:208
-#: admin/settings/template-2/pager-settings.php:226
-#: admin/settings/template-2/pager-settings.php:232
-#: admin/settings/template-2/title-settings.php:208
-#: admin/settings/template-card/caption-settings.php:208
-#: admin/settings/template-card/control-settings.php:208
-#: admin/settings/template-card/control-settings.php:226
-#: admin/settings/template-card/control-settings.php:232
-#: admin/settings/template-card/control-settings.php:294
-#: admin/settings/template-card/control-settings.php:300
-#: admin/settings/template-card/global-settings.php:207
-#: admin/settings/template-card/global-settings.php:224
-#: admin/settings/template-card/pager-settings.php:208
-#: admin/settings/template-card/pager-settings.php:226
-#: admin/settings/template-card/pager-settings.php:232
-#: admin/settings/template-card/title-settings.php:208
-#: admin/settings/template-mobile/caption-settings.php:208
-#: admin/settings/template-mobile/pager-settings.php:208
-#: admin/settings/template-mobile/title-settings.php:208
-#: admin/settings/template-widget/caption-settings.php:208
-#: admin/settings/template-widget/control-settings.php:208
-#: admin/settings/template-widget/control-settings.php:226
-#: admin/settings/template-widget/control-settings.php:232
-#: admin/settings/template-widget/control-settings.php:294
-#: admin/settings/template-widget/control-settings.php:300
-#: admin/settings/template-widget/global-settings.php:209
-#: admin/settings/template-widget/pager-settings.php:208
-#: admin/settings/template-widget/pager-settings.php:226
-#: admin/settings/template-widget/pager-settings.php:232
-#: admin/settings/template-widget/title-settings.php:208
+#: admin/admin-interface.php:1924
+#: admin/admin-interface.php:1992
+#: admin/admin-interface.php:2261
+#: admin/admin-interface.php:2359
+#: admin/admin-interface.php:2539
+#: admin/admin-interface.php:2629
+#: admin/admin-interface.php:2658
+#: admin/admin-interface.php:3294
+#: admin/classes/a3-rslider-edit.php:283
+#: admin/classes/a3-rslider-edit.php:325
+#: admin/classes/a3-rslider-edit.php:403
+#: admin/classes/a3-rslider-edit.php:894
+#: admin/settings/template-1/caption-settings.php:198
+#: admin/settings/template-1/control-settings.php:198
+#: admin/settings/template-1/control-settings.php:216
+#: admin/settings/template-1/control-settings.php:222
+#: admin/settings/template-1/control-settings.php:284
+#: admin/settings/template-1/control-settings.php:290
+#: admin/settings/template-1/global-settings.php:223
+#: admin/settings/template-1/pager-settings.php:198
+#: admin/settings/template-1/pager-settings.php:216
+#: admin/settings/template-1/pager-settings.php:222
+#: admin/settings/template-1/title-settings.php:198
+#: admin/settings/template-2/caption-settings.php:212
+#: admin/settings/template-2/control-settings.php:212
+#: admin/settings/template-2/control-settings.php:230
+#: admin/settings/template-2/control-settings.php:236
+#: admin/settings/template-2/control-settings.php:298
+#: admin/settings/template-2/control-settings.php:304
+#: admin/settings/template-2/global-settings.php:219
+#: admin/settings/template-2/global-settings.php:236
+#: admin/settings/template-2/pager-settings.php:212
+#: admin/settings/template-2/pager-settings.php:230
+#: admin/settings/template-2/pager-settings.php:236
+#: admin/settings/template-2/title-settings.php:212
+#: admin/settings/template-card/caption-settings.php:212
+#: admin/settings/template-card/control-settings.php:212
+#: admin/settings/template-card/control-settings.php:230
+#: admin/settings/template-card/control-settings.php:236
+#: admin/settings/template-card/control-settings.php:298
+#: admin/settings/template-card/control-settings.php:304
+#: admin/settings/template-card/global-settings.php:211
+#: admin/settings/template-card/global-settings.php:228
+#: admin/settings/template-card/pager-settings.php:212
+#: admin/settings/template-card/pager-settings.php:230
+#: admin/settings/template-card/pager-settings.php:236
+#: admin/settings/template-card/title-settings.php:212
+#: admin/settings/template-mobile/caption-settings.php:212
+#: admin/settings/template-mobile/pager-settings.php:212
+#: admin/settings/template-mobile/title-settings.php:212
+#: admin/settings/template-widget/caption-settings.php:212
+#: admin/settings/template-widget/control-settings.php:212
+#: admin/settings/template-widget/control-settings.php:230
+#: admin/settings/template-widget/control-settings.php:236
+#: admin/settings/template-widget/control-settings.php:298
+#: admin/settings/template-widget/control-settings.php:304
+#: admin/settings/template-widget/global-settings.php:213
+#: admin/settings/template-widget/pager-settings.php:212
+#: admin/settings/template-widget/pager-settings.php:230
+#: admin/settings/template-widget/pager-settings.php:236
+#: admin/settings/template-widget/title-settings.php:212
 msgid "ON"
 msgstr ""
 
-#: admin/admin-interface.php:1627 admin/admin-interface.php:1871
-#: admin/admin-interface.php:1971 admin/admin-interface.php:2140
-#: admin/admin-interface.php:2230 admin/admin-interface.php:2259
-#: admin/classes/a3-rslider-edit.php:265 admin/classes/a3-rslider-edit.php:343
-#: admin/classes/a3-rslider-edit.php:359 admin/classes/a3-rslider-edit.php:850
-#: admin/settings/template-1/caption-settings.php:194
-#: admin/settings/template-1/control-settings.php:194
-#: admin/settings/template-1/control-settings.php:212
-#: admin/settings/template-1/control-settings.php:218
-#: admin/settings/template-1/control-settings.php:280
-#: admin/settings/template-1/control-settings.php:286
-#: admin/settings/template-1/global-settings.php:222
-#: admin/settings/template-1/pager-settings.php:194
-#: admin/settings/template-1/pager-settings.php:212
-#: admin/settings/template-1/pager-settings.php:218
-#: admin/settings/template-1/title-settings.php:194
-#: admin/settings/template-2/caption-settings.php:209
-#: admin/settings/template-2/control-settings.php:209
-#: admin/settings/template-2/control-settings.php:227
-#: admin/settings/template-2/control-settings.php:233
-#: admin/settings/template-2/control-settings.php:295
-#: admin/settings/template-2/control-settings.php:301
-#: admin/settings/template-2/global-settings.php:216
-#: admin/settings/template-2/global-settings.php:233
-#: admin/settings/template-2/pager-settings.php:209
-#: admin/settings/template-2/pager-settings.php:227
-#: admin/settings/template-2/pager-settings.php:233
-#: admin/settings/template-2/title-settings.php:209
-#: admin/settings/template-card/caption-settings.php:209
-#: admin/settings/template-card/control-settings.php:209
-#: admin/settings/template-card/control-settings.php:227
-#: admin/settings/template-card/control-settings.php:233
-#: admin/settings/template-card/control-settings.php:295
-#: admin/settings/template-card/control-settings.php:301
-#: admin/settings/template-card/global-settings.php:208
-#: admin/settings/template-card/global-settings.php:225
-#: admin/settings/template-card/pager-settings.php:209
-#: admin/settings/template-card/pager-settings.php:227
-#: admin/settings/template-card/pager-settings.php:233
-#: admin/settings/template-card/title-settings.php:209
-#: admin/settings/template-mobile/caption-settings.php:209
-#: admin/settings/template-mobile/pager-settings.php:209
-#: admin/settings/template-mobile/title-settings.php:209
-#: admin/settings/template-widget/caption-settings.php:209
-#: admin/settings/template-widget/control-settings.php:209
-#: admin/settings/template-widget/control-settings.php:227
-#: admin/settings/template-widget/control-settings.php:233
-#: admin/settings/template-widget/control-settings.php:295
-#: admin/settings/template-widget/control-settings.php:301
-#: admin/settings/template-widget/global-settings.php:210
-#: admin/settings/template-widget/pager-settings.php:209
-#: admin/settings/template-widget/pager-settings.php:227
-#: admin/settings/template-widget/pager-settings.php:233
-#: admin/settings/template-widget/title-settings.php:209
+#: admin/admin-interface.php:1925
+#: admin/admin-interface.php:1993
+#: admin/admin-interface.php:2262
+#: admin/admin-interface.php:2360
+#: admin/admin-interface.php:2540
+#: admin/admin-interface.php:2630
+#: admin/admin-interface.php:2659
+#: admin/admin-interface.php:3295
+#: admin/classes/a3-rslider-edit.php:284
+#: admin/classes/a3-rslider-edit.php:326
+#: admin/classes/a3-rslider-edit.php:404
+#: admin/classes/a3-rslider-edit.php:895
+#: admin/settings/template-1/caption-settings.php:199
+#: admin/settings/template-1/control-settings.php:199
+#: admin/settings/template-1/control-settings.php:217
+#: admin/settings/template-1/control-settings.php:223
+#: admin/settings/template-1/control-settings.php:285
+#: admin/settings/template-1/control-settings.php:291
+#: admin/settings/template-1/global-settings.php:224
+#: admin/settings/template-1/pager-settings.php:199
+#: admin/settings/template-1/pager-settings.php:217
+#: admin/settings/template-1/pager-settings.php:223
+#: admin/settings/template-1/title-settings.php:199
+#: admin/settings/template-2/caption-settings.php:213
+#: admin/settings/template-2/control-settings.php:213
+#: admin/settings/template-2/control-settings.php:231
+#: admin/settings/template-2/control-settings.php:237
+#: admin/settings/template-2/control-settings.php:299
+#: admin/settings/template-2/control-settings.php:305
+#: admin/settings/template-2/global-settings.php:220
+#: admin/settings/template-2/global-settings.php:237
+#: admin/settings/template-2/pager-settings.php:213
+#: admin/settings/template-2/pager-settings.php:231
+#: admin/settings/template-2/pager-settings.php:237
+#: admin/settings/template-2/title-settings.php:213
+#: admin/settings/template-card/caption-settings.php:213
+#: admin/settings/template-card/control-settings.php:213
+#: admin/settings/template-card/control-settings.php:231
+#: admin/settings/template-card/control-settings.php:237
+#: admin/settings/template-card/control-settings.php:299
+#: admin/settings/template-card/control-settings.php:305
+#: admin/settings/template-card/global-settings.php:212
+#: admin/settings/template-card/global-settings.php:229
+#: admin/settings/template-card/pager-settings.php:213
+#: admin/settings/template-card/pager-settings.php:231
+#: admin/settings/template-card/pager-settings.php:237
+#: admin/settings/template-card/title-settings.php:213
+#: admin/settings/template-mobile/caption-settings.php:213
+#: admin/settings/template-mobile/pager-settings.php:213
+#: admin/settings/template-mobile/title-settings.php:213
+#: admin/settings/template-widget/caption-settings.php:213
+#: admin/settings/template-widget/control-settings.php:213
+#: admin/settings/template-widget/control-settings.php:231
+#: admin/settings/template-widget/control-settings.php:237
+#: admin/settings/template-widget/control-settings.php:299
+#: admin/settings/template-widget/control-settings.php:305
+#: admin/settings/template-widget/global-settings.php:214
+#: admin/settings/template-widget/pager-settings.php:213
+#: admin/settings/template-widget/pager-settings.php:231
+#: admin/settings/template-widget/pager-settings.php:237
+#: admin/settings/template-widget/title-settings.php:213
 msgid "OFF"
 msgstr ""
 
-#: admin/admin-interface.php:1632
+#: admin/admin-interface.php:1930
 msgid "Google Fonts API"
 msgstr ""
 
-#: admin/admin-interface.php:1644
-msgid ""
-"ON to connect to Google Fonts API and have auto font updates direct from "
-"Google."
+#: admin/admin-interface.php:1942
+msgid "ON to connect to Google Fonts API and have auto font updates direct from Google."
 msgstr ""
 
-#: admin/admin-interface.php:1648
+#: admin/admin-interface.php:1998
+msgid "Google Maps API"
+msgstr ""
+
+#: admin/admin-interface.php:2010
+msgid "Switch ON to connect to Google Maps API"
+msgstr ""
+
+#: admin/admin-interface.php:2061
+msgid "Sorry, this feature just for Network Admin."
+msgstr ""
+
+#: admin/admin-interface.php:2066
 #, php-format
-msgid ""
-"Enter your existing Google Fonts API Key below. Don't have a key? Visit <a "
-"href='%s' target='_blank'>Google Developer API</a> to create a key"
+msgid "You need to install and activate the <a title=\"\" href=\"%s\" target=\"_parent\">a3rev Dashboard plugin</a> for manage version and get auto upgrade to latest version."
 msgstr ""
 
-#: admin/admin-interface.php:1665
-msgid "Google Fonts API Key"
+#: admin/admin-interface.php:2068
+#, php-format
+msgid "You need to activate the <a title=\"\" href=\"%s\" target=\"_parent\">a3rev Dashboard plugin</a> for manage version and get auto upgrade to latest version."
 msgstr ""
 
-#: admin/admin-interface.php:1668
-msgid "Your Google API Key is valid and automatic font updates are enabled."
+#: admin/admin-interface.php:2070
+#, php-format
+msgid "You need to go to <a title=\"\" href=\"%s\">a3 Dashboard Main page</a> for login before check for Update. Use your account creds on <a href=\"https://a3rev.com\" target=\"_parent\">a3rev.com</a> to login."
 msgstr ""
 
-#: admin/admin-interface.php:1669
-msgid "Please enter a valid Google API Key."
+#: admin/admin-interface.php:2073
+#, php-format
+msgid "Go to <a href=\"%s\">a3 Dashboard Main page</a> and hit on <strong>CHECK NOW</strong> button to manual check for Update."
 msgstr ""
 
-#: admin/admin-interface.php:1688
-msgid "Check New Version"
-msgstr ""
-
-#: admin/admin-interface.php:1699
-msgid "Check Now"
-msgstr ""
-
-#: admin/admin-interface.php:1876
+#: admin/admin-interface.php:2267
 msgid "Open Box Display"
 msgstr ""
 
-#: admin/admin-interface.php:1889
-msgid ""
-"ON and each admin panel setting box OPEN | CLOSED position are saved each "
-"time changes are SAVED."
+#: admin/admin-interface.php:2280
+msgid "ON and each admin panel setting box OPEN | CLOSED position are saved each time changes are SAVED."
 msgstr ""
 
-#: admin/admin-interface.php:2294
-#: admin/settings/template-1/dimensions-settings.php:207
-#: admin/settings/template-2/dimensions-settings.php:222
-#: admin/settings/template-card/dimensions-settings.php:222
+#: admin/admin-interface.php:2693
+#: admin/settings/template-1/dimensions-settings.php:212
+#: admin/settings/template-2/dimensions-settings.php:226
+#: admin/settings/template-card/dimensions-settings.php:226
 msgid "Width"
 msgstr ""
 
-#: admin/admin-interface.php:2296
-#: admin/settings/template-1/dimensions-settings.php:212
-#: admin/settings/template-1/dimensions-settings.php:249
-#: admin/settings/template-2/dimensions-settings.php:227
-#: admin/settings/template-2/dimensions-settings.php:264
-#: admin/settings/template-card/dimensions-settings.php:227
-#: admin/settings/template-card/dimensions-settings.php:264
-#: admin/settings/template-widget/dimensions-settings.php:216
+#: admin/admin-interface.php:2695
+#: admin/settings/template-1/dimensions-settings.php:217
+#: admin/settings/template-1/dimensions-settings.php:254
+#: admin/settings/template-2/dimensions-settings.php:231
+#: admin/settings/template-2/dimensions-settings.php:268
+#: admin/settings/template-card/dimensions-settings.php:231
+#: admin/settings/template-card/dimensions-settings.php:268
+#: admin/settings/template-widget/dimensions-settings.php:220
 msgid "Height"
 msgstr ""
 
-#: admin/admin-interface.php:2298
+#: admin/admin-interface.php:2697
 msgid "Hard Crop"
 msgstr ""
 
-#: admin/admin-interface.php:2391
+#: admin/admin-interface.php:2789
 msgid "-- Default Fonts --"
 msgstr ""
 
-#: admin/admin-interface.php:2402
+#: admin/admin-interface.php:2800
 msgid "-- Google Fonts --"
 msgstr ""
 
-#: admin/admin-interface.php:2443
+#: admin/admin-interface.php:2841
 msgid "Preview your customized typography settings"
 msgstr ""
 
-#: admin/admin-interface.php:2552 admin/admin-interface.php:2786
+#: admin/admin-interface.php:2949
+#: admin/admin-interface.php:3181
 msgid "Preview your customized border settings"
 msgstr ""
 
-#: admin/admin-interface.php:2553 admin/admin-interface.php:2720
+#: admin/admin-interface.php:2950
+#: admin/admin-interface.php:3115
 msgid "0px = No Border"
 msgstr ""
 
-#: admin/admin-interface.php:2561 admin/admin-interface.php:2777
+#: admin/admin-interface.php:2958
+#: admin/admin-interface.php:3172
 msgid "Rounded"
 msgstr ""
 
-#: admin/admin-interface.php:2562 admin/admin-interface.php:2778
+#: admin/admin-interface.php:2959
+#: admin/admin-interface.php:3173
 msgid "Square"
 msgstr ""
 
-#: admin/admin-interface.php:2572 admin/admin-interface.php:2791
+#: admin/admin-interface.php:2969
+#: admin/admin-interface.php:3186
 msgid "Top Left Corner"
 msgstr ""
 
-#: admin/admin-interface.php:2592 admin/admin-interface.php:2811
+#: admin/admin-interface.php:2989
+#: admin/admin-interface.php:3206
 msgid "Top Right Corner"
 msgstr ""
 
-#: admin/admin-interface.php:2612 admin/admin-interface.php:2831
+#: admin/admin-interface.php:3009
+#: admin/admin-interface.php:3226
 msgid "Bottom Right Corner"
 msgstr ""
 
-#: admin/admin-interface.php:2632 admin/admin-interface.php:2851
+#: admin/admin-interface.php:3029
+#: admin/admin-interface.php:3246
 msgid "Bottom Left Corner"
 msgstr ""
 
-#: admin/admin-interface.php:2719
+#: admin/admin-interface.php:3114
 msgid "Preview your customized border styles settings"
 msgstr ""
 
-#: admin/admin-interface.php:2901
-msgid "YES"
-msgstr ""
-
-#: admin/admin-interface.php:2902
-msgid "NO"
-msgstr ""
-
-#: admin/admin-interface.php:2917
+#: admin/admin-interface.php:3310
 msgid "Horizontal Shadow"
 msgstr ""
 
-#: admin/admin-interface.php:2935
+#: admin/admin-interface.php:3328
 msgid "Vertical Shadow"
 msgstr ""
 
-#: admin/admin-interface.php:2953
+#: admin/admin-interface.php:3346
 msgid "Blur Distance"
 msgstr ""
 
-#: admin/admin-interface.php:2971
+#: admin/admin-interface.php:3364
 msgid "Spread Size"
 msgstr ""
 
-#: admin/admin-interface.php:2989
+#: admin/admin-interface.php:3382
 msgid "INNER"
 msgstr ""
 
-#: admin/admin-interface.php:2990
+#: admin/admin-interface.php:3383
 msgid "OUTER"
 msgstr ""
 
-#: admin/admin-interface.php:3008
+#: admin/admin-interface.php:3401
 msgid "Preview your customized box shadow settings"
 msgstr ""
 
-#: admin/admin-interface.php:3276
+#: admin/admin-interface.php:3704
 msgid "Save changes"
 msgstr ""
 
-#: admin/admin-interface.php:3277
+#: admin/admin-interface.php:3705
 msgid "Reset Settings"
 msgstr ""
 
-#: admin/admin-pages/admin-slider-skins-page.php:65
-#: admin/admin-pages/admin-slider-skins-page.php:66
+#: admin/admin-pages/admin-slider-skins-page.php:74
+#: admin/admin-pages/admin-slider-skins-page.php:75
 msgid "Slider Skins"
 msgstr ""
 
-#: admin/admin-ui.php:109 admin/admin-ui.php:112
+#: admin/admin-ui.php:228
+#: admin/admin-ui.php:231
 msgid "Premium Version Enhanced Features"
 msgstr ""
 
-#: admin/admin-ui.php:113
+#: admin/admin-ui.php:232
 msgid "a3 Responsi Slider Premium"
 msgstr ""
 
-#: admin/admin-ui.php:114
-msgid ""
-"Quick Video showing the main (not all) enhanced features that are built into "
-"the a3 Responsi Slider Premium version"
+#: admin/admin-ui.php:233
+msgid "Quick Video showing the main (not all) enhanced features that are built into the a3 Responsi Slider Premium version"
 msgstr ""
 
-#: admin/admin-ui.php:115
+#: admin/admin-ui.php:234
 msgid "Developer Support and Premium Features"
 msgstr ""
 
-#: admin/admin-ui.php:116
-msgid ""
-"Limited Time Offer. Purchase the Premium Version Lifetime License. That is a "
-"Lifetime of maintenance updates, feature upgrades and developer support for "
-"a once only fee. Offer ending soon."
+#: admin/admin-ui.php:235
+msgid "Limited Time Offer. Purchase the Premium Version Lifetime License. That is a Lifetime of maintenance updates, feature upgrades and developer support for a once only fee. Offer ending soon."
 msgstr ""
 
-#: admin/admin-ui.php:117
+#: admin/admin-ui.php:236
 msgid "Get Premium Features and Support"
 msgstr ""
 
-#: admin/admin-ui.php:265
+#: admin/admin-ui.php:384
 #, php-format
-msgid ""
-"Advanced Settings - Upgrade to the <a href=\"%s\" target=\"_blank\">%s "
-"License</a> to activate these settings."
+msgid "Advanced Settings - Upgrade to the <a href=\"%s\" target=\"_blank\">%s License</a> to activate these settings."
 msgstr ""
 
-#: admin/admin-ui.php:268
+#: admin/admin-ui.php:387
 msgid "Pro Version"
 msgstr ""
 
-#: admin/admin-ui.php:318 admin/admin-ui.php:337
+#: admin/admin-ui.php:437
+#: admin/admin-ui.php:456
 msgid "You should check now to see if have any new version is available"
 msgstr ""
 
-#: admin/admin-ui.php:320
+#: admin/admin-ui.php:439
 #, php-format
-msgid ""
-"Connection Failure! Please try again. If this issue persists please create a "
-"support request on the plugin <a href=\"%s\" target=\"_blank\">a3rev support "
-"forum</a>."
+msgid "Connection Failure! Please try again. If this issue persists please create a support request on the plugin <a href=\"%s\" target=\"_blank\">a3rev support forum</a>."
 msgstr ""
 
-#: admin/admin-ui.php:328
+#: admin/admin-ui.php:447
 #, php-format
-msgid ""
-"There is a new version <span class=\"a3rev-ui-new-plugin-version\">%s</span> "
-"available, <a href=\"%s\" target=\"_blank\">update now</a> or download "
-"direct from <a href=\"%s\" target=\"_blank\">My Account</a> on a3rev.com"
+msgid "There is a new version <span class=\"a3rev-ui-new-plugin-version\">%s</span> available, <a href=\"%s\" target=\"_blank\">update now</a> or download direct from <a href=\"%s\" target=\"_blank\">My Account</a> on a3rev.com"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:107
+#: admin/classes/a3-rslider-edit.php:131
 msgid "Slider name must not empty"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:110
+#: admin/classes/a3-rslider-edit.php:134
 msgid "Slider Successfully updated."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:112
+#: admin/classes/a3-rslider-edit.php:136
 msgid "Slider Successfully created."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:115 classes/a3-rslider-custom-post.php:38
-#: classes/a3-rslider-custom-post.php:39
+#: admin/classes/a3-rslider-edit.php:139
+#: classes/a3-rslider-custom-post.php:44
+#: classes/a3-rslider-custom-post.php:45
 msgid "Add New Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:116
+#: admin/classes/a3-rslider-edit.php:140
 msgid "Create"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:121 classes/a3-rslider-custom-post.php:41
+#: admin/classes/a3-rslider-edit.php:146
+#: classes/a3-rslider-custom-post.php:47
 msgid "Edit Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:123
+#: admin/classes/a3-rslider-edit.php:148
 msgid "Update"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:137 admin/classes/a3-rslider-edit.php:956
+#: admin/classes/a3-rslider-edit.php:166
+#: admin/classes/a3-rslider-edit.php:1001
 msgid "Add Video"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:138 admin/classes/a3-rslider-edit.php:957
+#: admin/classes/a3-rslider-edit.php:167
+#: admin/classes/a3-rslider-edit.php:1002
 msgid "Add Image"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:139 admin/classes/a3-rslider-edit.php:958
-#: classes/a3-rslider-custom-post.php:294
+#: admin/classes/a3-rslider-edit.php:168
+#: admin/classes/a3-rslider-edit.php:1003
+#: classes/a3-rslider-custom-post.php:300
 msgid "Preview"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:139 admin/classes/a3-rslider-edit.php:958
+#: admin/classes/a3-rslider-edit.php:168
+#: admin/classes/a3-rslider-edit.php:1003
 msgid "Preview Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:144
+#: admin/classes/a3-rslider-edit.php:173
 msgid "Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:145 admin/classes/a3-rslider-edit.php:279
+#: admin/classes/a3-rslider-edit.php:174
+#: admin/classes/a3-rslider-edit.php:340
 msgid "Transition Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:146
+#: admin/classes/a3-rslider-edit.php:175
 msgid "Shuffle Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:147
+#: admin/classes/a3-rslider-edit.php:176
 msgid "Tile Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:149
+#: admin/classes/a3-rslider-edit.php:178
 msgid "Embed"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:157
+#: admin/classes/a3-rslider-edit.php:186
 msgid "Slider Name"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:171
+#: admin/classes/a3-rslider-edit.php:200
 msgid "Slider Skin"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:178
+#: admin/classes/a3-rslider-edit.php:207
 #, php-format
 msgid ""
 "This Lite Version of the plugin has 1 skin available. Try \n"
-"the <a href=\"%s\" target=\"_blank\">Pro Version Free Trail</a> to activate "
-"2nd Slider Skin, Card Skin, Widget Skin and Touch Mobile Skin."
+"the <a href=\"%s\" target=\"_blank\">Pro Version Free Trail</a> to activate 2nd Slider Skin, Card Skin, Widget Skin and Touch Mobile Skin."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:184
+#: admin/classes/a3-rslider-edit.php:213
 msgid "Select Template"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:208
+#: admin/classes/a3-rslider-edit.php:237
 msgid "Assign to Folders"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:214
+#: admin/classes/a3-rslider-edit.php:243
 msgid "Select Folders"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:251
-#, php-format
-msgid ""
-"Show Youtube Videos in Slider is an advanced feature Activated in the Pro "
-"Version. <a href=\"%s\" target=\"_blank\">Trial the Pro Version</a> for Fee "
-"to see if this is a feature you want."
+#: admin/classes/a3-rslider-edit.php:276
+msgid "Progressive"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:253
+#: admin/classes/a3-rslider-edit.php:288
+msgid "ON to apply Progressive loading for reduce the bandwidth required by your slideshow. <strong>Notice!</strong> this feature will be disabled Pager of slideshow on Desktop."
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:293
+msgid "Z-Index"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:303
+msgid "By default, the slider allows the browser to set the slides z-index value. If you see an overlapping issue with the slider, you can manually set the slider z-index value here to resolve that."
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:312
+#, php-format
+msgid "Show Youtube Videos in Slider is an advanced feature Activated in the Pro Version. <a href=\"%s\" target=\"_blank\">Trial the Pro Version</a> for Fee to see if this is a feature you want."
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:314
 msgid "Videos in Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:257
+#: admin/classes/a3-rslider-edit.php:318
 msgid "Youtube Videos"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:286 admin/classes/a3-rslider-edit.php:622
+#: admin/classes/a3-rslider-edit.php:347
+#: admin/classes/a3-rslider-edit.php:667
 msgid "Select Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:304
+#: admin/classes/a3-rslider-edit.php:365
 msgid "Transition Timing"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:305
-msgid ""
-"Videos slider transitions are manual not auto. Be sure to use a Skin that "
-"has Controls activated for manual scroll > Next < Previous."
+#: admin/classes/a3-rslider-edit.php:366
+msgid "Videos slider transitions are manual not auto. Be sure to use a Skin that has Controls activated for manual scroll > Next < Previous."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:308 admin/classes/a3-rslider-edit.php:458
-#: admin/classes/a3-rslider-edit.php:711
+#: admin/classes/a3-rslider-edit.php:369
+#: admin/classes/a3-rslider-edit.php:503
+#: admin/classes/a3-rslider-edit.php:756
 msgid "Transition Effect Speed"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:322 admin/classes/a3-rslider-edit.php:427
-#: admin/classes/a3-rslider-edit.php:447 admin/classes/a3-rslider-edit.php:472
-#: admin/classes/a3-rslider-edit.php:680 admin/classes/a3-rslider-edit.php:700
+#: admin/classes/a3-rslider-edit.php:383
+#: admin/classes/a3-rslider-edit.php:472
+#: admin/classes/a3-rslider-edit.php:492
+#: admin/classes/a3-rslider-edit.php:517
 #: admin/classes/a3-rslider-edit.php:725
+#: admin/classes/a3-rslider-edit.php:745
+#: admin/classes/a3-rslider-edit.php:770
 msgid "second(s)"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:331
+#: admin/classes/a3-rslider-edit.php:392
 msgid "Youtube Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:335
+#: admin/classes/a3-rslider-edit.php:396
 msgid "Youtube Auto Start"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:346
-msgid ""
-"ON to have videos automatically start when they are visible in the slideshow."
+#: admin/classes/a3-rslider-edit.php:407
+msgid "ON to have videos automatically start when they are visible in the slideshow."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:351
-msgid "Youtube Auto Pause"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:362
-msgid ""
-"ON for current slide video to be auto paused when user transition to next "
-"slide."
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:369 admin/classes/a3-rslider-edit.php:599
+#: admin/classes/a3-rslider-edit.php:414
+#: admin/classes/a3-rslider-edit.php:644
 msgid "Image Transition Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:373 admin/classes/a3-rslider-edit.php:603
+#: admin/classes/a3-rslider-edit.php:418
+#: admin/classes/a3-rslider-edit.php:648
 msgid "Effect Type"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:380
+#: admin/classes/a3-rslider-edit.php:425
 msgid "Ken Burns"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:381 admin/classes/a3-rslider-edit.php:615
+#: admin/classes/a3-rslider-edit.php:426
+#: admin/classes/a3-rslider-edit.php:660
 msgid "2D Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:392
+#: admin/classes/a3-rslider-edit.php:437
 msgid "Ken Burns Effect Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:395
+#: admin/classes/a3-rslider-edit.php:440
 msgid "Ken Burns Transition Method"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:401 admin/classes/a3-rslider-edit.php:653
+#: admin/classes/a3-rslider-edit.php:446
+#: admin/classes/a3-rslider-edit.php:698
 msgid "AUTO"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:402 admin/classes/a3-rslider-edit.php:654
+#: admin/classes/a3-rslider-edit.php:447
+#: admin/classes/a3-rslider-edit.php:699
 msgid "MANUAL"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:413 admin/classes/a3-rslider-edit.php:666
+#: admin/classes/a3-rslider-edit.php:458
+#: admin/classes/a3-rslider-edit.php:711
 msgid "Auto Start Delay"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:433 admin/classes/a3-rslider-edit.php:686
+#: admin/classes/a3-rslider-edit.php:478
+#: admin/classes/a3-rslider-edit.php:731
 msgid "Time Between Transitions"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:484
+#: admin/classes/a3-rslider-edit.php:529
 msgid "Ken Burns Duration"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:499
+#: admin/classes/a3-rslider-edit.php:544
 msgid "The number of seconds to duration."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:511
+#: admin/classes/a3-rslider-edit.php:556
 msgid "Ken Burns Zoom"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:522 admin/classes/a3-rslider-edit.php:549
-#: classes/a3-rslider-functions.php:29
+#: admin/classes/a3-rslider-edit.php:567
+#: admin/classes/a3-rslider-edit.php:594
+#: classes/a3-rslider-functions.php:35
 msgid "Random"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:523
+#: admin/classes/a3-rslider-edit.php:568
 msgid "Zoom Out"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:524
+#: admin/classes/a3-rslider-edit.php:569
 msgid "Zoom In"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:538
+#: admin/classes/a3-rslider-edit.php:583
 msgid "Ken Burns Start Position"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:550
-#: admin/settings/template-1/caption-settings.php:207
-#: admin/settings/template-1/pager-settings.php:239
-#: admin/settings/template-1/title-settings.php:207
-#: admin/settings/template-2/caption-settings.php:222
-#: admin/settings/template-2/pager-settings.php:254
-#: admin/settings/template-2/title-settings.php:222
-#: admin/settings/template-card/pager-settings.php:254
-#: admin/settings/template-mobile/pager-settings.php:222
-#: admin/settings/template-widget/pager-settings.php:254
-msgid "Top Left"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:551
-#: admin/settings/template-1/pager-settings.php:240
-#: admin/settings/template-2/pager-settings.php:255
-#: admin/settings/template-card/pager-settings.php:255
-#: admin/settings/template-mobile/pager-settings.php:223
-#: admin/settings/template-widget/pager-settings.php:255
-msgid "Top Center"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:552
-#: admin/settings/template-1/caption-settings.php:208
-#: admin/settings/template-1/pager-settings.php:241
-#: admin/settings/template-1/title-settings.php:208
-#: admin/settings/template-2/caption-settings.php:223
-#: admin/settings/template-2/pager-settings.php:256
-#: admin/settings/template-2/title-settings.php:223
-#: admin/settings/template-card/pager-settings.php:256
-#: admin/settings/template-mobile/pager-settings.php:224
-#: admin/settings/template-widget/pager-settings.php:256
-msgid "Top Right"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:553
-msgid "Center Left"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:554
-msgid "Center Center"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:555
-msgid "Center Right"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:556
-#: admin/settings/template-1/caption-settings.php:209
-#: admin/settings/template-1/pager-settings.php:242
-#: admin/settings/template-1/title-settings.php:209
-#: admin/settings/template-2/caption-settings.php:224
-#: admin/settings/template-2/pager-settings.php:257
-#: admin/settings/template-2/title-settings.php:224
-#: admin/settings/template-card/pager-settings.php:257
-#: admin/settings/template-mobile/pager-settings.php:225
-#: admin/settings/template-widget/pager-settings.php:257
-msgid "Bottom Left"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:557
-#: admin/settings/template-1/pager-settings.php:243
+#: admin/classes/a3-rslider-edit.php:595
+#: admin/settings/template-1/caption-settings.php:212
+#: admin/settings/template-1/pager-settings.php:244
+#: admin/settings/template-1/title-settings.php:212
+#: admin/settings/template-2/caption-settings.php:226
 #: admin/settings/template-2/pager-settings.php:258
+#: admin/settings/template-2/title-settings.php:226
 #: admin/settings/template-card/pager-settings.php:258
 #: admin/settings/template-mobile/pager-settings.php:226
 #: admin/settings/template-widget/pager-settings.php:258
-msgid "Bottom Center"
+msgid "Top Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:558
-#: admin/settings/template-1/caption-settings.php:210
-#: admin/settings/template-1/pager-settings.php:244
-#: admin/settings/template-1/title-settings.php:210
-#: admin/settings/template-2/caption-settings.php:225
+#: admin/classes/a3-rslider-edit.php:596
+#: admin/settings/template-1/pager-settings.php:245
 #: admin/settings/template-2/pager-settings.php:259
-#: admin/settings/template-2/title-settings.php:225
 #: admin/settings/template-card/pager-settings.php:259
 #: admin/settings/template-mobile/pager-settings.php:227
 #: admin/settings/template-widget/pager-settings.php:259
+msgid "Top Center"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:597
+#: admin/settings/template-1/caption-settings.php:213
+#: admin/settings/template-1/pager-settings.php:246
+#: admin/settings/template-1/title-settings.php:213
+#: admin/settings/template-2/caption-settings.php:227
+#: admin/settings/template-2/pager-settings.php:260
+#: admin/settings/template-2/title-settings.php:227
+#: admin/settings/template-card/pager-settings.php:260
+#: admin/settings/template-mobile/pager-settings.php:228
+#: admin/settings/template-widget/pager-settings.php:260
+msgid "Top Right"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:598
+msgid "Center Left"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:599
+msgid "Center Center"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:600
+msgid "Center Right"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:601
+#: admin/settings/template-1/caption-settings.php:214
+#: admin/settings/template-1/pager-settings.php:247
+#: admin/settings/template-1/title-settings.php:214
+#: admin/settings/template-2/caption-settings.php:228
+#: admin/settings/template-2/pager-settings.php:261
+#: admin/settings/template-2/title-settings.php:228
+#: admin/settings/template-card/pager-settings.php:261
+#: admin/settings/template-mobile/pager-settings.php:229
+#: admin/settings/template-widget/pager-settings.php:261
+msgid "Bottom Left"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:602
+#: admin/settings/template-1/pager-settings.php:248
+#: admin/settings/template-2/pager-settings.php:262
+#: admin/settings/template-card/pager-settings.php:262
+#: admin/settings/template-mobile/pager-settings.php:230
+#: admin/settings/template-widget/pager-settings.php:262
+msgid "Bottom Center"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:603
+#: admin/settings/template-1/caption-settings.php:215
+#: admin/settings/template-1/pager-settings.php:249
+#: admin/settings/template-1/title-settings.php:215
+#: admin/settings/template-2/caption-settings.php:229
+#: admin/settings/template-2/pager-settings.php:263
+#: admin/settings/template-2/title-settings.php:229
+#: admin/settings/template-card/pager-settings.php:263
+#: admin/settings/template-mobile/pager-settings.php:231
+#: admin/settings/template-widget/pager-settings.php:263
 msgid "Bottom Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:572
+#: admin/classes/a3-rslider-edit.php:617
 msgid "Ken Burns End Position"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:607
+#: admin/classes/a3-rslider-edit.php:652
 msgid "2D EFFECTS"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:644
+#: admin/classes/a3-rslider-edit.php:689
 msgid "Image Transition Timing"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:647
+#: admin/classes/a3-rslider-edit.php:692
 msgid "Transition Method"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:741
+#: admin/classes/a3-rslider-edit.php:786
 msgid "Shuffle Effect Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:745
+#: admin/classes/a3-rslider-edit.php:790
 msgid "Shuffle Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:755
-msgid ""
-"Pixel position relative to the container's left edge to move the slide when "
-"transitioning. Set to negative to move beyond the container's left edge."
+#: admin/classes/a3-rslider-edit.php:800
+msgid "Pixel position relative to the container's left edge to move the slide when transitioning. Set to negative to move beyond the container's left edge."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:760
+#: admin/classes/a3-rslider-edit.php:805
 msgid "Shuffle Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:770
-msgid ""
-"Number of pixels beyond right edge of container to move the slide when "
-"transitioning."
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:775
-msgid "Shuffle Top"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:785
-msgid ""
-"Number of pixels beyond top edge of container to move the slide when "
-"transitioning."
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:794
-msgid "Tile Effect Settings"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:798
-msgid "Tile Count"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:813
-msgid "The number of tiles to use in the transition."
+#: admin/classes/a3-rslider-edit.php:815
+msgid "Number of pixels beyond right edge of container to move the slide when transitioning."
 msgstr ""
 
 #: admin/classes/a3-rslider-edit.php:820
+msgid "Shuffle Top"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:830
+msgid "Number of pixels beyond top edge of container to move the slide when transitioning."
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:839
+msgid "Tile Effect Settings"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:843
+msgid "Tile Count"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:858
+msgid "The number of tiles to use in the transition."
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:865
 msgid "Tile Delay"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:835
+#: admin/classes/a3-rslider-edit.php:880
 msgid "The number of seconds to delay each individual tile transition."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:842
+#: admin/classes/a3-rslider-edit.php:887
 msgid "Tile Vertical"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:854
+#: admin/classes/a3-rslider-edit.php:899
 msgid "Set to OFF for a horizontal transition."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:868
-#: admin/settings/template-1/shortcode-settings.php:136
-#: admin/settings/template-2/shortcode-settings.php:151
+#: admin/classes/a3-rslider-edit.php:913
+#: admin/settings/template-1/shortcode-settings.php:142
+#: admin/settings/template-2/shortcode-settings.php:156
 msgid "Shortcode"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:882
+#: admin/classes/a3-rslider-edit.php:927
 msgid "Template tag"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:946
-#: classes/a3-rslider-custom-post.php:294
+#: admin/classes/a3-rslider-edit.php:991
+#: classes/a3-rslider-custom-post.php:300
 msgid "Slider Preview"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:963
+#: admin/classes/a3-rslider-edit.php:1008
 #, php-format
-msgid ""
-"There are no Slider yet. You can create new Slider at <a href=\"%s\">here</"
-"a>."
+msgid "There are no Slider yet. You can create new Slider at <a href=\"%s\">here</a>."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:973 admin/classes/a3-rslider-edit.php:989
+#: admin/classes/a3-rslider-edit.php:1018
+#: admin/classes/a3-rslider-edit.php:1034
 msgid "Add an Image"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:995
-#: admin/settings/template-1/title-settings.php:186
-#: admin/settings/template-2/title-settings.php:201
-#: admin/settings/template-card/title-settings.php:201
-#: admin/settings/template-mobile/title-settings.php:201
-#: admin/settings/template-widget/title-settings.php:201
-#: widgets/class-rslider-widgets.php:79
+#: admin/classes/a3-rslider-edit.php:1040
+#: admin/settings/template-1/title-settings.php:191
+#: admin/settings/template-2/title-settings.php:205
+#: admin/settings/template-card/title-settings.php:205
+#: admin/settings/template-mobile/title-settings.php:205
+#: admin/settings/template-widget/title-settings.php:205
+#: widgets/class-rslider-widgets.php:85
 msgid "Title"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1001
+#: admin/classes/a3-rslider-edit.php:1046
 msgid "Youtube Code"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1002
+#: admin/classes/a3-rslider-edit.php:1047
 msgid "Example"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1007
+#: admin/classes/a3-rslider-edit.php:1051
+msgid "Alt Text"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:1057
 msgid "Link URL"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1016
+#: admin/classes/a3-rslider-edit.php:1066
 msgid "Open in new tab"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1021
-#: admin/settings/template-1/caption-settings.php:186
+#: admin/classes/a3-rslider-edit.php:1071
+#: admin/settings/template-1/caption-settings.php:191
+#: admin/settings/template-2/caption-settings.php:205
+#: admin/settings/template-card/caption-settings.php:205
+#: admin/settings/template-mobile/caption-settings.php:205
+#: admin/settings/template-widget/caption-settings.php:205
+msgid "Caption"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:1080
+msgid "Show Read More Button/Text"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:1081
+msgid "Must have link URL and caption text for Read More button / text to show"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:1086
+msgid "Reorder Galleries Items"
+msgstr ""
+
+#: admin/classes/a3-rslider-edit.php:1086
+msgid "Delete Item"
+msgstr ""
+
+#: admin/includes/uploader/class-uploader.php:113
+msgid "Upload"
+msgstr ""
+
+#: admin/includes/uploader/class-uploader.php:133
+msgid "View File"
+msgstr ""
+
+#: admin/settings/template-1/caption-settings.php:89
+#: admin/settings/template-2/caption-settings.php:89
+#: admin/settings/template-card/caption-settings.php:89
+#: admin/settings/template-mobile/caption-settings.php:89
+#: admin/settings/template-widget/caption-settings.php:89
+msgid "Image Caption Settings successfully saved."
+msgstr ""
+
+#: admin/settings/template-1/caption-settings.php:90
+#: admin/settings/template-2/caption-settings.php:90
+#: admin/settings/template-card/caption-settings.php:90
+#: admin/settings/template-mobile/caption-settings.php:90
+#: admin/settings/template-widget/caption-settings.php:90
+msgid "Error: Image Caption Settings can not save."
+msgstr ""
+
+#: admin/settings/template-1/caption-settings.php:91
+#: admin/settings/template-2/caption-settings.php:91
+#: admin/settings/template-card/caption-settings.php:91
+#: admin/settings/template-mobile/caption-settings.php:91
+#: admin/settings/template-widget/caption-settings.php:91
+msgid "Image Caption Settings successfully reseted."
+msgstr ""
+
+#: admin/settings/template-1/caption-settings.php:144
+#: admin/settings/template-2/caption-settings.php:158
+#: admin/settings/template-card/caption-settings.php:158
+#: admin/settings/template-mobile/caption-settings.php:158
+#: admin/settings/template-widget/caption-settings.php:158
+#: admin/tabs/card-skin/caption-tab.php:82
+#: admin/tabs/template-mobile/caption-tab.php:82
+#: admin/tabs/template-widget/caption-tab.php:82
+msgid "Image Caption"
+msgstr ""
+
+#: admin/settings/template-1/caption-settings.php:187
 #: admin/settings/template-2/caption-settings.php:201
 #: admin/settings/template-card/caption-settings.php:201
 #: admin/settings/template-mobile/caption-settings.php:201
 #: admin/settings/template-widget/caption-settings.php:201
-msgid "Caption"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:1030
-msgid "Show Read More Button/Text"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:1031
-msgid "Must have link URL and caption text for Read More button / text to show"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:1036
-msgid "Reorder Galleries Items"
-msgstr ""
-
-#: admin/classes/a3-rslider-edit.php:1036
-msgid "Delete Item"
-msgstr ""
-
-#: admin/includes/uploader/class-uploader.php:101
-msgid "Upload"
-msgstr ""
-
-#: admin/includes/uploader/class-uploader.php:121
-msgid "View File"
-msgstr ""
-
-#: admin/settings/template-1/caption-settings.php:81
-#: admin/settings/template-2/caption-settings.php:81
-#: admin/settings/template-card/caption-settings.php:81
-#: admin/settings/template-mobile/caption-settings.php:81
-#: admin/settings/template-widget/caption-settings.php:81
-msgid "Image Caption Settings successfully saved."
-msgstr ""
-
-#: admin/settings/template-1/caption-settings.php:82
-#: admin/settings/template-2/caption-settings.php:82
-#: admin/settings/template-card/caption-settings.php:82
-#: admin/settings/template-mobile/caption-settings.php:82
-#: admin/settings/template-widget/caption-settings.php:82
-msgid "Error: Image Caption Settings can not save."
-msgstr ""
-
-#: admin/settings/template-1/caption-settings.php:83
-#: admin/settings/template-2/caption-settings.php:83
-#: admin/settings/template-card/caption-settings.php:83
-#: admin/settings/template-mobile/caption-settings.php:83
-#: admin/settings/template-widget/caption-settings.php:83
-msgid "Image Caption Settings successfully reseted."
-msgstr ""
-
-#: admin/settings/template-1/caption-settings.php:138
-#: admin/settings/template-2/caption-settings.php:153
-#: admin/settings/template-card/caption-settings.php:153
-#: admin/settings/template-mobile/caption-settings.php:153
-#: admin/settings/template-widget/caption-settings.php:153
-#: admin/tabs/card-skin/caption-tab.php:78
-#: admin/tabs/template-mobile/caption-tab.php:78
-#: admin/tabs/template-widget/caption-tab.php:78
-msgid "Image Caption"
-msgstr ""
-
-#: admin/settings/template-1/caption-settings.php:182
-#: admin/settings/template-2/caption-settings.php:197
-#: admin/settings/template-card/caption-settings.php:197
-#: admin/settings/template-mobile/caption-settings.php:197
-#: admin/settings/template-widget/caption-settings.php:197
 msgid "Image Caption Settings"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:202
-#: admin/settings/template-2/caption-settings.php:217
-#: admin/settings/template-widget/caption-settings.php:217
+#: admin/settings/template-1/caption-settings.php:207
+#: admin/settings/template-2/caption-settings.php:221
+#: admin/settings/template-widget/caption-settings.php:221
 msgid "Caption Position"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:215
-#: admin/settings/template-2/caption-settings.php:230
-#: admin/settings/template-card/caption-settings.php:246
-#: admin/settings/template-mobile/caption-settings.php:246
-#: admin/settings/template-widget/caption-settings.php:257
+#: admin/settings/template-1/caption-settings.php:220
+#: admin/settings/template-2/caption-settings.php:234
+#: admin/settings/template-card/caption-settings.php:250
+#: admin/settings/template-mobile/caption-settings.php:250
+#: admin/settings/template-widget/caption-settings.php:261
 msgid "Caption Lenght"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:216
-#: admin/settings/template-2/caption-settings.php:231
-#: admin/settings/template-card/caption-settings.php:247
-#: admin/settings/template-mobile/caption-settings.php:247
-#: admin/settings/template-widget/caption-settings.php:258
+#: admin/settings/template-1/caption-settings.php:221
+#: admin/settings/template-2/caption-settings.php:235
+#: admin/settings/template-card/caption-settings.php:251
+#: admin/settings/template-mobile/caption-settings.php:251
+#: admin/settings/template-widget/caption-settings.php:262
 msgid "characters"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:223
-#: admin/settings/template-2/caption-settings.php:238
+#: admin/settings/template-1/caption-settings.php:228
+#: admin/settings/template-2/caption-settings.php:242
 msgid "Caption Container Maximum Wide"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:233
-#: admin/settings/template-2/caption-settings.php:248
-#: admin/settings/template-card/caption-settings.php:254
-#: admin/settings/template-mobile/caption-settings.php:254
-#: admin/settings/template-widget/caption-settings.php:265
+#: admin/settings/template-1/caption-settings.php:238
+#: admin/settings/template-2/caption-settings.php:252
+#: admin/settings/template-card/caption-settings.php:258
+#: admin/settings/template-mobile/caption-settings.php:258
+#: admin/settings/template-widget/caption-settings.php:269
 msgid "Caption Font"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:239
-#: admin/settings/template-2/caption-settings.php:254
+#: admin/settings/template-1/caption-settings.php:244
+#: admin/settings/template-2/caption-settings.php:258
 msgid "Caption Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:240
-#: admin/settings/template-1/pager-settings.php:250
-#: admin/settings/template-1/pager-settings.php:280
-#: admin/settings/template-1/pager-settings.php:300
-#: admin/settings/template-1/readmore-settings.php:289
-#: admin/settings/template-1/readmore-settings.php:296
-#: admin/settings/template-1/readmore-settings.php:304
-#: admin/settings/template-1/shortcode-settings.php:239
-#: admin/settings/template-1/slider-styles-settings.php:185
-#: admin/settings/template-1/title-settings.php:238
-#: admin/settings/template-2/caption-settings.php:255
-#: admin/settings/template-2/pager-settings.php:265
-#: admin/settings/template-2/pager-settings.php:295
-#: admin/settings/template-2/pager-settings.php:315
-#: admin/settings/template-2/readmore-settings.php:305
-#: admin/settings/template-2/readmore-settings.php:312
-#: admin/settings/template-2/readmore-settings.php:320
-#: admin/settings/template-2/shortcode-settings.php:254
-#: admin/settings/template-2/slider-styles-settings.php:200
-#: admin/settings/template-2/title-settings.php:253
-#: admin/settings/template-card/card-footer-settings.php:231
-#: admin/settings/template-card/pager-settings.php:265
-#: admin/settings/template-card/pager-settings.php:295
-#: admin/settings/template-card/pager-settings.php:315
-#: admin/settings/template-card/readmore-settings.php:305
-#: admin/settings/template-card/readmore-settings.php:312
-#: admin/settings/template-card/readmore-settings.php:320
-#: admin/settings/template-card/slider-styles-settings.php:229
-#: admin/settings/template-mobile/pager-settings.php:263
-#: admin/settings/template-mobile/slider-styles-settings.php:258
-#: admin/settings/template-widget/pager-settings.php:265
-#: admin/settings/template-widget/pager-settings.php:295
-#: admin/settings/template-widget/pager-settings.php:315
-#: admin/settings/template-widget/readmore-settings.php:305
-#: admin/settings/template-widget/readmore-settings.php:312
-#: admin/settings/template-widget/readmore-settings.php:320
-#: admin/settings/template-widget/slider-styles-settings.php:258
+#: admin/settings/template-1/caption-settings.php:245
+#: admin/settings/template-1/pager-settings.php:255
+#: admin/settings/template-1/pager-settings.php:285
+#: admin/settings/template-1/pager-settings.php:305
+#: admin/settings/template-1/readmore-settings.php:294
+#: admin/settings/template-1/readmore-settings.php:301
+#: admin/settings/template-1/readmore-settings.php:309
+#: admin/settings/template-1/shortcode-settings.php:244
+#: admin/settings/template-1/slider-styles-settings.php:190
+#: admin/settings/template-1/title-settings.php:243
+#: admin/settings/template-2/caption-settings.php:259
+#: admin/settings/template-2/pager-settings.php:269
+#: admin/settings/template-2/pager-settings.php:299
+#: admin/settings/template-2/pager-settings.php:319
+#: admin/settings/template-2/readmore-settings.php:309
+#: admin/settings/template-2/readmore-settings.php:316
+#: admin/settings/template-2/readmore-settings.php:324
+#: admin/settings/template-2/shortcode-settings.php:258
+#: admin/settings/template-2/slider-styles-settings.php:204
+#: admin/settings/template-2/title-settings.php:257
+#: admin/settings/template-card/card-footer-settings.php:235
+#: admin/settings/template-card/pager-settings.php:269
+#: admin/settings/template-card/pager-settings.php:299
+#: admin/settings/template-card/pager-settings.php:319
+#: admin/settings/template-card/readmore-settings.php:309
+#: admin/settings/template-card/readmore-settings.php:316
+#: admin/settings/template-card/readmore-settings.php:324
+#: admin/settings/template-card/slider-styles-settings.php:233
+#: admin/settings/template-mobile/pager-settings.php:267
+#: admin/settings/template-mobile/slider-styles-settings.php:262
+#: admin/settings/template-widget/pager-settings.php:269
+#: admin/settings/template-widget/pager-settings.php:299
+#: admin/settings/template-widget/pager-settings.php:319
+#: admin/settings/template-widget/readmore-settings.php:309
+#: admin/settings/template-widget/readmore-settings.php:316
+#: admin/settings/template-widget/readmore-settings.php:324
+#: admin/settings/template-widget/slider-styles-settings.php:262
 msgid "Default"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:246
-#: admin/settings/template-2/caption-settings.php:261
+#: admin/settings/template-1/caption-settings.php:251
+#: admin/settings/template-2/caption-settings.php:265
 msgid "Caption Container Background Transparency"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:247
-#: admin/settings/template-1/pager-settings.php:257
-#: admin/settings/template-1/shortcode-settings.php:246
-#: admin/settings/template-1/title-settings.php:245
-#: admin/settings/template-2/caption-settings.php:262
-#: admin/settings/template-2/pager-settings.php:272
-#: admin/settings/template-2/shortcode-settings.php:261
-#: admin/settings/template-2/title-settings.php:260
-#: admin/settings/template-card/pager-settings.php:272
-#: admin/settings/template-mobile/pager-settings.php:270
-#: admin/settings/template-widget/pager-settings.php:272
+#: admin/settings/template-1/caption-settings.php:252
+#: admin/settings/template-1/pager-settings.php:262
+#: admin/settings/template-1/shortcode-settings.php:251
+#: admin/settings/template-1/title-settings.php:250
+#: admin/settings/template-2/caption-settings.php:266
+#: admin/settings/template-2/pager-settings.php:276
+#: admin/settings/template-2/shortcode-settings.php:265
+#: admin/settings/template-2/title-settings.php:264
+#: admin/settings/template-card/pager-settings.php:276
+#: admin/settings/template-mobile/pager-settings.php:274
+#: admin/settings/template-widget/pager-settings.php:276
 msgid "Scale - 0 = 100% transparent - 100 = 100% Solid Colour."
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:256
-#: admin/settings/template-2/caption-settings.php:271
+#: admin/settings/template-1/caption-settings.php:261
+#: admin/settings/template-2/caption-settings.php:275
 msgid "Caption Container Border"
 msgstr ""
 
-#: admin/settings/template-1/caption-settings.php:262
-#: admin/settings/template-2/caption-settings.php:277
+#: admin/settings/template-1/caption-settings.php:267
+#: admin/settings/template-2/caption-settings.php:281
 msgid "Caption Container Shadow"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:81
-#: admin/settings/template-2/control-settings.php:81
-#: admin/settings/template-card/control-settings.php:81
-#: admin/settings/template-widget/control-settings.php:81
+#: admin/settings/template-1/control-settings.php:89
+#: admin/settings/template-2/control-settings.php:89
+#: admin/settings/template-card/control-settings.php:89
+#: admin/settings/template-widget/control-settings.php:89
 msgid "Controls Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:82
-#: admin/settings/template-2/control-settings.php:82
-#: admin/settings/template-card/control-settings.php:82
-#: admin/settings/template-widget/control-settings.php:82
+#: admin/settings/template-1/control-settings.php:90
+#: admin/settings/template-2/control-settings.php:90
+#: admin/settings/template-card/control-settings.php:90
+#: admin/settings/template-widget/control-settings.php:90
 msgid "Error: Controls Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:83
-#: admin/settings/template-2/control-settings.php:83
-#: admin/settings/template-card/control-settings.php:83
-#: admin/settings/template-widget/control-settings.php:83
+#: admin/settings/template-1/control-settings.php:91
+#: admin/settings/template-2/control-settings.php:91
+#: admin/settings/template-card/control-settings.php:91
+#: admin/settings/template-widget/control-settings.php:91
 msgid "Controls Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:138
-#: admin/settings/template-2/control-settings.php:153
-#: admin/settings/template-card/control-settings.php:153
-#: admin/settings/template-widget/control-settings.php:153
-#: admin/tabs/card-skin/control-tab.php:78
-#: admin/tabs/template-widget/control-tab.php:78
+#: admin/settings/template-1/control-settings.php:144
+#: admin/settings/template-2/control-settings.php:158
+#: admin/settings/template-card/control-settings.php:158
+#: admin/settings/template-widget/control-settings.php:158
+#: admin/tabs/card-skin/control-tab.php:82
+#: admin/tabs/template-widget/control-tab.php:82
 msgid "Controls"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:182
-#: admin/settings/template-2/control-settings.php:197
-#: admin/settings/template-card/control-settings.php:197
-#: admin/settings/template-widget/control-settings.php:197
-msgid "Next / Previous Icons"
-msgstr ""
-
-#: admin/settings/template-1/control-settings.php:186
+#: admin/settings/template-1/control-settings.php:187
 #: admin/settings/template-2/control-settings.php:201
 #: admin/settings/template-card/control-settings.php:201
 #: admin/settings/template-widget/control-settings.php:201
+msgid "Next / Previous Icons"
+msgstr ""
+
+#: admin/settings/template-1/control-settings.php:191
+#: admin/settings/template-2/control-settings.php:205
+#: admin/settings/template-card/control-settings.php:205
+#: admin/settings/template-widget/control-settings.php:205
 msgid "Control Arrow Icons"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:202
-#: admin/settings/template-2/control-settings.php:217
-#: admin/settings/template-card/control-settings.php:217
-#: admin/settings/template-widget/control-settings.php:217
+#: admin/settings/template-1/control-settings.php:207
+#: admin/settings/template-2/control-settings.php:221
+#: admin/settings/template-card/control-settings.php:221
+#: admin/settings/template-widget/control-settings.php:221
 msgid "Arrows Display"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:210
-#: admin/settings/template-1/control-settings.php:278
-#: admin/settings/template-1/pager-settings.php:210
-#: admin/settings/template-2/control-settings.php:225
-#: admin/settings/template-2/control-settings.php:293
-#: admin/settings/template-2/pager-settings.php:225
-#: admin/settings/template-card/control-settings.php:225
-#: admin/settings/template-card/control-settings.php:293
-#: admin/settings/template-card/pager-settings.php:225
-#: admin/settings/template-widget/control-settings.php:225
-#: admin/settings/template-widget/control-settings.php:293
-#: admin/settings/template-widget/pager-settings.php:225
+#: admin/settings/template-1/control-settings.php:215
+#: admin/settings/template-1/control-settings.php:283
+#: admin/settings/template-1/pager-settings.php:215
+#: admin/settings/template-2/control-settings.php:229
+#: admin/settings/template-2/control-settings.php:297
+#: admin/settings/template-2/pager-settings.php:229
+#: admin/settings/template-card/control-settings.php:229
+#: admin/settings/template-card/control-settings.php:297
+#: admin/settings/template-card/pager-settings.php:229
+#: admin/settings/template-widget/control-settings.php:229
+#: admin/settings/template-widget/control-settings.php:297
+#: admin/settings/template-widget/pager-settings.php:229
 msgid "Alway show when slider loaded"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:216
-#: admin/settings/template-1/control-settings.php:284
-#: admin/settings/template-1/pager-settings.php:216
-#: admin/settings/template-2/control-settings.php:231
-#: admin/settings/template-2/control-settings.php:299
-#: admin/settings/template-2/pager-settings.php:231
-#: admin/settings/template-card/control-settings.php:231
-#: admin/settings/template-card/control-settings.php:299
-#: admin/settings/template-card/pager-settings.php:231
-#: admin/settings/template-widget/control-settings.php:231
-#: admin/settings/template-widget/control-settings.php:299
-#: admin/settings/template-widget/pager-settings.php:231
+#: admin/settings/template-1/control-settings.php:221
+#: admin/settings/template-1/control-settings.php:289
+#: admin/settings/template-1/pager-settings.php:221
+#: admin/settings/template-2/control-settings.php:235
+#: admin/settings/template-2/control-settings.php:303
+#: admin/settings/template-2/pager-settings.php:235
+#: admin/settings/template-card/control-settings.php:235
+#: admin/settings/template-card/control-settings.php:303
+#: admin/settings/template-card/pager-settings.php:235
+#: admin/settings/template-widget/control-settings.php:235
+#: admin/settings/template-widget/control-settings.php:303
+#: admin/settings/template-widget/pager-settings.php:235
 msgid "Show when hover on slider container"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:223
-#: admin/settings/template-1/control-settings.php:291
-#: admin/settings/template-2/control-settings.php:238
-#: admin/settings/template-2/control-settings.php:306
-#: admin/settings/template-card/control-settings.php:238
-#: admin/settings/template-card/control-settings.php:306
-#: admin/settings/template-widget/control-settings.php:238
-#: admin/settings/template-widget/control-settings.php:306
+#: admin/settings/template-1/control-settings.php:228
+#: admin/settings/template-1/control-settings.php:296
+#: admin/settings/template-2/control-settings.php:242
+#: admin/settings/template-2/control-settings.php:310
+#: admin/settings/template-card/control-settings.php:242
+#: admin/settings/template-card/control-settings.php:310
+#: admin/settings/template-widget/control-settings.php:242
+#: admin/settings/template-widget/control-settings.php:310
 msgid "Icons Size"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:233
-#: admin/settings/template-1/control-settings.php:301
-#: admin/settings/template-2/control-settings.php:248
-#: admin/settings/template-2/control-settings.php:316
-#: admin/settings/template-card/control-settings.php:248
-#: admin/settings/template-card/control-settings.php:316
-#: admin/settings/template-widget/control-settings.php:248
-#: admin/settings/template-widget/control-settings.php:316
+#: admin/settings/template-1/control-settings.php:238
+#: admin/settings/template-1/control-settings.php:306
+#: admin/settings/template-2/control-settings.php:252
+#: admin/settings/template-2/control-settings.php:320
+#: admin/settings/template-card/control-settings.php:252
+#: admin/settings/template-card/control-settings.php:320
+#: admin/settings/template-widget/control-settings.php:252
+#: admin/settings/template-widget/control-settings.php:320
 msgid "Icons Colour"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:239
-#: admin/settings/template-1/control-settings.php:307
-#: admin/settings/template-2/control-settings.php:254
-#: admin/settings/template-2/control-settings.php:322
-#: admin/settings/template-card/control-settings.php:254
-#: admin/settings/template-card/control-settings.php:322
-#: admin/settings/template-widget/control-settings.php:254
-#: admin/settings/template-widget/control-settings.php:322
+#: admin/settings/template-1/control-settings.php:244
+#: admin/settings/template-1/control-settings.php:312
+#: admin/settings/template-2/control-settings.php:258
+#: admin/settings/template-2/control-settings.php:326
+#: admin/settings/template-card/control-settings.php:258
+#: admin/settings/template-card/control-settings.php:326
+#: admin/settings/template-widget/control-settings.php:258
+#: admin/settings/template-widget/control-settings.php:326
 msgid "Icons Transparency"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:240
-#: admin/settings/template-1/control-settings.php:308
-#: admin/settings/template-2/control-settings.php:255
-#: admin/settings/template-2/control-settings.php:323
-#: admin/settings/template-card/control-settings.php:255
-#: admin/settings/template-card/control-settings.php:323
-#: admin/settings/template-widget/control-settings.php:255
-#: admin/settings/template-widget/control-settings.php:323
+#: admin/settings/template-1/control-settings.php:245
+#: admin/settings/template-1/control-settings.php:313
+#: admin/settings/template-2/control-settings.php:259
+#: admin/settings/template-2/control-settings.php:327
+#: admin/settings/template-card/control-settings.php:259
+#: admin/settings/template-card/control-settings.php:327
+#: admin/settings/template-widget/control-settings.php:259
+#: admin/settings/template-widget/control-settings.php:327
 msgid "100% = Full Colour"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:249
-#: admin/settings/template-2/control-settings.php:264
-#: admin/settings/template-card/control-settings.php:264
-#: admin/settings/template-widget/control-settings.php:264
+#: admin/settings/template-1/control-settings.php:254
+#: admin/settings/template-2/control-settings.php:268
+#: admin/settings/template-card/control-settings.php:268
+#: admin/settings/template-widget/control-settings.php:268
 msgid "Previous Icon Left Margin"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:257
-#: admin/settings/template-2/control-settings.php:272
-#: admin/settings/template-card/control-settings.php:272
-#: admin/settings/template-widget/control-settings.php:272
+#: admin/settings/template-1/control-settings.php:262
+#: admin/settings/template-2/control-settings.php:276
+#: admin/settings/template-card/control-settings.php:276
+#: admin/settings/template-widget/control-settings.php:276
 msgid "Next Icon Right Margin"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:266
-#: admin/settings/template-2/control-settings.php:281
-#: admin/settings/template-card/control-settings.php:281
-#: admin/settings/template-widget/control-settings.php:281
-msgid "Pause | Play Icons"
-msgstr ""
-
-#: admin/settings/template-1/control-settings.php:270
+#: admin/settings/template-1/control-settings.php:271
 #: admin/settings/template-2/control-settings.php:285
 #: admin/settings/template-card/control-settings.php:285
 #: admin/settings/template-widget/control-settings.php:285
+msgid "Pause | Play Icons"
+msgstr ""
+
+#: admin/settings/template-1/control-settings.php:275
+#: admin/settings/template-2/control-settings.php:289
+#: admin/settings/template-card/control-settings.php:289
+#: admin/settings/template-widget/control-settings.php:289
 msgid "Icon Display"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:317
-#: admin/settings/template-2/control-settings.php:332
-#: admin/settings/template-card/control-settings.php:332
-#: admin/settings/template-widget/control-settings.php:332
+#: admin/settings/template-1/control-settings.php:322
+#: admin/settings/template-2/control-settings.php:336
+#: admin/settings/template-card/control-settings.php:336
+#: admin/settings/template-widget/control-settings.php:336
 msgid "Vertical Position"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:325
-#: admin/settings/template-1/readmore-settings.php:209
-#: admin/settings/template-1/shortcode-settings.php:215
-#: admin/settings/template-2/control-settings.php:340
-#: admin/settings/template-2/readmore-settings.php:225
-#: admin/settings/template-2/shortcode-settings.php:230
-#: admin/settings/template-card/caption-settings.php:223
-#: admin/settings/template-card/card-footer-settings.php:207
-#: admin/settings/template-card/control-settings.php:340
-#: admin/settings/template-card/readmore-settings.php:225
-#: admin/settings/template-card/slider-styles-settings.php:205
-#: admin/settings/template-card/title-settings.php:224
-#: admin/settings/template-mobile/caption-settings.php:223
-#: admin/settings/template-mobile/pager-settings.php:239
-#: admin/settings/template-mobile/slider-styles-settings.php:205
-#: admin/settings/template-mobile/slider-styles-settings.php:234
-#: admin/settings/template-mobile/title-settings.php:223
-#: admin/settings/template-widget/caption-settings.php:234
-#: admin/settings/template-widget/control-settings.php:340
-#: admin/settings/template-widget/readmore-settings.php:225
-#: admin/settings/template-widget/slider-styles-settings.php:205
-#: admin/settings/template-widget/slider-styles-settings.php:234
-#: admin/settings/template-widget/title-settings.php:234
+#: admin/settings/template-1/control-settings.php:330
+#: admin/settings/template-1/readmore-settings.php:214
+#: admin/settings/template-1/shortcode-settings.php:220
+#: admin/settings/template-2/control-settings.php:344
+#: admin/settings/template-2/readmore-settings.php:229
+#: admin/settings/template-2/shortcode-settings.php:234
+#: admin/settings/template-card/caption-settings.php:227
+#: admin/settings/template-card/card-footer-settings.php:211
+#: admin/settings/template-card/control-settings.php:344
+#: admin/settings/template-card/readmore-settings.php:229
+#: admin/settings/template-card/slider-styles-settings.php:209
+#: admin/settings/template-card/title-settings.php:228
+#: admin/settings/template-mobile/caption-settings.php:227
+#: admin/settings/template-mobile/pager-settings.php:243
+#: admin/settings/template-mobile/slider-styles-settings.php:209
+#: admin/settings/template-mobile/slider-styles-settings.php:238
+#: admin/settings/template-mobile/title-settings.php:227
+#: admin/settings/template-widget/caption-settings.php:238
+#: admin/settings/template-widget/control-settings.php:344
+#: admin/settings/template-widget/readmore-settings.php:229
+#: admin/settings/template-widget/slider-styles-settings.php:209
+#: admin/settings/template-widget/slider-styles-settings.php:238
+#: admin/settings/template-widget/title-settings.php:238
 msgid "Top"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:331
-#: admin/settings/template-2/control-settings.php:346
-#: admin/settings/template-card/control-settings.php:346
-#: admin/settings/template-widget/control-settings.php:346
+#: admin/settings/template-1/control-settings.php:336
+#: admin/settings/template-2/control-settings.php:350
+#: admin/settings/template-card/control-settings.php:350
+#: admin/settings/template-widget/control-settings.php:350
 msgid "Middle"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:337
-#: admin/settings/template-1/readmore-settings.php:214
-#: admin/settings/template-1/shortcode-settings.php:220
-#: admin/settings/template-2/control-settings.php:352
-#: admin/settings/template-2/readmore-settings.php:230
-#: admin/settings/template-2/shortcode-settings.php:235
-#: admin/settings/template-card/caption-settings.php:228
-#: admin/settings/template-card/card-footer-settings.php:212
-#: admin/settings/template-card/control-settings.php:352
-#: admin/settings/template-card/readmore-settings.php:230
-#: admin/settings/template-card/slider-styles-settings.php:210
-#: admin/settings/template-card/title-settings.php:229
-#: admin/settings/template-mobile/caption-settings.php:228
-#: admin/settings/template-mobile/pager-settings.php:244
-#: admin/settings/template-mobile/slider-styles-settings.php:210
-#: admin/settings/template-mobile/slider-styles-settings.php:239
-#: admin/settings/template-mobile/title-settings.php:228
-#: admin/settings/template-widget/caption-settings.php:239
-#: admin/settings/template-widget/control-settings.php:352
-#: admin/settings/template-widget/readmore-settings.php:230
-#: admin/settings/template-widget/slider-styles-settings.php:210
-#: admin/settings/template-widget/slider-styles-settings.php:239
-#: admin/settings/template-widget/title-settings.php:239
+#: admin/settings/template-1/control-settings.php:342
+#: admin/settings/template-1/readmore-settings.php:219
+#: admin/settings/template-1/shortcode-settings.php:225
+#: admin/settings/template-2/control-settings.php:356
+#: admin/settings/template-2/readmore-settings.php:234
+#: admin/settings/template-2/shortcode-settings.php:239
+#: admin/settings/template-card/caption-settings.php:232
+#: admin/settings/template-card/card-footer-settings.php:216
+#: admin/settings/template-card/control-settings.php:356
+#: admin/settings/template-card/readmore-settings.php:234
+#: admin/settings/template-card/slider-styles-settings.php:214
+#: admin/settings/template-card/title-settings.php:233
+#: admin/settings/template-mobile/caption-settings.php:232
+#: admin/settings/template-mobile/pager-settings.php:248
+#: admin/settings/template-mobile/slider-styles-settings.php:214
+#: admin/settings/template-mobile/slider-styles-settings.php:243
+#: admin/settings/template-mobile/title-settings.php:232
+#: admin/settings/template-widget/caption-settings.php:243
+#: admin/settings/template-widget/control-settings.php:356
+#: admin/settings/template-widget/readmore-settings.php:234
+#: admin/settings/template-widget/slider-styles-settings.php:214
+#: admin/settings/template-widget/slider-styles-settings.php:243
+#: admin/settings/template-widget/title-settings.php:243
 msgid "Bottom"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:344
-#: admin/settings/template-2/control-settings.php:359
-#: admin/settings/template-card/control-settings.php:359
-#: admin/settings/template-widget/control-settings.php:359
+#: admin/settings/template-1/control-settings.php:349
+#: admin/settings/template-2/control-settings.php:363
+#: admin/settings/template-card/control-settings.php:363
+#: admin/settings/template-widget/control-settings.php:363
 msgid "Horizontal Position"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:352
-#: admin/settings/template-1/readmore-settings.php:220
-#: admin/settings/template-1/shortcode-settings.php:190
-#: admin/settings/template-1/shortcode-settings.php:226
-#: admin/settings/template-2/control-settings.php:367
-#: admin/settings/template-2/readmore-settings.php:236
-#: admin/settings/template-2/shortcode-settings.php:205
-#: admin/settings/template-2/shortcode-settings.php:241
-#: admin/settings/template-card/caption-settings.php:234
-#: admin/settings/template-card/card-footer-settings.php:218
-#: admin/settings/template-card/control-settings.php:367
-#: admin/settings/template-card/readmore-settings.php:236
-#: admin/settings/template-card/slider-styles-settings.php:216
-#: admin/settings/template-card/title-settings.php:235
-#: admin/settings/template-mobile/caption-settings.php:234
-#: admin/settings/template-mobile/pager-settings.php:250
-#: admin/settings/template-mobile/slider-styles-settings.php:216
-#: admin/settings/template-mobile/slider-styles-settings.php:245
-#: admin/settings/template-mobile/title-settings.php:234
-#: admin/settings/template-widget/caption-settings.php:245
-#: admin/settings/template-widget/control-settings.php:367
-#: admin/settings/template-widget/readmore-settings.php:236
-#: admin/settings/template-widget/slider-styles-settings.php:216
-#: admin/settings/template-widget/slider-styles-settings.php:245
-#: admin/settings/template-widget/title-settings.php:245
-#: shortcodes/class-rslider-shortcodes.php:146
-#: shortcodes/class-rslider-shortcodes.php:152
+#: admin/settings/template-1/control-settings.php:357
+#: admin/settings/template-1/readmore-settings.php:225
+#: admin/settings/template-1/shortcode-settings.php:195
+#: admin/settings/template-1/shortcode-settings.php:231
+#: admin/settings/template-2/control-settings.php:371
+#: admin/settings/template-2/readmore-settings.php:240
+#: admin/settings/template-2/shortcode-settings.php:209
+#: admin/settings/template-2/shortcode-settings.php:245
+#: admin/settings/template-card/caption-settings.php:238
+#: admin/settings/template-card/card-footer-settings.php:222
+#: admin/settings/template-card/control-settings.php:371
+#: admin/settings/template-card/readmore-settings.php:240
+#: admin/settings/template-card/slider-styles-settings.php:220
+#: admin/settings/template-card/title-settings.php:239
+#: admin/settings/template-mobile/caption-settings.php:238
+#: admin/settings/template-mobile/pager-settings.php:254
+#: admin/settings/template-mobile/slider-styles-settings.php:220
+#: admin/settings/template-mobile/slider-styles-settings.php:249
+#: admin/settings/template-mobile/title-settings.php:238
+#: admin/settings/template-widget/caption-settings.php:249
+#: admin/settings/template-widget/control-settings.php:371
+#: admin/settings/template-widget/readmore-settings.php:240
+#: admin/settings/template-widget/slider-styles-settings.php:220
+#: admin/settings/template-widget/slider-styles-settings.php:249
+#: admin/settings/template-widget/title-settings.php:249
+#: shortcodes/class-rslider-shortcodes.php:153
+#: shortcodes/class-rslider-shortcodes.php:159
 msgid "Left"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:358
-#: admin/settings/template-1/shortcode-settings.php:191
-#: admin/settings/template-2/control-settings.php:373
-#: admin/settings/template-2/shortcode-settings.php:206
-#: admin/settings/template-card/control-settings.php:373
-#: admin/settings/template-widget/control-settings.php:373
-#: shortcodes/class-rslider-shortcodes.php:127
+#: admin/settings/template-1/control-settings.php:363
+#: admin/settings/template-1/shortcode-settings.php:196
+#: admin/settings/template-2/control-settings.php:377
+#: admin/settings/template-2/shortcode-settings.php:210
+#: admin/settings/template-card/control-settings.php:377
+#: admin/settings/template-widget/control-settings.php:377
+#: shortcodes/class-rslider-shortcodes.php:134
 msgid "Center"
 msgstr ""
 
-#: admin/settings/template-1/control-settings.php:364
-#: admin/settings/template-1/readmore-settings.php:226
-#: admin/settings/template-1/shortcode-settings.php:192
-#: admin/settings/template-1/shortcode-settings.php:232
-#: admin/settings/template-2/control-settings.php:379
-#: admin/settings/template-2/readmore-settings.php:242
-#: admin/settings/template-2/shortcode-settings.php:207
-#: admin/settings/template-2/shortcode-settings.php:247
-#: admin/settings/template-card/caption-settings.php:240
-#: admin/settings/template-card/card-footer-settings.php:224
-#: admin/settings/template-card/control-settings.php:379
-#: admin/settings/template-card/readmore-settings.php:242
-#: admin/settings/template-card/slider-styles-settings.php:222
-#: admin/settings/template-card/title-settings.php:241
-#: admin/settings/template-mobile/caption-settings.php:240
-#: admin/settings/template-mobile/pager-settings.php:256
-#: admin/settings/template-mobile/slider-styles-settings.php:222
-#: admin/settings/template-mobile/slider-styles-settings.php:251
-#: admin/settings/template-mobile/title-settings.php:240
-#: admin/settings/template-widget/caption-settings.php:251
-#: admin/settings/template-widget/control-settings.php:379
-#: admin/settings/template-widget/readmore-settings.php:242
-#: admin/settings/template-widget/slider-styles-settings.php:222
-#: admin/settings/template-widget/slider-styles-settings.php:251
-#: admin/settings/template-widget/title-settings.php:251
-#: shortcodes/class-rslider-shortcodes.php:147
-#: shortcodes/class-rslider-shortcodes.php:153
+#: admin/settings/template-1/control-settings.php:369
+#: admin/settings/template-1/readmore-settings.php:231
+#: admin/settings/template-1/shortcode-settings.php:197
+#: admin/settings/template-1/shortcode-settings.php:237
+#: admin/settings/template-2/control-settings.php:383
+#: admin/settings/template-2/readmore-settings.php:246
+#: admin/settings/template-2/shortcode-settings.php:211
+#: admin/settings/template-2/shortcode-settings.php:251
+#: admin/settings/template-card/caption-settings.php:244
+#: admin/settings/template-card/card-footer-settings.php:228
+#: admin/settings/template-card/control-settings.php:383
+#: admin/settings/template-card/readmore-settings.php:246
+#: admin/settings/template-card/slider-styles-settings.php:226
+#: admin/settings/template-card/title-settings.php:245
+#: admin/settings/template-mobile/caption-settings.php:244
+#: admin/settings/template-mobile/pager-settings.php:260
+#: admin/settings/template-mobile/slider-styles-settings.php:226
+#: admin/settings/template-mobile/slider-styles-settings.php:255
+#: admin/settings/template-mobile/title-settings.php:244
+#: admin/settings/template-widget/caption-settings.php:255
+#: admin/settings/template-widget/control-settings.php:383
+#: admin/settings/template-widget/readmore-settings.php:246
+#: admin/settings/template-widget/slider-styles-settings.php:226
+#: admin/settings/template-widget/slider-styles-settings.php:255
+#: admin/settings/template-widget/title-settings.php:255
+#: shortcodes/class-rslider-shortcodes.php:154
+#: shortcodes/class-rslider-shortcodes.php:160
 msgid "Right"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:81
-#: admin/settings/template-2/dimensions-settings.php:81
-#: admin/settings/template-card/dimensions-settings.php:81
-#: admin/settings/template-widget/dimensions-settings.php:81
+#: admin/settings/template-1/dimensions-settings.php:89
+#: admin/settings/template-2/dimensions-settings.php:89
+#: admin/settings/template-card/dimensions-settings.php:89
+#: admin/settings/template-widget/dimensions-settings.php:89
 msgid "Dimensions Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:82
-#: admin/settings/template-2/dimensions-settings.php:82
-#: admin/settings/template-card/dimensions-settings.php:82
-#: admin/settings/template-widget/dimensions-settings.php:82
+#: admin/settings/template-1/dimensions-settings.php:90
+#: admin/settings/template-2/dimensions-settings.php:90
+#: admin/settings/template-card/dimensions-settings.php:90
+#: admin/settings/template-widget/dimensions-settings.php:90
 msgid "Error: Dimensions Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:83
-#: admin/settings/template-2/dimensions-settings.php:83
-#: admin/settings/template-card/dimensions-settings.php:83
-#: admin/settings/template-widget/dimensions-settings.php:83
+#: admin/settings/template-1/dimensions-settings.php:91
+#: admin/settings/template-2/dimensions-settings.php:91
+#: admin/settings/template-card/dimensions-settings.php:91
+#: admin/settings/template-widget/dimensions-settings.php:91
 msgid "Dimensions Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:138
-#: admin/settings/template-2/dimensions-settings.php:153
-#: admin/settings/template-card/dimensions-settings.php:153
-#: admin/settings/template-widget/dimensions-settings.php:153
-#: admin/tabs/card-skin/dimensions-tab.php:78
-#: admin/tabs/template-widget/dimensions-tab.php:78
+#: admin/settings/template-1/dimensions-settings.php:144
+#: admin/settings/template-2/dimensions-settings.php:158
+#: admin/settings/template-card/dimensions-settings.php:158
+#: admin/settings/template-widget/dimensions-settings.php:158
+#: admin/tabs/card-skin/dimensions-tab.php:82
+#: admin/tabs/template-widget/dimensions-tab.php:82
 msgid "Dimensions"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:185
-#: admin/settings/template-2/dimensions-settings.php:200
-#: admin/settings/template-card/dimensions-settings.php:200
+#: admin/settings/template-1/dimensions-settings.php:190
+#: admin/settings/template-2/dimensions-settings.php:204
+#: admin/settings/template-card/dimensions-settings.php:204
 msgid "Slider Type"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:192
-#: admin/settings/template-2/dimensions-settings.php:207
-#: admin/settings/template-card/dimensions-settings.php:207
+#: admin/settings/template-1/dimensions-settings.php:197
+#: admin/settings/template-2/dimensions-settings.php:211
+#: admin/settings/template-card/dimensions-settings.php:211
 msgid "Responsive"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:193
-#: admin/settings/template-2/dimensions-settings.php:208
-#: admin/settings/template-card/dimensions-settings.php:208
+#: admin/settings/template-1/dimensions-settings.php:198
+#: admin/settings/template-2/dimensions-settings.php:212
+#: admin/settings/template-card/dimensions-settings.php:212
 msgid "Fixed Wide"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:201
-#: admin/settings/template-2/dimensions-settings.php:216
-#: admin/settings/template-card/dimensions-settings.php:216
+#: admin/settings/template-1/dimensions-settings.php:206
+#: admin/settings/template-2/dimensions-settings.php:220
+#: admin/settings/template-card/dimensions-settings.php:220
 msgid "Slider Size"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:223
-#: admin/settings/template-2/dimensions-settings.php:238
-#: admin/settings/template-card/dimensions-settings.php:238
+#: admin/settings/template-1/dimensions-settings.php:228
+#: admin/settings/template-2/dimensions-settings.php:242
+#: admin/settings/template-card/dimensions-settings.php:242
 msgid "Wide"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:233
-#: admin/settings/template-2/dimensions-settings.php:248
-#: admin/settings/template-card/dimensions-settings.php:248
-#: admin/settings/template-widget/dimensions-settings.php:200
+#: admin/settings/template-1/dimensions-settings.php:238
+#: admin/settings/template-2/dimensions-settings.php:252
+#: admin/settings/template-card/dimensions-settings.php:252
+#: admin/settings/template-widget/dimensions-settings.php:204
 msgid "Tall Type"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:240
-#: admin/settings/template-2/dimensions-settings.php:255
-#: admin/settings/template-card/dimensions-settings.php:255
-#: admin/settings/template-widget/dimensions-settings.php:207
-#: shortcodes/class-rslider-shortcodes.php:138
+#: admin/settings/template-1/dimensions-settings.php:245
+#: admin/settings/template-2/dimensions-settings.php:259
+#: admin/settings/template-card/dimensions-settings.php:259
+#: admin/settings/template-widget/dimensions-settings.php:211
+#: shortcodes/class-rslider-shortcodes.php:145
 msgid "Fixed"
 msgstr ""
 
-#: admin/settings/template-1/dimensions-settings.php:241
-#: admin/settings/template-2/dimensions-settings.php:256
-#: admin/settings/template-card/dimensions-settings.php:256
-#: admin/settings/template-widget/dimensions-settings.php:208
-#: shortcodes/class-rslider-shortcodes.php:139
+#: admin/settings/template-1/dimensions-settings.php:246
+#: admin/settings/template-2/dimensions-settings.php:260
+#: admin/settings/template-card/dimensions-settings.php:260
+#: admin/settings/template-widget/dimensions-settings.php:212
+#: shortcodes/class-rslider-shortcodes.php:146
 msgid "Dynamic"
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:81
-#: admin/settings/template-2/global-settings.php:81
-#: admin/settings/template-card/global-settings.php:81
-#: admin/settings/template-widget/global-settings.php:81
+#: admin/settings/template-1/dimensions-settings.php:266
+#: admin/settings/template-2/dimensions-settings.php:280
+msgid "Image Width"
+msgstr ""
+
+#: admin/settings/template-1/dimensions-settings.php:267
+#: admin/settings/template-2/dimensions-settings.php:281
+msgid "Fill Slider enlarges an image that is narrower than the slider so that it fills the slider width. Applies when Tall Type is Dynamic."
+msgstr ""
+
+#: admin/settings/template-1/dimensions-settings.php:273
+#: admin/settings/template-2/dimensions-settings.php:287
+msgid "Fill Slider"
+msgstr ""
+
+#: admin/settings/template-1/dimensions-settings.php:274
+#: admin/settings/template-2/dimensions-settings.php:288
+msgid "Natural"
+msgstr ""
+
+#: admin/settings/template-1/global-settings.php:89
+#: admin/settings/template-2/global-settings.php:89
+#: admin/settings/template-card/global-settings.php:89
+#: admin/settings/template-widget/global-settings.php:89
 msgid "Skin Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:82
-#: admin/settings/template-2/global-settings.php:82
-#: admin/settings/template-card/global-settings.php:82
-#: admin/settings/template-widget/global-settings.php:82
+#: admin/settings/template-1/global-settings.php:90
+#: admin/settings/template-2/global-settings.php:90
+#: admin/settings/template-card/global-settings.php:90
+#: admin/settings/template-widget/global-settings.php:90
 msgid "Error: Skin Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:83
-#: admin/settings/template-2/global-settings.php:83
-#: admin/settings/template-card/global-settings.php:83
-#: admin/settings/template-widget/global-settings.php:83
+#: admin/settings/template-1/global-settings.php:91
+#: admin/settings/template-2/global-settings.php:91
+#: admin/settings/template-card/global-settings.php:91
+#: admin/settings/template-widget/global-settings.php:91
 msgid "Skin Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:150
-#: admin/settings/template-2/global-settings.php:153
-#: admin/settings/template-card/global-settings.php:153
-#: admin/settings/template-widget/global-settings.php:153
-#: admin/tabs/card-skin/global-settings-tab.php:78
-#: admin/tabs/template-widget/global-settings-tab.php:78
+#: admin/settings/template-1/global-settings.php:155
+#: admin/settings/template-2/global-settings.php:158
+#: admin/settings/template-card/global-settings.php:158
+#: admin/settings/template-widget/global-settings.php:158
+#: admin/tabs/card-skin/global-settings-tab.php:82
+#: admin/tabs/template-widget/global-settings-tab.php:82
 msgid "Skin Settings"
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:199
-#: admin/settings/template-2/global-settings.php:200
+#: admin/settings/template-1/global-settings.php:201
+#: admin/settings/template-2/global-settings.php:204
 msgid "Template Name"
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:202
+#: admin/settings/template-1/global-settings.php:204
 msgid "Template 1"
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:213
-#: admin/settings/template-2/global-settings.php:224
-#: admin/settings/template-card/global-settings.php:216
-#: admin/settings/template-widget/global-settings.php:201
+#: admin/settings/template-1/global-settings.php:215
+#: admin/settings/template-2/global-settings.php:228
+#: admin/settings/template-card/global-settings.php:220
+#: admin/settings/template-widget/global-settings.php:205
 msgid "Mobile Skin"
 msgstr ""
 
-#: admin/settings/template-1/global-settings.php:214
-#: admin/settings/template-2/global-settings.php:225
-#: admin/settings/template-card/global-settings.php:217
-#: admin/settings/template-widget/global-settings.php:202
+#: admin/settings/template-1/global-settings.php:216
+#: admin/settings/template-2/global-settings.php:229
+#: admin/settings/template-card/global-settings.php:221
+#: admin/settings/template-widget/global-settings.php:206
 msgid "Active custom mobile skin"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:81
-#: admin/settings/template-2/pager-settings.php:81
-#: admin/settings/template-card/pager-settings.php:81
-#: admin/settings/template-mobile/pager-settings.php:81
-#: admin/settings/template-widget/pager-settings.php:81
+#: admin/settings/template-1/pager-settings.php:89
+#: admin/settings/template-2/pager-settings.php:89
+#: admin/settings/template-card/pager-settings.php:89
+#: admin/settings/template-mobile/pager-settings.php:89
+#: admin/settings/template-widget/pager-settings.php:89
 msgid "Pager Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:82
-#: admin/settings/template-2/pager-settings.php:82
-#: admin/settings/template-card/pager-settings.php:82
-#: admin/settings/template-mobile/pager-settings.php:82
-#: admin/settings/template-widget/pager-settings.php:82
+#: admin/settings/template-1/pager-settings.php:90
+#: admin/settings/template-2/pager-settings.php:90
+#: admin/settings/template-card/pager-settings.php:90
+#: admin/settings/template-mobile/pager-settings.php:90
+#: admin/settings/template-widget/pager-settings.php:90
 msgid "Error: Pager Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:83
-#: admin/settings/template-2/pager-settings.php:83
-#: admin/settings/template-card/pager-settings.php:83
-#: admin/settings/template-mobile/pager-settings.php:83
-#: admin/settings/template-widget/pager-settings.php:83
+#: admin/settings/template-1/pager-settings.php:91
+#: admin/settings/template-2/pager-settings.php:91
+#: admin/settings/template-card/pager-settings.php:91
+#: admin/settings/template-mobile/pager-settings.php:91
+#: admin/settings/template-widget/pager-settings.php:91
 msgid "Pager Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:138
-#: admin/settings/template-2/pager-settings.php:153
-#: admin/settings/template-card/pager-settings.php:153
-#: admin/settings/template-mobile/pager-settings.php:153
-#: admin/settings/template-widget/pager-settings.php:153
-#: admin/tabs/card-skin/pager-tab.php:78
-#: admin/tabs/template-mobile/pager-tab.php:78
-#: admin/tabs/template-widget/pager-tab.php:78
+#: admin/settings/template-1/pager-settings.php:144
+#: admin/settings/template-2/pager-settings.php:158
+#: admin/settings/template-card/pager-settings.php:158
+#: admin/settings/template-mobile/pager-settings.php:158
+#: admin/settings/template-widget/pager-settings.php:158
+#: admin/tabs/card-skin/pager-tab.php:82
+#: admin/tabs/template-mobile/pager-tab.php:82
+#: admin/tabs/template-widget/pager-tab.php:82
 msgid "Pager"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:182
-#: admin/settings/template-2/pager-settings.php:197
-#: admin/settings/template-card/pager-settings.php:197
-#: admin/settings/template-mobile/pager-settings.php:197
-#: admin/settings/template-widget/pager-settings.php:197
-msgid "Pager Settings"
-msgstr ""
-
-#: admin/settings/template-1/pager-settings.php:186
+#: admin/settings/template-1/pager-settings.php:187
 #: admin/settings/template-2/pager-settings.php:201
 #: admin/settings/template-card/pager-settings.php:201
 #: admin/settings/template-mobile/pager-settings.php:201
 #: admin/settings/template-widget/pager-settings.php:201
+msgid "Pager Settings"
+msgstr ""
+
+#: admin/settings/template-1/pager-settings.php:191
+#: admin/settings/template-2/pager-settings.php:205
+#: admin/settings/template-card/pager-settings.php:205
+#: admin/settings/template-mobile/pager-settings.php:205
+#: admin/settings/template-widget/pager-settings.php:205
 msgid "Slider Pager"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:202
-#: admin/settings/template-2/pager-settings.php:217
-#: admin/settings/template-card/pager-settings.php:217
-#: admin/settings/template-widget/pager-settings.php:217
+#: admin/settings/template-1/pager-settings.php:207
+#: admin/settings/template-2/pager-settings.php:221
+#: admin/settings/template-card/pager-settings.php:221
+#: admin/settings/template-widget/pager-settings.php:221
 msgid "Pager Transition"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:223
-#: admin/settings/template-2/pager-settings.php:238
-#: admin/settings/template-card/pager-settings.php:238
-#: admin/settings/template-widget/pager-settings.php:238
+#: admin/settings/template-1/pager-settings.php:228
+#: admin/settings/template-2/pager-settings.php:242
+#: admin/settings/template-card/pager-settings.php:242
+#: admin/settings/template-widget/pager-settings.php:242
 msgid "Pager Direction"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:230
-#: admin/settings/template-2/pager-settings.php:245
-#: admin/settings/template-card/pager-settings.php:245
-#: admin/settings/template-widget/pager-settings.php:245
+#: admin/settings/template-1/pager-settings.php:235
+#: admin/settings/template-2/pager-settings.php:249
+#: admin/settings/template-card/pager-settings.php:249
+#: admin/settings/template-widget/pager-settings.php:249
 msgid "Horizontal"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:231
-#: admin/settings/template-2/pager-settings.php:246
-#: admin/settings/template-card/pager-settings.php:246
-#: admin/settings/template-widget/pager-settings.php:246
+#: admin/settings/template-1/pager-settings.php:236
+#: admin/settings/template-2/pager-settings.php:250
+#: admin/settings/template-card/pager-settings.php:250
+#: admin/settings/template-widget/pager-settings.php:250
 msgid "Vertical"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:234
-#: admin/settings/template-2/pager-settings.php:249
-#: admin/settings/template-card/pager-settings.php:249
-#: admin/settings/template-mobile/pager-settings.php:217
-#: admin/settings/template-widget/pager-settings.php:249
+#: admin/settings/template-1/pager-settings.php:239
+#: admin/settings/template-2/pager-settings.php:253
+#: admin/settings/template-card/pager-settings.php:253
+#: admin/settings/template-mobile/pager-settings.php:221
+#: admin/settings/template-widget/pager-settings.php:253
 msgid "Pager Position"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:249
-#: admin/settings/template-2/pager-settings.php:264
-#: admin/settings/template-card/pager-settings.php:264
-#: admin/settings/template-mobile/pager-settings.php:262
-#: admin/settings/template-widget/pager-settings.php:264
+#: admin/settings/template-1/pager-settings.php:254
+#: admin/settings/template-2/pager-settings.php:268
+#: admin/settings/template-card/pager-settings.php:268
+#: admin/settings/template-mobile/pager-settings.php:266
+#: admin/settings/template-widget/pager-settings.php:268
 msgid "Pager Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:256
-#: admin/settings/template-2/pager-settings.php:271
-#: admin/settings/template-card/pager-settings.php:271
-#: admin/settings/template-mobile/pager-settings.php:269
-#: admin/settings/template-widget/pager-settings.php:271
+#: admin/settings/template-1/pager-settings.php:261
+#: admin/settings/template-2/pager-settings.php:275
+#: admin/settings/template-card/pager-settings.php:275
+#: admin/settings/template-mobile/pager-settings.php:273
+#: admin/settings/template-widget/pager-settings.php:275
 msgid "Pager Container Background Transparency"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:266
-#: admin/settings/template-2/pager-settings.php:281
-#: admin/settings/template-card/pager-settings.php:281
-#: admin/settings/template-mobile/pager-settings.php:279
-#: admin/settings/template-widget/pager-settings.php:281
+#: admin/settings/template-1/pager-settings.php:271
+#: admin/settings/template-2/pager-settings.php:285
+#: admin/settings/template-card/pager-settings.php:285
+#: admin/settings/template-mobile/pager-settings.php:283
+#: admin/settings/template-widget/pager-settings.php:285
 msgid "Pager Container Border"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:272
-#: admin/settings/template-2/pager-settings.php:287
-#: admin/settings/template-card/pager-settings.php:287
-#: admin/settings/template-mobile/pager-settings.php:285
-#: admin/settings/template-widget/pager-settings.php:287
+#: admin/settings/template-1/pager-settings.php:277
+#: admin/settings/template-2/pager-settings.php:291
+#: admin/settings/template-card/pager-settings.php:291
+#: admin/settings/template-mobile/pager-settings.php:289
+#: admin/settings/template-widget/pager-settings.php:291
 msgid "Pager Container Shadow"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:279
-#: admin/settings/template-2/pager-settings.php:294
-#: admin/settings/template-card/pager-settings.php:294
-#: admin/settings/template-widget/pager-settings.php:294
+#: admin/settings/template-1/pager-settings.php:284
+#: admin/settings/template-2/pager-settings.php:298
+#: admin/settings/template-card/pager-settings.php:298
+#: admin/settings/template-widget/pager-settings.php:298
 msgid "Pager Bullet Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:286
-#: admin/settings/template-2/pager-settings.php:301
-#: admin/settings/template-card/pager-settings.php:301
-#: admin/settings/template-widget/pager-settings.php:301
+#: admin/settings/template-1/pager-settings.php:291
+#: admin/settings/template-2/pager-settings.php:305
+#: admin/settings/template-card/pager-settings.php:305
+#: admin/settings/template-widget/pager-settings.php:305
 msgid "Pager Bullet Border"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:292
-#: admin/settings/template-2/pager-settings.php:307
-#: admin/settings/template-card/pager-settings.php:307
-#: admin/settings/template-widget/pager-settings.php:307
+#: admin/settings/template-1/pager-settings.php:297
+#: admin/settings/template-2/pager-settings.php:311
+#: admin/settings/template-card/pager-settings.php:311
+#: admin/settings/template-widget/pager-settings.php:311
 msgid "Pager Bullet Shadow"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:299
-#: admin/settings/template-2/pager-settings.php:314
-#: admin/settings/template-card/pager-settings.php:314
-#: admin/settings/template-widget/pager-settings.php:314
+#: admin/settings/template-1/pager-settings.php:304
+#: admin/settings/template-2/pager-settings.php:318
+#: admin/settings/template-card/pager-settings.php:318
+#: admin/settings/template-widget/pager-settings.php:318
 msgid "Pager Viewing Bullet Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:306
-#: admin/settings/template-2/pager-settings.php:321
-#: admin/settings/template-card/pager-settings.php:321
-#: admin/settings/template-widget/pager-settings.php:321
+#: admin/settings/template-1/pager-settings.php:311
+#: admin/settings/template-2/pager-settings.php:325
+#: admin/settings/template-card/pager-settings.php:325
+#: admin/settings/template-widget/pager-settings.php:325
 msgid "Pager Viewing Bullet Border"
 msgstr ""
 
-#: admin/settings/template-1/pager-settings.php:312
-#: admin/settings/template-2/pager-settings.php:327
-#: admin/settings/template-card/pager-settings.php:327
-#: admin/settings/template-widget/pager-settings.php:327
+#: admin/settings/template-1/pager-settings.php:317
+#: admin/settings/template-2/pager-settings.php:331
+#: admin/settings/template-card/pager-settings.php:331
+#: admin/settings/template-widget/pager-settings.php:331
 msgid "Pager Viewing Bullet Shadow"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:81
-#: admin/settings/template-2/readmore-settings.php:81
-#: admin/settings/template-card/readmore-settings.php:81
-#: admin/settings/template-widget/readmore-settings.php:81
+#: admin/settings/template-1/readmore-settings.php:89
+#: admin/settings/template-2/readmore-settings.php:89
+#: admin/settings/template-card/readmore-settings.php:89
+#: admin/settings/template-widget/readmore-settings.php:89
 msgid "Read More Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:82
-#: admin/settings/template-2/readmore-settings.php:82
-#: admin/settings/template-card/readmore-settings.php:82
-#: admin/settings/template-widget/readmore-settings.php:82
+#: admin/settings/template-1/readmore-settings.php:90
+#: admin/settings/template-2/readmore-settings.php:90
+#: admin/settings/template-card/readmore-settings.php:90
+#: admin/settings/template-widget/readmore-settings.php:90
 msgid "Error: Read More Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:83
-#: admin/settings/template-2/readmore-settings.php:83
-#: admin/settings/template-card/readmore-settings.php:83
-#: admin/settings/template-widget/readmore-settings.php:83
+#: admin/settings/template-1/readmore-settings.php:91
+#: admin/settings/template-2/readmore-settings.php:91
+#: admin/settings/template-card/readmore-settings.php:91
+#: admin/settings/template-widget/readmore-settings.php:91
 msgid "Read More Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:137
-#: admin/settings/template-1/readmore-settings.php:241
-#: admin/settings/template-1/readmore-settings.php:266
-#: admin/settings/template-2/readmore-settings.php:153
-#: admin/settings/template-2/readmore-settings.php:257
-#: admin/settings/template-2/readmore-settings.php:282
-#: admin/settings/template-card/readmore-settings.php:153
-#: admin/settings/template-card/readmore-settings.php:257
-#: admin/settings/template-card/readmore-settings.php:282
-#: admin/settings/template-widget/readmore-settings.php:153
-#: admin/settings/template-widget/readmore-settings.php:257
-#: admin/settings/template-widget/readmore-settings.php:282
-#: admin/tabs/card-skin/readmore-tab.php:78
-#: admin/tabs/template-widget/readmore-tab.php:78
+#: admin/settings/template-1/readmore-settings.php:143
+#: admin/settings/template-1/readmore-settings.php:246
+#: admin/settings/template-1/readmore-settings.php:271
+#: admin/settings/template-2/readmore-settings.php:158
+#: admin/settings/template-2/readmore-settings.php:261
+#: admin/settings/template-2/readmore-settings.php:286
+#: admin/settings/template-card/readmore-settings.php:158
+#: admin/settings/template-card/readmore-settings.php:261
+#: admin/settings/template-card/readmore-settings.php:286
+#: admin/settings/template-widget/readmore-settings.php:158
+#: admin/settings/template-widget/readmore-settings.php:261
+#: admin/settings/template-widget/readmore-settings.php:286
+#: admin/tabs/card-skin/readmore-tab.php:82
+#: admin/tabs/template-widget/readmore-tab.php:82
 msgid "Read More"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:181
+#: admin/settings/template-1/readmore-settings.php:186
 msgid "Read More Style"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:183
-#: admin/settings/template-2/readmore-settings.php:199
-#: admin/settings/template-card/readmore-settings.php:199
-#: admin/settings/template-widget/readmore-settings.php:199
-msgid ""
-"The Read More button / Text only shows on a slider image when you have "
-"entered an image link url, caption text and checked the show Read More "
-"button / text box. The read more button text shows at the end of the caption "
-"text."
-msgstr ""
-
-#: admin/settings/template-1/readmore-settings.php:187
+#: admin/settings/template-1/readmore-settings.php:188
 #: admin/settings/template-2/readmore-settings.php:203
 #: admin/settings/template-card/readmore-settings.php:203
 #: admin/settings/template-widget/readmore-settings.php:203
-msgid "Button/Hyperlink"
+msgid "The Read More button / Text only shows on a slider image when you have entered an image link url, caption text and checked the show Read More button / text box. The read more button text shows at the end of the caption text."
 msgstr ""
 
 #: admin/settings/template-1/readmore-settings.php:192
-#: admin/settings/template-2/readmore-settings.php:208
-#: admin/settings/template-card/readmore-settings.php:208
-#: admin/settings/template-widget/readmore-settings.php:208
+#: admin/settings/template-2/readmore-settings.php:207
+#: admin/settings/template-card/readmore-settings.php:207
+#: admin/settings/template-widget/readmore-settings.php:207
+msgid "Button/Hyperlink"
+msgstr ""
+
+#: admin/settings/template-1/readmore-settings.php:197
+#: admin/settings/template-2/readmore-settings.php:212
+#: admin/settings/template-card/readmore-settings.php:212
+#: admin/settings/template-widget/readmore-settings.php:212
 msgid "Button or Hyperlink Type"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:199
-#: admin/settings/template-2/readmore-settings.php:215
-#: admin/settings/template-card/readmore-settings.php:215
-#: admin/settings/template-widget/readmore-settings.php:215
-msgid "Button"
-msgstr ""
-
-#: admin/settings/template-1/readmore-settings.php:200
-#: admin/settings/template-2/readmore-settings.php:216
-#: admin/settings/template-card/readmore-settings.php:216
-#: admin/settings/template-widget/readmore-settings.php:216
-msgid "Hyperlink"
-msgstr ""
-
-#: admin/settings/template-1/readmore-settings.php:203
+#: admin/settings/template-1/readmore-settings.php:204
 #: admin/settings/template-2/readmore-settings.php:219
 #: admin/settings/template-card/readmore-settings.php:219
 #: admin/settings/template-widget/readmore-settings.php:219
+msgid "Button"
+msgstr ""
+
+#: admin/settings/template-1/readmore-settings.php:205
+#: admin/settings/template-2/readmore-settings.php:220
+#: admin/settings/template-card/readmore-settings.php:220
+#: admin/settings/template-widget/readmore-settings.php:220
+msgid "Hyperlink"
+msgstr ""
+
+#: admin/settings/template-1/readmore-settings.php:208
+#: admin/settings/template-2/readmore-settings.php:223
+#: admin/settings/template-card/readmore-settings.php:223
+#: admin/settings/template-widget/readmore-settings.php:223
 msgid "Button or Hyperlink Margin"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:233
-#: admin/settings/template-2/readmore-settings.php:249
-#: admin/settings/template-card/readmore-settings.php:249
-#: admin/settings/template-widget/readmore-settings.php:249
+#: admin/settings/template-1/readmore-settings.php:238
+#: admin/settings/template-2/readmore-settings.php:253
+#: admin/settings/template-card/readmore-settings.php:253
+#: admin/settings/template-widget/readmore-settings.php:253
 msgid "Hyperlink Styling"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:238
-#: admin/settings/template-2/readmore-settings.php:254
-#: admin/settings/template-card/readmore-settings.php:254
-#: admin/settings/template-widget/readmore-settings.php:254
+#: admin/settings/template-1/readmore-settings.php:243
+#: admin/settings/template-2/readmore-settings.php:258
+#: admin/settings/template-card/readmore-settings.php:258
+#: admin/settings/template-widget/readmore-settings.php:258
 msgid "Hyperlink Text"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:244
-#: admin/settings/template-2/readmore-settings.php:260
-#: admin/settings/template-card/readmore-settings.php:260
-#: admin/settings/template-widget/readmore-settings.php:260
+#: admin/settings/template-1/readmore-settings.php:249
+#: admin/settings/template-2/readmore-settings.php:264
+#: admin/settings/template-card/readmore-settings.php:264
+#: admin/settings/template-widget/readmore-settings.php:264
 msgid "Hyperlink Font"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:251
-#: admin/settings/template-2/readmore-settings.php:267
-#: admin/settings/template-card/readmore-settings.php:267
-#: admin/settings/template-widget/readmore-settings.php:267
+#: admin/settings/template-1/readmore-settings.php:256
+#: admin/settings/template-2/readmore-settings.php:271
+#: admin/settings/template-card/readmore-settings.php:271
+#: admin/settings/template-widget/readmore-settings.php:271
 msgid "Hyperlink hover Colour"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:258
-#: admin/settings/template-2/readmore-settings.php:274
-#: admin/settings/template-card/readmore-settings.php:274
-#: admin/settings/template-widget/readmore-settings.php:274
+#: admin/settings/template-1/readmore-settings.php:263
+#: admin/settings/template-2/readmore-settings.php:278
+#: admin/settings/template-card/readmore-settings.php:278
+#: admin/settings/template-widget/readmore-settings.php:278
 msgid "Button Styling"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:263
-#: admin/settings/template-2/readmore-settings.php:279
-#: admin/settings/template-card/readmore-settings.php:279
-#: admin/settings/template-widget/readmore-settings.php:279
+#: admin/settings/template-1/readmore-settings.php:268
+#: admin/settings/template-2/readmore-settings.php:283
+#: admin/settings/template-card/readmore-settings.php:283
+#: admin/settings/template-widget/readmore-settings.php:283
 msgid "Button Text"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:269
-#: admin/settings/template-2/readmore-settings.php:285
-#: admin/settings/template-card/readmore-settings.php:285
-#: admin/settings/template-widget/readmore-settings.php:285
+#: admin/settings/template-1/readmore-settings.php:274
+#: admin/settings/template-2/readmore-settings.php:289
+#: admin/settings/template-card/readmore-settings.php:289
+#: admin/settings/template-widget/readmore-settings.php:289
 msgid "Button Padding"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:270
-#: admin/settings/template-2/readmore-settings.php:286
-#: admin/settings/template-card/readmore-settings.php:286
-#: admin/settings/template-widget/readmore-settings.php:286
+#: admin/settings/template-1/readmore-settings.php:275
+#: admin/settings/template-2/readmore-settings.php:290
+#: admin/settings/template-card/readmore-settings.php:290
+#: admin/settings/template-widget/readmore-settings.php:290
 msgid "Padding from Button text to Button border"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:275
-#: admin/settings/template-2/readmore-settings.php:291
-#: admin/settings/template-card/readmore-settings.php:291
-#: admin/settings/template-widget/readmore-settings.php:291
+#: admin/settings/template-1/readmore-settings.php:280
+#: admin/settings/template-2/readmore-settings.php:295
+#: admin/settings/template-card/readmore-settings.php:295
+#: admin/settings/template-widget/readmore-settings.php:295
 msgid "Top/Bottom"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:281
-#: admin/settings/template-2/readmore-settings.php:297
-#: admin/settings/template-card/readmore-settings.php:297
-#: admin/settings/template-widget/readmore-settings.php:297
+#: admin/settings/template-1/readmore-settings.php:286
+#: admin/settings/template-2/readmore-settings.php:301
+#: admin/settings/template-card/readmore-settings.php:301
+#: admin/settings/template-widget/readmore-settings.php:301
 msgid "Left/Right"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:288
-#: admin/settings/template-2/readmore-settings.php:304
-#: admin/settings/template-card/readmore-settings.php:304
-#: admin/settings/template-widget/readmore-settings.php:304
+#: admin/settings/template-1/readmore-settings.php:293
+#: admin/settings/template-2/readmore-settings.php:308
+#: admin/settings/template-card/readmore-settings.php:308
+#: admin/settings/template-widget/readmore-settings.php:308
 msgid "Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:295
-#: admin/settings/template-2/readmore-settings.php:311
-#: admin/settings/template-card/readmore-settings.php:311
-#: admin/settings/template-widget/readmore-settings.php:311
+#: admin/settings/template-1/readmore-settings.php:300
+#: admin/settings/template-2/readmore-settings.php:315
+#: admin/settings/template-card/readmore-settings.php:315
+#: admin/settings/template-widget/readmore-settings.php:315
 msgid "Background Colour Gradient From"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:303
-#: admin/settings/template-2/readmore-settings.php:319
-#: admin/settings/template-card/readmore-settings.php:319
-#: admin/settings/template-widget/readmore-settings.php:319
+#: admin/settings/template-1/readmore-settings.php:308
+#: admin/settings/template-2/readmore-settings.php:323
+#: admin/settings/template-card/readmore-settings.php:323
+#: admin/settings/template-widget/readmore-settings.php:323
 msgid "Background Colour Gradient To"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:310
-#: admin/settings/template-2/readmore-settings.php:326
-#: admin/settings/template-card/readmore-settings.php:326
-#: admin/settings/template-widget/readmore-settings.php:326
+#: admin/settings/template-1/readmore-settings.php:315
+#: admin/settings/template-2/readmore-settings.php:330
+#: admin/settings/template-card/readmore-settings.php:330
+#: admin/settings/template-widget/readmore-settings.php:330
 msgid "Button Border"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:316
-#: admin/settings/template-2/readmore-settings.php:332
-#: admin/settings/template-card/readmore-settings.php:332
-#: admin/settings/template-widget/readmore-settings.php:332
+#: admin/settings/template-1/readmore-settings.php:321
+#: admin/settings/template-2/readmore-settings.php:336
+#: admin/settings/template-card/readmore-settings.php:336
+#: admin/settings/template-widget/readmore-settings.php:336
 msgid "Button Font"
 msgstr ""
 
-#: admin/settings/template-1/readmore-settings.php:322
-#: admin/settings/template-2/readmore-settings.php:338
-#: admin/settings/template-card/readmore-settings.php:338
-#: admin/settings/template-widget/readmore-settings.php:338
+#: admin/settings/template-1/readmore-settings.php:327
+#: admin/settings/template-2/readmore-settings.php:342
+#: admin/settings/template-card/readmore-settings.php:342
+#: admin/settings/template-widget/readmore-settings.php:342
 msgid "Button Shadow"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:81
-#: admin/settings/template-2/shortcode-settings.php:81
+#: admin/settings/template-1/shortcode-settings.php:89
+#: admin/settings/template-2/shortcode-settings.php:89
 msgid "Shortcode Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:82
-#: admin/settings/template-2/shortcode-settings.php:82
+#: admin/settings/template-1/shortcode-settings.php:90
+#: admin/settings/template-2/shortcode-settings.php:90
 msgid "Error: Shortcode Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:83
-#: admin/settings/template-2/shortcode-settings.php:83
+#: admin/settings/template-1/shortcode-settings.php:91
+#: admin/settings/template-2/shortcode-settings.php:91
 msgid "Shortcode Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:180
-#: admin/settings/template-2/shortcode-settings.php:195
+#: admin/settings/template-1/shortcode-settings.php:185
+#: admin/settings/template-2/shortcode-settings.php:199
 msgid "Slider Description Text"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:181
-#: admin/settings/template-2/shortcode-settings.php:196
-msgid ""
-"The a3 Responsive Slider shortcode embed tool on all post types and pages "
-"allows you to add a custom slider description that shows below the slider. "
-"The settings below enable you to style the description text and it's "
-"container to match this skin."
+#: admin/settings/template-1/shortcode-settings.php:186
+#: admin/settings/template-2/shortcode-settings.php:200
+msgid "The a3 Responsive Slider shortcode embed tool on all post types and pages allows you to add a custom slider description that shows below the slider. The settings below enable you to style the description text and it's container to match this skin."
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:185
-#: admin/settings/template-2/shortcode-settings.php:200
+#: admin/settings/template-1/shortcode-settings.php:190
+#: admin/settings/template-2/shortcode-settings.php:204
 msgid "Description Text Align"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:197
-#: admin/settings/template-2/shortcode-settings.php:212
+#: admin/settings/template-1/shortcode-settings.php:202
+#: admin/settings/template-2/shortcode-settings.php:216
 msgid "Description Font"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:204
-#: admin/settings/template-2/shortcode-settings.php:219
+#: admin/settings/template-1/shortcode-settings.php:209
+#: admin/settings/template-2/shortcode-settings.php:223
 msgid "Description Container"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:209
-#: admin/settings/template-2/shortcode-settings.php:224
+#: admin/settings/template-1/shortcode-settings.php:214
+#: admin/settings/template-2/shortcode-settings.php:228
 msgid "Description Container Padding"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:238
-#: admin/settings/template-2/shortcode-settings.php:253
+#: admin/settings/template-1/shortcode-settings.php:243
+#: admin/settings/template-2/shortcode-settings.php:257
 msgid "Description Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:245
-#: admin/settings/template-2/shortcode-settings.php:260
+#: admin/settings/template-1/shortcode-settings.php:250
+#: admin/settings/template-2/shortcode-settings.php:264
 msgid "Description Container Background Transparency"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:255
-#: admin/settings/template-2/shortcode-settings.php:270
+#: admin/settings/template-1/shortcode-settings.php:260
+#: admin/settings/template-2/shortcode-settings.php:274
 msgid "Description Container Border"
 msgstr ""
 
-#: admin/settings/template-1/shortcode-settings.php:261
-#: admin/settings/template-2/shortcode-settings.php:276
+#: admin/settings/template-1/shortcode-settings.php:266
+#: admin/settings/template-2/shortcode-settings.php:280
 msgid "Description Container Shadow"
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:81
-#: admin/settings/template-2/slider-styles-settings.php:81
+#: admin/settings/template-1/slider-styles-settings.php:89
+#: admin/settings/template-2/slider-styles-settings.php:89
 msgid "Container Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:82
-#: admin/settings/template-2/slider-styles-settings.php:82
+#: admin/settings/template-1/slider-styles-settings.php:90
+#: admin/settings/template-2/slider-styles-settings.php:90
 msgid "Error: Container Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:83
-#: admin/settings/template-2/slider-styles-settings.php:83
+#: admin/settings/template-1/slider-styles-settings.php:91
+#: admin/settings/template-2/slider-styles-settings.php:91
 msgid "Container Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:136
-#: admin/settings/template-1/slider-styles-settings.php:180
-#: admin/settings/template-2/slider-styles-settings.php:151
-#: admin/settings/template-2/slider-styles-settings.php:195
+#: admin/settings/template-1/slider-styles-settings.php:142
+#: admin/settings/template-1/slider-styles-settings.php:185
+#: admin/settings/template-2/slider-styles-settings.php:156
+#: admin/settings/template-2/slider-styles-settings.php:199
 msgid "Container"
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:184
-#: admin/settings/template-2/slider-styles-settings.php:199
+#: admin/settings/template-1/slider-styles-settings.php:189
+#: admin/settings/template-2/slider-styles-settings.php:203
 msgid "Slider Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:191
-#: admin/settings/template-2/slider-styles-settings.php:206
+#: admin/settings/template-1/slider-styles-settings.php:196
+#: admin/settings/template-2/slider-styles-settings.php:210
 msgid "Slider Container Border"
 msgstr ""
 
-#: admin/settings/template-1/slider-styles-settings.php:197
-#: admin/settings/template-2/slider-styles-settings.php:212
+#: admin/settings/template-1/slider-styles-settings.php:202
+#: admin/settings/template-2/slider-styles-settings.php:216
 msgid "Slider Container Shadow"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:81
-#: admin/settings/template-2/title-settings.php:81
-#: admin/settings/template-card/title-settings.php:81
-#: admin/settings/template-mobile/title-settings.php:81
-#: admin/settings/template-widget/title-settings.php:81
+#: admin/settings/template-1/title-settings.php:89
+#: admin/settings/template-2/title-settings.php:89
+#: admin/settings/template-card/title-settings.php:89
+#: admin/settings/template-mobile/title-settings.php:89
+#: admin/settings/template-widget/title-settings.php:89
 msgid "Image Title Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:82
-#: admin/settings/template-2/title-settings.php:82
-#: admin/settings/template-card/title-settings.php:82
-#: admin/settings/template-mobile/title-settings.php:82
-#: admin/settings/template-widget/title-settings.php:82
+#: admin/settings/template-1/title-settings.php:90
+#: admin/settings/template-2/title-settings.php:90
+#: admin/settings/template-card/title-settings.php:90
+#: admin/settings/template-mobile/title-settings.php:90
+#: admin/settings/template-widget/title-settings.php:90
 msgid "Error: Image Title Settings can not save."
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:83
-#: admin/settings/template-2/title-settings.php:83
-#: admin/settings/template-card/title-settings.php:83
-#: admin/settings/template-mobile/title-settings.php:83
-#: admin/settings/template-widget/title-settings.php:83
+#: admin/settings/template-1/title-settings.php:91
+#: admin/settings/template-2/title-settings.php:91
+#: admin/settings/template-card/title-settings.php:91
+#: admin/settings/template-mobile/title-settings.php:91
+#: admin/settings/template-widget/title-settings.php:91
 msgid "Image Title Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:138
-#: admin/settings/template-2/title-settings.php:153
-#: admin/settings/template-card/title-settings.php:153
-#: admin/settings/template-mobile/title-settings.php:153
-#: admin/settings/template-widget/title-settings.php:153
-#: admin/tabs/card-skin/title-tab.php:78
-#: admin/tabs/template-mobile/title-tab.php:78
-#: admin/tabs/template-widget/title-tab.php:78
+#: admin/settings/template-1/title-settings.php:144
+#: admin/settings/template-2/title-settings.php:158
+#: admin/settings/template-card/title-settings.php:158
+#: admin/settings/template-mobile/title-settings.php:158
+#: admin/settings/template-widget/title-settings.php:158
+#: admin/tabs/card-skin/title-tab.php:82
+#: admin/tabs/template-mobile/title-tab.php:82
+#: admin/tabs/template-widget/title-tab.php:82
 msgid "Image Title"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:182
-#: admin/settings/template-2/title-settings.php:197
-#: admin/settings/template-card/title-settings.php:197
-#: admin/settings/template-mobile/title-settings.php:197
-#: admin/settings/template-widget/title-settings.php:197
+#: admin/settings/template-1/title-settings.php:187
+#: admin/settings/template-2/title-settings.php:201
+#: admin/settings/template-card/title-settings.php:201
+#: admin/settings/template-mobile/title-settings.php:201
+#: admin/settings/template-widget/title-settings.php:201
 msgid "Image Title Settings"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:202
-#: admin/settings/template-2/title-settings.php:217
-#: admin/settings/template-widget/title-settings.php:217
+#: admin/settings/template-1/title-settings.php:207
+#: admin/settings/template-2/title-settings.php:221
+#: admin/settings/template-widget/title-settings.php:221
 msgid "Title Position"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:215
-#: admin/settings/template-2/title-settings.php:230
+#: admin/settings/template-1/title-settings.php:220
+#: admin/settings/template-2/title-settings.php:234
 msgid "Title Container Maximum Wide"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:225
-#: admin/settings/template-2/title-settings.php:240
-#: admin/settings/template-card/title-settings.php:247
-#: admin/settings/template-mobile/title-settings.php:246
-#: admin/settings/template-widget/title-settings.php:257
+#: admin/settings/template-1/title-settings.php:230
+#: admin/settings/template-2/title-settings.php:244
+#: admin/settings/template-card/title-settings.php:251
+#: admin/settings/template-mobile/title-settings.php:250
+#: admin/settings/template-widget/title-settings.php:261
 msgid "Title Font"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:231
-#: admin/settings/template-2/title-settings.php:246
-#: admin/settings/template-card/title-settings.php:253
-#: admin/settings/template-widget/title-settings.php:263
+#: admin/settings/template-1/title-settings.php:236
+#: admin/settings/template-2/title-settings.php:250
+#: admin/settings/template-card/title-settings.php:257
+#: admin/settings/template-widget/title-settings.php:267
 msgid "Title Hover Colour"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:237
-#: admin/settings/template-2/title-settings.php:252
+#: admin/settings/template-1/title-settings.php:242
+#: admin/settings/template-2/title-settings.php:256
 msgid "Title Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:244
-#: admin/settings/template-2/title-settings.php:259
+#: admin/settings/template-1/title-settings.php:249
+#: admin/settings/template-2/title-settings.php:263
 msgid "Title Container Background Transparency"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:254
-#: admin/settings/template-2/title-settings.php:269
+#: admin/settings/template-1/title-settings.php:259
+#: admin/settings/template-2/title-settings.php:273
 msgid "Title Container Border"
 msgstr ""
 
-#: admin/settings/template-1/title-settings.php:260
-#: admin/settings/template-2/title-settings.php:275
+#: admin/settings/template-1/title-settings.php:265
+#: admin/settings/template-2/title-settings.php:279
 msgid "Title Container Shadow"
 msgstr ""
 
-#: admin/settings/template-2/global-settings.php:203
+#: admin/settings/template-2/global-settings.php:207
 msgid "Template 2"
 msgstr ""
 
-#: admin/settings/template-2/global-settings.php:208
-#: admin/settings/template-card/global-settings.php:200
+#: admin/settings/template-2/global-settings.php:212
+#: admin/settings/template-card/global-settings.php:204
 msgid "Activate Template"
 msgstr ""
 
-#: admin/settings/template-2/readmore-settings.php:197
-#: admin/settings/template-card/readmore-settings.php:197
-#: admin/settings/template-widget/readmore-settings.php:197
+#: admin/settings/template-2/readmore-settings.php:201
+#: admin/settings/template-card/readmore-settings.php:201
+#: admin/settings/template-widget/readmore-settings.php:201
 msgid "Read More Settings"
 msgstr ""
 
-#: admin/settings/template-card/caption-settings.php:217
-#: admin/settings/template-mobile/caption-settings.php:217
-#: admin/settings/template-widget/caption-settings.php:228
+#: admin/settings/template-card/caption-settings.php:221
+#: admin/settings/template-mobile/caption-settings.php:221
+#: admin/settings/template-widget/caption-settings.php:232
 msgid "Caption Margin"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:81
+#: admin/settings/template-card/card-footer-settings.php:89
 msgid "Card Footer Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:82
+#: admin/settings/template-card/card-footer-settings.php:90
 msgid "Error: Card Footer Settings can not save."
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:83
+#: admin/settings/template-card/card-footer-settings.php:91
 msgid "Card Footer Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:153
-#: admin/tabs/card-skin/card-footer-tab.php:78
+#: admin/settings/template-card/card-footer-settings.php:158
+#: admin/tabs/card-skin/card-footer-tab.php:82
 msgid "Card Footer"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:197
+#: admin/settings/template-card/card-footer-settings.php:201
 msgid "Card Footer Settings"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:201
+#: admin/settings/template-card/card-footer-settings.php:205
 msgid "Card Footer Padding"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:230
+#: admin/settings/template-card/card-footer-settings.php:234
 msgid "Card Footer Background Colour"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:238
+#: admin/settings/template-card/card-footer-settings.php:242
 msgid "Card Footer Top Border Type"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:245
+#: admin/settings/template-card/card-footer-settings.php:249
 msgid "Cog Border"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:246
+#: admin/settings/template-card/card-footer-settings.php:250
 msgid "Manual Border"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:254
+#: admin/settings/template-card/card-footer-settings.php:258
 msgid "Card Footer Top Border"
 msgstr ""
 
-#: admin/settings/template-card/card-footer-settings.php:260
+#: admin/settings/template-card/card-footer-settings.php:264
 msgid "Card Footer Shadow"
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:81
-#: admin/settings/template-mobile/slider-styles-settings.php:81
-#: admin/settings/template-widget/slider-styles-settings.php:81
+#: admin/settings/template-card/slider-styles-settings.php:89
+#: admin/settings/template-mobile/slider-styles-settings.php:89
+#: admin/settings/template-widget/slider-styles-settings.php:89
 msgid "Card Container Settings successfully saved."
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:82
-#: admin/settings/template-mobile/slider-styles-settings.php:82
-#: admin/settings/template-widget/slider-styles-settings.php:82
+#: admin/settings/template-card/slider-styles-settings.php:90
+#: admin/settings/template-mobile/slider-styles-settings.php:90
+#: admin/settings/template-widget/slider-styles-settings.php:90
 msgid "Error: Card Container Settings can not save."
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:83
-#: admin/settings/template-mobile/slider-styles-settings.php:83
-#: admin/settings/template-widget/slider-styles-settings.php:83
+#: admin/settings/template-card/slider-styles-settings.php:91
+#: admin/settings/template-mobile/slider-styles-settings.php:91
+#: admin/settings/template-widget/slider-styles-settings.php:91
 msgid "Card Container Settings successfully reseted."
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:151
-#: admin/settings/template-mobile/slider-styles-settings.php:151
-#: admin/settings/template-widget/slider-styles-settings.php:151
-#: admin/tabs/card-skin/card-container-tab.php:78
-#: admin/tabs/template-mobile/slider-styles-tab.php:78
-#: admin/tabs/template-widget/slider-styles-tab.php:78
+#: admin/settings/template-card/slider-styles-settings.php:156
+#: admin/settings/template-mobile/slider-styles-settings.php:156
+#: admin/settings/template-widget/slider-styles-settings.php:156
+#: admin/tabs/card-skin/card-container-tab.php:82
+#: admin/tabs/template-mobile/slider-styles-tab.php:82
+#: admin/tabs/template-widget/slider-styles-tab.php:82
 msgid "Card Container"
-msgstr ""
-
-#: admin/settings/template-card/slider-styles-settings.php:195
-#: admin/settings/template-mobile/slider-styles-settings.php:195
-#: admin/settings/template-widget/slider-styles-settings.php:195
-msgid "Card Container Settings"
 msgstr ""
 
 #: admin/settings/template-card/slider-styles-settings.php:199
 #: admin/settings/template-mobile/slider-styles-settings.php:199
 #: admin/settings/template-widget/slider-styles-settings.php:199
+msgid "Card Container Settings"
+msgstr ""
+
+#: admin/settings/template-card/slider-styles-settings.php:203
+#: admin/settings/template-mobile/slider-styles-settings.php:203
+#: admin/settings/template-widget/slider-styles-settings.php:203
 msgid "Card Container Margin"
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:228
-#: admin/settings/template-mobile/slider-styles-settings.php:257
-#: admin/settings/template-widget/slider-styles-settings.php:257
+#: admin/settings/template-card/slider-styles-settings.php:232
+#: admin/settings/template-mobile/slider-styles-settings.php:261
+#: admin/settings/template-widget/slider-styles-settings.php:261
 msgid "Card Container Background Colour"
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:235
-#: admin/settings/template-mobile/slider-styles-settings.php:264
-#: admin/settings/template-widget/slider-styles-settings.php:264
+#: admin/settings/template-card/slider-styles-settings.php:239
+#: admin/settings/template-mobile/slider-styles-settings.php:268
+#: admin/settings/template-widget/slider-styles-settings.php:268
 msgid "Card Container Border"
 msgstr ""
 
-#: admin/settings/template-card/slider-styles-settings.php:241
-#: admin/settings/template-mobile/slider-styles-settings.php:270
-#: admin/settings/template-widget/slider-styles-settings.php:270
+#: admin/settings/template-card/slider-styles-settings.php:245
+#: admin/settings/template-mobile/slider-styles-settings.php:274
+#: admin/settings/template-widget/slider-styles-settings.php:274
 msgid "Card Container Shadow"
 msgstr ""
 
-#: admin/settings/template-card/title-settings.php:218
-#: admin/settings/template-mobile/title-settings.php:217
-#: admin/settings/template-widget/title-settings.php:228
+#: admin/settings/template-card/title-settings.php:222
+#: admin/settings/template-mobile/title-settings.php:221
+#: admin/settings/template-widget/title-settings.php:232
 msgid "Title Margin"
 msgstr ""
 
-#: admin/settings/template-mobile/pager-settings.php:233
+#: admin/settings/template-mobile/pager-settings.php:237
 msgid "Pager Container Padding"
 msgstr ""
 
-#: admin/settings/template-mobile/pager-settings.php:292
+#: admin/settings/template-mobile/pager-settings.php:296
 msgid "Pager Font"
 msgstr ""
 
-#: admin/settings/template-mobile/slider-styles-settings.php:228
-#: admin/settings/template-widget/slider-styles-settings.php:228
+#: admin/settings/template-mobile/slider-styles-settings.php:232
+#: admin/settings/template-widget/slider-styles-settings.php:232
 msgid "Card Container Padding"
 msgstr ""
 
-#: admin/settings/template-widget/caption-settings.php:222
-#: admin/settings/template-widget/title-settings.php:222
+#: admin/settings/template-widget/caption-settings.php:226
+#: admin/settings/template-widget/title-settings.php:226
 msgid "Above Slider"
 msgstr ""
 
-#: admin/settings/template-widget/caption-settings.php:223
-#: admin/settings/template-widget/title-settings.php:223
+#: admin/settings/template-widget/caption-settings.php:227
+#: admin/settings/template-widget/title-settings.php:227
 msgid "Below Slider"
 msgstr ""
 
-#: admin/settings/template-widget/global-settings.php:198
-msgid ""
-"Note - sliders that use This Widget Skin cannot be embedded by shortcode"
-msgstr ""
-
-#: classes/a3-rslider-custom-post.php:13 classes/a3-rslider-custom-post.php:15
-#: classes/a3-rslider-custom-post.php:227
-msgid "Folders"
-msgstr ""
-
-#: classes/a3-rslider-custom-post.php:16
-msgid "Folder"
-msgstr ""
-
-#: classes/a3-rslider-custom-post.php:17
-msgid "Search Folders"
-msgstr ""
-
-#: classes/a3-rslider-custom-post.php:18
-msgid "Popular Folders"
+#: admin/settings/template-widget/global-settings.php:202
+msgid "Note - sliders that use This Widget Skin cannot be embedded by shortcode"
 msgstr ""
 
 #: classes/a3-rslider-custom-post.php:19
-msgid "Parent Folder"
-msgstr ""
-
-#: classes/a3-rslider-custom-post.php:20
-msgid "Parent Folder:"
-msgstr ""
-
 #: classes/a3-rslider-custom-post.php:21
-msgid "All Folders"
+#: classes/a3-rslider-custom-post.php:233
+msgid "Folders"
 msgstr ""
 
 #: classes/a3-rslider-custom-post.php:22
-msgid "Edit Folder"
+msgid "Folder"
 msgstr ""
 
 #: classes/a3-rslider-custom-post.php:23
-msgid "Update Folder"
+msgid "Search Folders"
 msgstr ""
 
 #: classes/a3-rslider-custom-post.php:24
-msgid "Add New Folder"
+msgid "Popular Folders"
 msgstr ""
 
 #: classes/a3-rslider-custom-post.php:25
+msgid "Parent Folder"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:26
+msgid "Parent Folder:"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:27
+msgid "All Folders"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:28
+msgid "Edit Folder"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:29
+msgid "Update Folder"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:30
+msgid "Add New Folder"
+msgstr ""
+
+#: classes/a3-rslider-custom-post.php:31
 msgid "New Folder Name"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:34 classes/a3-rslider-custom-post.php:37
+#: classes/a3-rslider-custom-post.php:40
+#: classes/a3-rslider-custom-post.php:43
 msgid "All Sliders"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:35
+#: classes/a3-rslider-custom-post.php:41
 msgid "Slider"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:36
+#: classes/a3-rslider-custom-post.php:42
 msgid "Responsive Slider"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:40
+#: classes/a3-rslider-custom-post.php:46
 msgid "Edit"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:42
+#: classes/a3-rslider-custom-post.php:48
 msgid "New Slider"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:43
+#: classes/a3-rslider-custom-post.php:49
 msgid "View"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:44
+#: classes/a3-rslider-custom-post.php:50
 msgid "View Slider"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:45
+#: classes/a3-rslider-custom-post.php:51
 msgid "Search Sliders"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:46
+#: classes/a3-rslider-custom-post.php:52
 msgid "No Sliders Found"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:47
+#: classes/a3-rslider-custom-post.php:53
 msgid "No Sliders found in Trash"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:48
+#: classes/a3-rslider-custom-post.php:54
 msgid "Parent"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:64
+#: classes/a3-rslider-custom-post.php:70
 msgid "Sliders Custom Post Type"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:136
+#: classes/a3-rslider-custom-post.php:142
 msgid "Show all folders"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:153
-#: classes/a3-rslider-custom-post.php:155
+#: classes/a3-rslider-custom-post.php:159
+#: classes/a3-rslider-custom-post.php:161
 msgid "Uncategorized"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:163
+#: classes/a3-rslider-custom-post.php:169
 msgid "Show all skins"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:224
+#: classes/a3-rslider-custom-post.php:230
 msgid "Slider Thumbnail"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:225
+#: classes/a3-rslider-custom-post.php:231
 msgid "Name"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:226
+#: classes/a3-rslider-custom-post.php:232
 msgid "Skin"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:228
+#: classes/a3-rslider-custom-post.php:234
 msgid "Date"
 msgstr ""
 
-#: classes/a3-rslider-custom-post.php:229
+#: classes/a3-rslider-custom-post.php:235
 msgid "Slides "
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:21
+#: classes/a3-rslider-duplicate.php:28
 msgid "Make a duplicate from this slider"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:22 classes/a3-rslider-duplicate.php:39
+#: classes/a3-rslider-duplicate.php:29
+#: classes/a3-rslider-duplicate.php:46
 msgid "Duplicate"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:46
+#: classes/a3-rslider-duplicate.php:53
 msgid "No slider to duplicate has been supplied!"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:66
+#: classes/a3-rslider-duplicate.php:76
 msgid "Slider creation failed, could not find original slider:"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:100
+#: classes/a3-rslider-duplicate.php:108
 msgid "(Copy)"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:6 includes/customized_style.php:7
+#: classes/a3-rslider-functions.php:12
+#: includes/customized_style.php:6
 msgid "Default Skin"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:7
+#: classes/a3-rslider-functions.php:13
 msgid "Skin 2"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:8
+#: classes/a3-rslider-functions.php:14
 msgid "Card Skin"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:9
+#: classes/a3-rslider-functions.php:15
 msgid "Widget Skin"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:10
+#: classes/a3-rslider-functions.php:16
 msgid "Touch Mobile Skin"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:22
+#: classes/a3-rslider-functions.php:28
 msgid "Your template is not existed"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:28 classes/a3-rslider-functions.php:46
-#: shortcodes/class-rslider-shortcodes.php:124
+#: classes/a3-rslider-functions.php:34
+#: classes/a3-rslider-functions.php:52
+#: shortcodes/class-rslider-shortcodes.php:131
 msgid "None"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:30 classes/a3-rslider-functions.php:47
+#: classes/a3-rslider-functions.php:36
+#: classes/a3-rslider-functions.php:53
 msgid "Fade"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:31 classes/a3-rslider-functions.php:48
+#: classes/a3-rslider-functions.php:37
+#: classes/a3-rslider-functions.php:54
 msgid "Fade Out"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:32 classes/a3-rslider-functions.php:49
+#: classes/a3-rslider-functions.php:38
+#: classes/a3-rslider-functions.php:55
 msgid "Scroll Horizontal"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:33 classes/a3-rslider-functions.php:50
+#: classes/a3-rslider-functions.php:39
+#: classes/a3-rslider-functions.php:56
 msgid "Scroll Vertical"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:34
+#: classes/a3-rslider-functions.php:40
 msgid "Flip Horizontal"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:35
+#: classes/a3-rslider-functions.php:41
 msgid "Flip Vertical"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:36
+#: classes/a3-rslider-functions.php:42
 msgid "Shuffle"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:37
+#: classes/a3-rslider-functions.php:43
 msgid "Tile Slide"
 msgstr ""
 
-#: classes/a3-rslider-functions.php:38
+#: classes/a3-rslider-functions.php:44
 msgid "Tile Blind"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:196
+#: classes/a3-rslider-hook-filter.php:185
 msgid "Thanks for choosing to install the a3 Responsive Slider Lite."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:197
+#: classes/a3-rslider-hook-filter.php:186
 msgid "What is the Yellow border sections about?"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:198
-msgid ""
-"Inside the Yellow border you will see the settings for the a3 Responsive "
-"Slider Pro version plugin. You can see the settings but they are not active."
+#: classes/a3-rslider-hook-filter.php:187
+msgid "Inside the Yellow border you will see the settings for the a3 Responsive Slider Pro version plugin. You can see the settings but they are not active."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:200
+#: classes/a3-rslider-hook-filter.php:189
 msgid "a3 Responsive Slider Pro"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:202
+#: classes/a3-rslider-hook-filter.php:191
 msgid "Activates Youtube Video Slides."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:203
+#: classes/a3-rslider-hook-filter.php:192
 msgid "Activates Ken Burns transition Effect."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:204
+#: classes/a3-rslider-hook-filter.php:193
 msgid "Activates the 2nd custom Slider Skin."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:205
+#: classes/a3-rslider-hook-filter.php:194
 msgid "Activates the custom Card Skin."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:206
+#: classes/a3-rslider-hook-filter.php:195
 msgid "Activates the custom Widget Skin."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:207
+#: classes/a3-rslider-hook-filter.php:196
 msgid "Activates the custom Touch Mobile Skin."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:208
+#: classes/a3-rslider-hook-filter.php:197
 msgid "Access to the plugins a3rev support forum."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:211
+#: classes/a3-rslider-hook-filter.php:200
 msgid "If you are trailing the Pro version must:"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:213
+#: classes/a3-rslider-hook-filter.php:202
 msgid "DEACTIVATE the Lite BEFORE installing and activating another version."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:214
+#: classes/a3-rslider-hook-filter.php:203
 msgid "If you don't you will get a FATAL ERROR."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:215
-msgid ""
-"All data - sliders, settings and activations will be present in the newly "
-"activated version."
+#: classes/a3-rslider-hook-filter.php:204
+msgid "All data - sliders, settings and activations will be present in the newly activated version."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:216
-msgid ""
-"WARNING - If you DELETE this plugin BEFORE you activate another version of "
-"the slider, all slider settings will be lost."
+#: classes/a3-rslider-hook-filter.php:205
+msgid "WARNING - If you DELETE this plugin BEFORE you activate another version of the slider, all slider settings will be lost."
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:220
+#: classes/a3-rslider-hook-filter.php:209
 msgid "More a3rev Free WordPress plugins"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:223
+#: classes/a3-rslider-hook-filter.php:212
 msgid "a3 Lazy Load"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:223
-#: classes/a3-rslider-hook-filter.php:224
+#: classes/a3-rslider-hook-filter.php:212
+#: classes/a3-rslider-hook-filter.php:213
 msgid "New Plugin"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:224
+#: classes/a3-rslider-hook-filter.php:213
 msgid "a3 Portfolio"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:225
+#: classes/a3-rslider-hook-filter.php:214
 msgid "WP Email Template"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:226
+#: classes/a3-rslider-hook-filter.php:215
 msgid "Contact Us Page - Contact People"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:227
+#: classes/a3-rslider-hook-filter.php:216
 msgid "Page View Count"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:241
+#: classes/a3-rslider-hook-filter.php:229
 msgid "Documentation"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:242
+#: classes/a3-rslider-hook-filter.php:230
 msgid "Support"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:249
+#: classes/a3-rslider-hook-filter.php:236
 msgid "Go to Support Forum"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:255
+#: classes/a3-rslider-hook-filter.php:242
 msgid "Free WordPress Plugins"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:262
+#: classes/a3-rslider-hook-filter.php:249
 msgid "Free WooCommerce Plugins"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:269
+#: classes/a3-rslider-hook-filter.php:256
 msgid "Is this plugin is just what you needed? If so"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:270
+#: classes/a3-rslider-hook-filter.php:257
 msgid "Submit Review for Plugin on WordPress"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:277
+#: classes/a3-rslider-hook-filter.php:264
 msgid "Connect with us via"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:278
+#: classes/a3-rslider-hook-filter.php:265
 msgid "a3rev Facebook"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:279
+#: classes/a3-rslider-hook-filter.php:266
 msgid "a3rev Twitter"
 msgstr ""
 
-#: classes/a3-rslider-hook-filter.php:290
-#: shortcodes/class-rslider-shortcodes.php:77
+#: classes/a3-rslider-hook-filter.php:277
+#: shortcodes/class-rslider-shortcodes.php:84
 msgid "Sliders"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:77
+#: shortcodes/class-rslider-shortcodes.php:84
 msgid "Insert shortcode"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:103
+#: shortcodes/class-rslider-shortcodes.php:110
 msgid "Insert Responsive Slider"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:105
-#: widgets/class-rslider-widgets.php:101
+#: shortcodes/class-rslider-shortcodes.php:112
+#: widgets/class-rslider-widgets.php:107
 msgid "Select Slider"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:108
+#: shortcodes/class-rslider-shortcodes.php:115
 msgid "Please select..."
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:121
+#: shortcodes/class-rslider-shortcodes.php:128
 msgid "Description"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:121
+#: shortcodes/class-rslider-shortcodes.php:128
 msgid "Enter the description that show at bottom of Slider"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:122
+#: shortcodes/class-rslider-shortcodes.php:129
 msgid "Slider Alignment"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:125
+#: shortcodes/class-rslider-shortcodes.php:132
 msgid "Left - wrap"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:126
+#: shortcodes/class-rslider-shortcodes.php:133
 msgid "Left - no wrap"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:128
+#: shortcodes/class-rslider-shortcodes.php:135
 msgid "Right - wrap"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:129
+#: shortcodes/class-rslider-shortcodes.php:136
 msgid "Right - no wrap"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:130
+#: shortcodes/class-rslider-shortcodes.php:137
 msgid "Wrap is text wrap like images"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:131
+#: shortcodes/class-rslider-shortcodes.php:138
 msgid "Slider Width"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:137
+#: shortcodes/class-rslider-shortcodes.php:144
 msgid "Slider Tall Type"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:141
+#: shortcodes/class-rslider-shortcodes.php:148
 msgid "Slider Height"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:143
+#: shortcodes/class-rslider-shortcodes.php:150
 msgid "Slider Margin"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:144
-#: shortcodes/class-rslider-shortcodes.php:150
+#: shortcodes/class-rslider-shortcodes.php:151
+#: shortcodes/class-rslider-shortcodes.php:157
 msgid "Above"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:145
-#: shortcodes/class-rslider-shortcodes.php:151
+#: shortcodes/class-rslider-shortcodes.php:152
+#: shortcodes/class-rslider-shortcodes.php:158
 msgid "Below"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:149
+#: shortcodes/class-rslider-shortcodes.php:156
 msgid "Description Container Margin"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:157
+#: shortcodes/class-rslider-shortcodes.php:164
 msgid "Insert Shortcode"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:158
+#: shortcodes/class-rslider-shortcodes.php:165
 msgid "Cancel"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:179
+#: shortcodes/class-rslider-shortcodes.php:186
 msgid "Please select Slider"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:392
+#: shortcodes/class-rslider-shortcodes.php:417
 msgid "All"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:392
+#: shortcodes/class-rslider-shortcodes.php:417
 msgid "have this slider is embed into content"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:407
+#: shortcodes/class-rslider-shortcodes.php:432
 msgid "Remove the shortcode from the content of this post"
 msgstr ""
 
-#: shortcodes/class-rslider-shortcodes.php:407
+#: shortcodes/class-rslider-shortcodes.php:432
 msgid "Remove Shortcode"
 msgstr ""
 
-#: widgets/class-rslider-widgets.php:16
+#: widgets/class-rslider-widgets.php:22
 msgid "Use this widget to add A3 responsive slider as a widget."
-msgstr ""
-
-#: widgets/class-rslider-widgets.php:19
-msgid "a3 Responsive Slider"
 msgstr ""
