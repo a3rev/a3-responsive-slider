@@ -165,7 +165,7 @@ class Display
 							$first_img = str_replace( $upload_dir[ 'baseurl' ], $upload_dir[ 'basedir' ], $first_img );
 							$_size     = version_compare( get_bloginfo( 'version' ), '5.7', '>=' ) ? wp_getimagesize( $first_img ) : @getimagesize( $first_img );
 						?>
-			        	<div class="cycle-sentinel"><img class="cycle-sentinel" style="<?php if ( ! $fill_width ) { ?>width:<?php echo $_size[0]; ?>px; max-height:<?php echo $_size[1]; ?>px;<?php } elseif ( ! empty( $_size[0] ) && ! empty( $_size[1] ) ) { ?>aspect-ratio:<?php echo (int) $_size[0]; ?>/<?php echo (int) $_size[1]; ?>;<?php } ?>" src="<?php echo esc_url( $item->img_url ); ?>"></div>
+			        	<div class="cycle-sentinel"><img class="cycle-sentinel" style="<?php if ( ! $fill_width ) { ?>width:<?php echo (int) $_size[0]; ?>px; max-height:<?php echo (int) $_size[1]; ?>px;<?php } elseif ( ! empty( $_size[0] ) && ! empty( $_size[1] ) ) { ?>aspect-ratio:<?php echo (int) $_size[0]; ?>/<?php echo (int) $_size[1]; ?>;<?php } ?>" src="<?php echo esc_url( $item->img_url ); ?>"></div>
 						<?php break; ?>
 					<?php } ?>
 				<?php } ?>

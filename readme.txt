@@ -3,7 +3,7 @@ Contributors: a3rev, mrnugyencongtuan, a3rev Software
 Tags: responsive slider, wordpress image slider, responsive image slider, image gallery
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 2.3.7
+Stable tag: 2.3.8
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -164,6 +164,11 @@ The manual installation method involves down loading our plugin and uploading it
 
 
 == Changelog ==
+
+= 2.3.8 - 2026/12/14 =
+* Feature - Slider Skins > Dimensions > Image Width: new Fill Slider option enlarges an image that is narrower than the slider so that it fills the slider width, for sliders with Dynamic height. The default is Natural, so existing sliders do not change
+* Fix - Tile Blind transition: the strips now move at a steady rate, so a strip shows as a thin line for far less of each change
+* Tweak - The Add Slide media picker now opens on Full Size instead of the image size last used in the post editor
 
 = 2.3.7 - 2026/12/10 =
 * Fix - WordPress 7.2: the a3 menu icon in the admin sidebar now lines up with its label instead of sitting too high
