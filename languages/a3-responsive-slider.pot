@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: a3 Responsive Slider 2.3.8\n"
+"Project-Id-Version: a3 Responsive Slider 2.3.9\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/a3-responsive-slider\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T05:04:31+00:00\n"
+"POT-Creation-Date: 2026-12-14T08:41:13+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: a3-responsive-slider\n"
@@ -115,10 +115,10 @@ msgstr ""
 #: admin/admin-interface.php:2629
 #: admin/admin-interface.php:2658
 #: admin/admin-interface.php:3294
-#: admin/classes/a3-rslider-edit.php:283
-#: admin/classes/a3-rslider-edit.php:325
-#: admin/classes/a3-rslider-edit.php:403
-#: admin/classes/a3-rslider-edit.php:894
+#: admin/classes/a3-rslider-edit.php:289
+#: admin/classes/a3-rslider-edit.php:331
+#: admin/classes/a3-rslider-edit.php:409
+#: admin/classes/a3-rslider-edit.php:900
 #: admin/settings/template-1/caption-settings.php:198
 #: admin/settings/template-1/control-settings.php:198
 #: admin/settings/template-1/control-settings.php:216
@@ -179,10 +179,10 @@ msgstr ""
 #: admin/admin-interface.php:2630
 #: admin/admin-interface.php:2659
 #: admin/admin-interface.php:3295
-#: admin/classes/a3-rslider-edit.php:284
-#: admin/classes/a3-rslider-edit.php:326
-#: admin/classes/a3-rslider-edit.php:404
-#: admin/classes/a3-rslider-edit.php:895
+#: admin/classes/a3-rslider-edit.php:290
+#: admin/classes/a3-rslider-edit.php:332
+#: admin/classes/a3-rslider-edit.php:410
+#: admin/classes/a3-rslider-edit.php:901
 #: admin/settings/template-1/caption-settings.php:199
 #: admin/settings/template-1/control-settings.php:199
 #: admin/settings/template-1/control-settings.php:217
@@ -451,254 +451,254 @@ msgstr ""
 msgid "There is a new version <span class=\"a3rev-ui-new-plugin-version\">%s</span> available, <a href=\"%s\" target=\"_blank\">update now</a> or download direct from <a href=\"%s\" target=\"_blank\">My Account</a> on a3rev.com"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:131
+#: admin/classes/a3-rslider-edit.php:137
 msgid "Slider name must not empty"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:134
+#: admin/classes/a3-rslider-edit.php:140
 msgid "Slider Successfully updated."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:136
+#: admin/classes/a3-rslider-edit.php:142
 msgid "Slider Successfully created."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:139
+#: admin/classes/a3-rslider-edit.php:145
 #: classes/a3-rslider-custom-post.php:44
 #: classes/a3-rslider-custom-post.php:45
 msgid "Add New Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:140
+#: admin/classes/a3-rslider-edit.php:146
 msgid "Create"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:146
+#: admin/classes/a3-rslider-edit.php:152
 #: classes/a3-rslider-custom-post.php:47
 msgid "Edit Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:148
+#: admin/classes/a3-rslider-edit.php:154
 msgid "Update"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:166
-#: admin/classes/a3-rslider-edit.php:1001
+#: admin/classes/a3-rslider-edit.php:172
+#: admin/classes/a3-rslider-edit.php:1007
 msgid "Add Video"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:167
-#: admin/classes/a3-rslider-edit.php:1002
+#: admin/classes/a3-rslider-edit.php:173
+#: admin/classes/a3-rslider-edit.php:1008
 msgid "Add Image"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:168
-#: admin/classes/a3-rslider-edit.php:1003
+#: admin/classes/a3-rslider-edit.php:174
+#: admin/classes/a3-rslider-edit.php:1009
 #: classes/a3-rslider-custom-post.php:300
 msgid "Preview"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:168
-#: admin/classes/a3-rslider-edit.php:1003
+#: admin/classes/a3-rslider-edit.php:174
+#: admin/classes/a3-rslider-edit.php:1009
 msgid "Preview Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:173
+#: admin/classes/a3-rslider-edit.php:179
 msgid "Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:174
-#: admin/classes/a3-rslider-edit.php:340
+#: admin/classes/a3-rslider-edit.php:180
+#: admin/classes/a3-rslider-edit.php:346
 msgid "Transition Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:175
+#: admin/classes/a3-rslider-edit.php:181
 msgid "Shuffle Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:176
+#: admin/classes/a3-rslider-edit.php:182
 msgid "Tile Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:178
+#: admin/classes/a3-rslider-edit.php:184
 msgid "Embed"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:186
+#: admin/classes/a3-rslider-edit.php:192
 msgid "Slider Name"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:200
+#: admin/classes/a3-rslider-edit.php:206
 msgid "Slider Skin"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:207
+#: admin/classes/a3-rslider-edit.php:213
 #, php-format
 msgid ""
 "This Lite Version of the plugin has 1 skin available. Try \n"
 "the <a href=\"%s\" target=\"_blank\">Pro Version Free Trail</a> to activate 2nd Slider Skin, Card Skin, Widget Skin and Touch Mobile Skin."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:213
+#: admin/classes/a3-rslider-edit.php:219
 msgid "Select Template"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:237
+#: admin/classes/a3-rslider-edit.php:243
 msgid "Assign to Folders"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:243
+#: admin/classes/a3-rslider-edit.php:249
 msgid "Select Folders"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:276
+#: admin/classes/a3-rslider-edit.php:282
 msgid "Progressive"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:288
+#: admin/classes/a3-rslider-edit.php:294
 msgid "ON to apply Progressive loading for reduce the bandwidth required by your slideshow. <strong>Notice!</strong> this feature will be disabled Pager of slideshow on Desktop."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:293
+#: admin/classes/a3-rslider-edit.php:299
 msgid "Z-Index"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:303
+#: admin/classes/a3-rslider-edit.php:309
 msgid "By default, the slider allows the browser to set the slides z-index value. If you see an overlapping issue with the slider, you can manually set the slider z-index value here to resolve that."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:312
+#: admin/classes/a3-rslider-edit.php:318
 #, php-format
 msgid "Show Youtube Videos in Slider is an advanced feature Activated in the Pro Version. <a href=\"%s\" target=\"_blank\">Trial the Pro Version</a> for Fee to see if this is a feature you want."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:314
+#: admin/classes/a3-rslider-edit.php:320
 msgid "Videos in Slider"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:318
+#: admin/classes/a3-rslider-edit.php:324
 msgid "Youtube Videos"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:347
-#: admin/classes/a3-rslider-edit.php:667
+#: admin/classes/a3-rslider-edit.php:353
+#: admin/classes/a3-rslider-edit.php:673
 msgid "Select Effect"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:365
+#: admin/classes/a3-rslider-edit.php:371
 msgid "Transition Timing"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:366
+#: admin/classes/a3-rslider-edit.php:372
 msgid "Videos slider transitions are manual not auto. Be sure to use a Skin that has Controls activated for manual scroll > Next < Previous."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:369
-#: admin/classes/a3-rslider-edit.php:503
-#: admin/classes/a3-rslider-edit.php:756
+#: admin/classes/a3-rslider-edit.php:375
+#: admin/classes/a3-rslider-edit.php:509
+#: admin/classes/a3-rslider-edit.php:762
 msgid "Transition Effect Speed"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:383
-#: admin/classes/a3-rslider-edit.php:472
-#: admin/classes/a3-rslider-edit.php:492
-#: admin/classes/a3-rslider-edit.php:517
-#: admin/classes/a3-rslider-edit.php:725
-#: admin/classes/a3-rslider-edit.php:745
-#: admin/classes/a3-rslider-edit.php:770
+#: admin/classes/a3-rslider-edit.php:389
+#: admin/classes/a3-rslider-edit.php:478
+#: admin/classes/a3-rslider-edit.php:498
+#: admin/classes/a3-rslider-edit.php:523
+#: admin/classes/a3-rslider-edit.php:731
+#: admin/classes/a3-rslider-edit.php:751
+#: admin/classes/a3-rslider-edit.php:776
 msgid "second(s)"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:392
+#: admin/classes/a3-rslider-edit.php:398
 msgid "Youtube Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:396
+#: admin/classes/a3-rslider-edit.php:402
 msgid "Youtube Auto Start"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:407
+#: admin/classes/a3-rslider-edit.php:413
 msgid "ON to have videos automatically start when they are visible in the slideshow."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:414
-#: admin/classes/a3-rslider-edit.php:644
+#: admin/classes/a3-rslider-edit.php:420
+#: admin/classes/a3-rslider-edit.php:650
 msgid "Image Transition Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:418
-#: admin/classes/a3-rslider-edit.php:648
+#: admin/classes/a3-rslider-edit.php:424
+#: admin/classes/a3-rslider-edit.php:654
 msgid "Effect Type"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:425
+#: admin/classes/a3-rslider-edit.php:431
 msgid "Ken Burns"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:426
-#: admin/classes/a3-rslider-edit.php:660
+#: admin/classes/a3-rslider-edit.php:432
+#: admin/classes/a3-rslider-edit.php:666
 msgid "2D Effects"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:437
+#: admin/classes/a3-rslider-edit.php:443
 msgid "Ken Burns Effect Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:440
+#: admin/classes/a3-rslider-edit.php:446
 msgid "Ken Burns Transition Method"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:446
-#: admin/classes/a3-rslider-edit.php:698
+#: admin/classes/a3-rslider-edit.php:452
+#: admin/classes/a3-rslider-edit.php:704
 msgid "AUTO"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:447
-#: admin/classes/a3-rslider-edit.php:699
+#: admin/classes/a3-rslider-edit.php:453
+#: admin/classes/a3-rslider-edit.php:705
 msgid "MANUAL"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:458
-#: admin/classes/a3-rslider-edit.php:711
+#: admin/classes/a3-rslider-edit.php:464
+#: admin/classes/a3-rslider-edit.php:717
 msgid "Auto Start Delay"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:478
-#: admin/classes/a3-rslider-edit.php:731
+#: admin/classes/a3-rslider-edit.php:484
+#: admin/classes/a3-rslider-edit.php:737
 msgid "Time Between Transitions"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:529
+#: admin/classes/a3-rslider-edit.php:535
 msgid "Ken Burns Duration"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:544
+#: admin/classes/a3-rslider-edit.php:550
 msgid "The number of seconds to duration."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:556
+#: admin/classes/a3-rslider-edit.php:562
 msgid "Ken Burns Zoom"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:567
-#: admin/classes/a3-rslider-edit.php:594
+#: admin/classes/a3-rslider-edit.php:573
+#: admin/classes/a3-rslider-edit.php:600
 #: classes/a3-rslider-functions.php:35
 msgid "Random"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:568
+#: admin/classes/a3-rslider-edit.php:574
 msgid "Zoom Out"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:569
+#: admin/classes/a3-rslider-edit.php:575
 msgid "Zoom In"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:583
+#: admin/classes/a3-rslider-edit.php:589
 msgid "Ken Burns Start Position"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:595
+#: admin/classes/a3-rslider-edit.php:601
 #: admin/settings/template-1/caption-settings.php:212
 #: admin/settings/template-1/pager-settings.php:244
 #: admin/settings/template-1/title-settings.php:212
@@ -711,7 +711,7 @@ msgstr ""
 msgid "Top Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:596
+#: admin/classes/a3-rslider-edit.php:602
 #: admin/settings/template-1/pager-settings.php:245
 #: admin/settings/template-2/pager-settings.php:259
 #: admin/settings/template-card/pager-settings.php:259
@@ -720,7 +720,7 @@ msgstr ""
 msgid "Top Center"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:597
+#: admin/classes/a3-rslider-edit.php:603
 #: admin/settings/template-1/caption-settings.php:213
 #: admin/settings/template-1/pager-settings.php:246
 #: admin/settings/template-1/title-settings.php:213
@@ -733,19 +733,19 @@ msgstr ""
 msgid "Top Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:598
+#: admin/classes/a3-rslider-edit.php:604
 msgid "Center Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:599
+#: admin/classes/a3-rslider-edit.php:605
 msgid "Center Center"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:600
+#: admin/classes/a3-rslider-edit.php:606
 msgid "Center Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:601
+#: admin/classes/a3-rslider-edit.php:607
 #: admin/settings/template-1/caption-settings.php:214
 #: admin/settings/template-1/pager-settings.php:247
 #: admin/settings/template-1/title-settings.php:214
@@ -758,7 +758,7 @@ msgstr ""
 msgid "Bottom Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:602
+#: admin/classes/a3-rslider-edit.php:608
 #: admin/settings/template-1/pager-settings.php:248
 #: admin/settings/template-2/pager-settings.php:262
 #: admin/settings/template-card/pager-settings.php:262
@@ -767,7 +767,7 @@ msgstr ""
 msgid "Bottom Center"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:603
+#: admin/classes/a3-rslider-edit.php:609
 #: admin/settings/template-1/caption-settings.php:215
 #: admin/settings/template-1/pager-settings.php:249
 #: admin/settings/template-1/title-settings.php:215
@@ -780,104 +780,104 @@ msgstr ""
 msgid "Bottom Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:617
+#: admin/classes/a3-rslider-edit.php:623
 msgid "Ken Burns End Position"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:652
+#: admin/classes/a3-rslider-edit.php:658
 msgid "2D EFFECTS"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:689
+#: admin/classes/a3-rslider-edit.php:695
 msgid "Image Transition Timing"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:692
+#: admin/classes/a3-rslider-edit.php:698
 msgid "Transition Method"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:786
+#: admin/classes/a3-rslider-edit.php:792
 msgid "Shuffle Effect Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:790
+#: admin/classes/a3-rslider-edit.php:796
 msgid "Shuffle Left"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:800
+#: admin/classes/a3-rslider-edit.php:806
 msgid "Pixel position relative to the container's left edge to move the slide when transitioning. Set to negative to move beyond the container's left edge."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:805
+#: admin/classes/a3-rslider-edit.php:811
 msgid "Shuffle Right"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:815
+#: admin/classes/a3-rslider-edit.php:821
 msgid "Number of pixels beyond right edge of container to move the slide when transitioning."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:820
+#: admin/classes/a3-rslider-edit.php:826
 msgid "Shuffle Top"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:830
+#: admin/classes/a3-rslider-edit.php:836
 msgid "Number of pixels beyond top edge of container to move the slide when transitioning."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:839
+#: admin/classes/a3-rslider-edit.php:845
 msgid "Tile Effect Settings"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:843
+#: admin/classes/a3-rslider-edit.php:849
 msgid "Tile Count"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:858
+#: admin/classes/a3-rslider-edit.php:864
 msgid "The number of tiles to use in the transition."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:865
+#: admin/classes/a3-rslider-edit.php:871
 msgid "Tile Delay"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:880
-msgid "The number of seconds to delay each individual tile transition."
+#: admin/classes/a3-rslider-edit.php:886
+msgid "The delay before each next tile starts, in tenths of a second."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:887
+#: admin/classes/a3-rslider-edit.php:893
 msgid "Tile Vertical"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:899
+#: admin/classes/a3-rslider-edit.php:905
 msgid "Set to OFF for a horizontal transition."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:913
+#: admin/classes/a3-rslider-edit.php:919
 #: admin/settings/template-1/shortcode-settings.php:142
 #: admin/settings/template-2/shortcode-settings.php:156
 msgid "Shortcode"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:927
+#: admin/classes/a3-rslider-edit.php:933
 msgid "Template tag"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:991
+#: admin/classes/a3-rslider-edit.php:997
 #: classes/a3-rslider-custom-post.php:300
 msgid "Slider Preview"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1008
+#: admin/classes/a3-rslider-edit.php:1014
 #, php-format
 msgid "There are no Slider yet. You can create new Slider at <a href=\"%s\">here</a>."
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1018
-#: admin/classes/a3-rslider-edit.php:1034
+#: admin/classes/a3-rslider-edit.php:1024
+#: admin/classes/a3-rslider-edit.php:1040
 msgid "Add an Image"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1040
+#: admin/classes/a3-rslider-edit.php:1046
 #: admin/settings/template-1/title-settings.php:191
 #: admin/settings/template-2/title-settings.php:205
 #: admin/settings/template-card/title-settings.php:205
@@ -887,27 +887,27 @@ msgstr ""
 msgid "Title"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1046
+#: admin/classes/a3-rslider-edit.php:1052
 msgid "Youtube Code"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1047
+#: admin/classes/a3-rslider-edit.php:1053
 msgid "Example"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1051
+#: admin/classes/a3-rslider-edit.php:1057
 msgid "Alt Text"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1057
+#: admin/classes/a3-rslider-edit.php:1063
 msgid "Link URL"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1066
+#: admin/classes/a3-rslider-edit.php:1072
 msgid "Open in new tab"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1071
+#: admin/classes/a3-rslider-edit.php:1077
 #: admin/settings/template-1/caption-settings.php:191
 #: admin/settings/template-2/caption-settings.php:205
 #: admin/settings/template-card/caption-settings.php:205
@@ -916,19 +916,19 @@ msgstr ""
 msgid "Caption"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1080
+#: admin/classes/a3-rslider-edit.php:1086
 msgid "Show Read More Button/Text"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1081
+#: admin/classes/a3-rslider-edit.php:1087
 msgid "Must have link URL and caption text for Read More button / text to show"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1086
+#: admin/classes/a3-rslider-edit.php:1092
 msgid "Reorder Galleries Items"
 msgstr ""
 
-#: admin/classes/a3-rslider-edit.php:1086
+#: admin/classes/a3-rslider-edit.php:1092
 msgid "Delete Item"
 msgstr ""
 
@@ -2380,24 +2380,24 @@ msgstr ""
 msgid "Slides "
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:28
+#: classes/a3-rslider-duplicate.php:30
 msgid "Make a duplicate from this slider"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:29
-#: classes/a3-rslider-duplicate.php:46
+#: classes/a3-rslider-duplicate.php:31
+#: classes/a3-rslider-duplicate.php:48
 msgid "Duplicate"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:53
+#: classes/a3-rslider-duplicate.php:55
 msgid "No slider to duplicate has been supplied!"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:76
+#: classes/a3-rslider-duplicate.php:81
 msgid "Slider creation failed, could not find original slider:"
 msgstr ""
 
-#: classes/a3-rslider-duplicate.php:108
+#: classes/a3-rslider-duplicate.php:113
 msgid "(Copy)"
 msgstr ""
 
