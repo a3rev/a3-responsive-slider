@@ -81,7 +81,14 @@ jQuery(document).ready(function() {
 				text: 'Add to Slider',
 			},
 			states : [
-				new wp.media.controller.Library({
+				// A slide starts on Full Size, not on the size last used in the post editor
+				new ( wp.media.controller.Library.extend({
+					defaultDisplaySettings: function( attachment ) {
+						var settings = wp.media.controller.Library.prototype.defaultDisplaySettings.apply( this, arguments );
+						settings.size = 'full';
+						return settings;
+					}
+				}) )({
 					title: 'Add Slide to a3 Responsive Slider',
 					filterable :	'all',
 					displaySettings: true,

@@ -96,6 +96,9 @@ class Display
 		$dynamic_tall = 'false';
 		if ( $is_slider_tall_dynamic == 1 ) $dynamic_tall = 'container';
 
+		// Images narrower than the slider are enlarged to its width (skin Dimensions > Image Width)
+		$fill_width = ( $is_slider_tall_dynamic == 1 && ! empty( $is_image_fill_width ) );
+
 		$have_image_title = false;
 		$have_image_caption = false;
 
@@ -111,7 +114,7 @@ class Display
 		$lazy_hidden = '<div class="a3-cycle-lazy-hidden lazy-hidden"></div>';
 	}
 	?>
-    <div id="a3-rslider-container-<?php echo $unique_id; ?>" class="a3-rslider-container a3-rslider-<?php echo $slider_template; ?>" slider-id="<?php echo $unique_id; ?>" max-height="<?php echo $max_height; ?>" width-of-max-height="<?php echo $width_of_max_height; ?>" is-responsive="<?php echo $is_slider_responsive; ?>" is-tall-dynamic="<?php echo $is_slider_tall_dynamic; ?>" style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:$z_index !important;"; ?> <?php echo $rslider_custom_style; ?>" >
+    <div id="a3-rslider-container-<?php echo $unique_id; ?>" class="a3-rslider-container a3-rslider-<?php echo $slider_template; ?><?php if ( $fill_width ) echo ' a3-rslider-fill-width'; ?>" slider-id="<?php echo $unique_id; ?>" max-height="<?php echo $max_height; ?>" width-of-max-height="<?php echo $width_of_max_height; ?>" is-responsive="<?php echo $is_slider_responsive; ?>" is-tall-dynamic="<?php echo $is_slider_tall_dynamic; ?>" style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:$z_index !important;"; ?> <?php echo $rslider_custom_style; ?>" >
     	<?php echo $lazy_hidden;?>
     	<div style=" <?php echo $rslider_inline_style; ?>" id="a3-cycle-slideshow-<?php echo $unique_id; ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow <?php if ( $is_slider_tall_dynamic == 1 ) { ?>a3-cycle-slideshow-dynamic-tall<?php } ?>"
         	data-cycle-fx="<?php echo $fx; ?>"
@@ -162,7 +165,7 @@ class Display
 							$first_img = str_replace( $upload_dir[ 'baseurl' ], $upload_dir[ 'basedir' ], $first_img );
 							$_size     = version_compare( get_bloginfo( 'version' ), '5.7', '>=' ) ? wp_getimagesize( $first_img ) : @getimagesize( $first_img );
 						?>
-			        	<div class="cycle-sentinel"><img class="cycle-sentinel" style="width:<?php echo $_size[0]; ?>px; max-height:<?php echo $_size[1]; ?>px;" src="<?php echo esc_url( $item->img_url ); ?>"></div>
+			        	<div class="cycle-sentinel"><img class="cycle-sentinel" style="<?php if ( ! $fill_width ) { ?>width:<?php echo (int) $_size[0]; ?>px; max-height:<?php echo (int) $_size[1]; ?>px;<?php } elseif ( ! empty( $_size[0] ) && ! empty( $_size[1] ) ) { ?>aspect-ratio:<?php echo (int) $_size[0]; ?>/<?php echo (int) $_size[1]; ?>;<?php } ?>" src="<?php echo esc_url( $item->img_url ); ?>"></div>
 						<?php break; ?>
 					<?php } ?>
 				<?php } ?>
