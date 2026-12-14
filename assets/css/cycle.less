@@ -22,6 +22,14 @@
     .a3-cycle-slideshow-dynamic-tall>img.cycle-slide {
         max-height:inherit;
     }
+    &.a3-rslider-fill-width {
+        .a3-cycle-slideshow-dynamic-tall>img.cycle-slide,
+        img.cycle-sentinel {
+            width:@width1 !important;
+            max-height:none !important;
+            height:auto;
+        }
+    }
     &:hover {
         .a3-cycle-controls,
         .a3-cycle-pauseplay {

@@ -79,6 +79,8 @@ class Functions
 				$transition_attributes .= 'data-cycle-tile-count='.$slider_settings['data-cycle-tile-count']. " \n";
 				$transition_attributes .= 'data-cycle-tile-delay='.$slider_settings['data-cycle-tile-delay']. " \n";
 				$transition_attributes .= 'data-cycle-tile-vertical='.$slider_settings['data-cycle-tile-vertical']. " \n";
+				// Tile Blind: the strips open and close at a steady rate, so each is a thin line for far less of the change
+				if ( $slider_transition_effect == 'tileBlind' ) $transition_attributes .= 'data-cycle-easing=linear' . " \n";
 			} else {
 				$fx = $slider_transition_effect;
 			}

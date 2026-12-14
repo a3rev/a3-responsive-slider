@@ -272,6 +272,21 @@ class Template_2_Dimensions extends FrameWork\Admin_UI
 				'default'	=> 250,
 				'css'		=> 'width:40px;',
 			),
+
+			array(
+                'type' 		=> 'heading',
+           	),
+			array(  
+				'name' 		=> __( 'Image Width', 'a3-responsive-slider' ),
+				'desc'		=> __( 'Fill Slider enlarges an image that is narrower than the slider so that it fills the slider width. Applies when Tall Type is Dynamic.', 'a3-responsive-slider' ),
+				'id' 		=> 'is_image_fill_width',
+				'type' 		=> 'switcher_checkbox',
+				'default'	=> 0,
+				'checked_value'		=> 1,
+				'unchecked_value'	=> 0,
+				'checked_label'		=> __( 'Fill Slider', 'a3-responsive-slider' ),
+				'unchecked_label' 	=> __( 'Natural', 'a3-responsive-slider' ),	
+			),
 			
         ));
 	}
