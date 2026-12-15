@@ -1,5 +1,15 @@
 (function($) {
 $(function(){
+	$(document).on( 'click', '.a3-rslider-image-url', function() {
+		var link = $(this).attr( 'data-a3-rslider-link' );
+		if ( ! link ) return;
+		if ( '_blank' === $(this).attr( 'data-a3-rslider-target' ) ) {
+			window.open( link, '_blank' );
+		} else {
+			window.location = link;
+		}
+	});
+
 	$( '.a3-cycle-slideshow' ).on( 'cycle-before', function( event, optionHash, outgoingSlideEl, incomingSlideEl, forwardFlag ) {
 		$( outgoingSlideEl ).find('iframe').each( function(){
 			origin_src = $(this).attr( 'origin_src' );

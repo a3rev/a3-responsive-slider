@@ -3,7 +3,7 @@ Contributors: a3rev, mrnugyencongtuan, a3rev Software
 Tags: responsive slider, wordpress image slider, responsive image slider, image gallery
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 2.3.8
+Stable tag: 2.3.9
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -164,6 +164,14 @@ The manual installation method involves down loading our plugin and uploading it
 
 
 == Changelog ==
+
+= 2.3.9 - 2026/12/14 =
+* Security - Slide titles, captions, links and slider settings are escaped everywhere the slider is output
+* Security - Saving, duplicating and previewing a slider now check that the user is allowed to do that for that slider
+* Security - The size of a slide image is now read only from the uploads folder or from a public web address
+* Fix - Tile transitions: the Tile Delay setting now takes effect. Each step is a tenth of a second, and the default of 1 runs exactly as before
+* Fix - Tile transitions: the tiles are now cut from the photo itself, so a photo smaller or larger than the slider is divided evenly
+* Tweak - Tile and Shuffle transitions no longer use a jQuery function that jQuery has deprecated
 
 = 2.3.8 - 2026/12/14 =
 * Feature - Slider Skins > Dimensions > Image Width: new Fill Slider option enlarges an image that is narrower than the slider so that it fills the slider width, for sliders with Dynamic height. The default is Natural, so existing sliders do not change

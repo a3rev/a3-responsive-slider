@@ -10,12 +10,15 @@ class Preview
 	
 	public static function a3_slider_preview() {
 		check_ajax_referer( 'a3-slider-preview', 'security' );
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			wp_die( -1, 403 );
+		}
 		$request = $_REQUEST;
 		//var_dump( $request );
 		
 		$slider_html = '';
 		if ( isset( $request['view'] ) && $request['view'] == 'list' ) {
-			if ( isset( $request['slider_id'] ) ) {
+			if ( isset( $request['slider_id'] ) && 'a3_slider' === get_post_type( absint( $request['slider_id'] ) ) && current_user_can( 'read_post', absint( $request['slider_id'] ) ) ) {
 				$slider_html = Display::a3_responsive_slider( absint( $request['slider_id'] ) );
 			}
 		} else {

@@ -34,6 +34,12 @@ class Slider_Edit
 				die( __( 'Security check' ) );
 			}
 
+			// The slider being saved must be a slider that this user is allowed to edit
+			$post_ID = isset( $_POST['post_ID'] ) ? absint( $_POST['post_ID'] ) : 0;
+			if ( $post_ID > 0 && ( 'a3_slider' !== get_post_type( $post_ID ) || ! current_user_can( 'edit_post', $post_ID ) ) ) {
+				die( __( 'Security check' ) );
+			}
+
 			if ( is_array( $_POST['slider_settings'] ) ) {
 				$slider_settings = array_map( 'sanitize_text_field', $_POST['slider_settings'] );
 			} else {
@@ -58,7 +64,7 @@ class Slider_Edit
 				'post_name'		=> sanitize_title( $slider_name ),
 				'post_type'		=> 'a3_slider',
 			);
-			if ( isset( $_POST['auto_draft'] ) && $_POST['auto_draft'] == 1 ) $post_data['post_status'] = 'publish';
+			if ( isset( $_POST['auto_draft'] ) && $_POST['auto_draft'] == 1 ) $post_data['post_status'] = current_user_can( 'publish_posts' ) ? 'publish' : 'draft';
 			
 			if ( isset( $_POST['post_ID'] ) ) {
 				$slider_id = absint( $_POST['post_ID'] );
@@ -877,7 +883,7 @@ the <a href="%s" target="_blank">Pro Version Free Trail</a> to activate 2nd Slid
                                                         type="text"
                                                         value="<?php if ( $slider !== false && isset( $slider_settings['data-cycle-tile-delay'] ) ) echo esc_attr( $slider_settings['data-cycle-tile-delay'] ); else echo 1; ?>"
                                                         class="a3rev-ui-slider"
-                                                        /> <span style="margin-left:5px;" class="description"><?php esc_html_e( 'The number of seconds to delay each individual tile transition.', 'a3-responsive-slider' ); ?></span>
+                                                        /> <span style="margin-left:5px;" class="description"><?php esc_html_e( 'The delay before each next tile starts, in tenths of a second.', 'a3-responsive-slider' ); ?></span>
                                                 </div>
                                             </div>
                                     	</td>
@@ -988,7 +994,7 @@ the <a href="%s" target="_blank">Pro Version Free Trail</a> to activate 2nd Slid
 						$('.slider_preview').on('click', function(){
 							var ajax_url = "<?php echo admin_url( 'admin-ajax.php', 'relative' ); ?>";
 							var form_data = $('form#post').serialize();
-							tb_show( $('form#post').find('#slider_name').val() + ' - <?php _e( 'Slider Preview', 'a3-responsive-slider' ); ?>', ajax_url+'?KeepThis=true&'+form_data+'&action=a3_slider_preview&security=<?php echo $a3_slider_preview; ?>&height=500');
+							tb_show( $('<div>').text( $('form#post').find('#slider_name').val() ).html() + ' - <?php _e( 'Slider Preview', 'a3-responsive-slider' ); ?>', ajax_url+'?KeepThis=true&'+form_data+'&action=a3_slider_preview&security=<?php echo $a3_slider_preview; ?>&height=500');
 							return false;
 						});
 					});

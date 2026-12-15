@@ -72,13 +72,14 @@ class Functions
 			}
 			
 			if ( $slider_transition_effect == 'shuffle' ) {
-				if ( $slider_settings['data-cycle-shuffle-left'] > 1 ) $transition_attributes .= 'data-cycle-shuffle-left='.$slider_settings['data-cycle-shuffle-left'] . " \n";
-				if ( $slider_settings['data-cycle-shuffle-right'] > 1 ) $transition_attributes .= 'data-cycle-shuffle-right='.$slider_settings['data-cycle-shuffle-right']. " \n";
-				$transition_attributes .= 'data-cycle-shuffle-top='.$slider_settings['data-cycle-shuffle-top']. " \n";
+				if ( $slider_settings['data-cycle-shuffle-left'] > 1 ) $transition_attributes .= 'data-cycle-shuffle-left="'. esc_attr( $slider_settings['data-cycle-shuffle-left'] ) .'"' . " \n";
+				if ( $slider_settings['data-cycle-shuffle-right'] > 1 ) $transition_attributes .= 'data-cycle-shuffle-right="'. esc_attr( $slider_settings['data-cycle-shuffle-right'] ) .'"' . " \n";
+				$transition_attributes .= 'data-cycle-shuffle-top="'. esc_attr( $slider_settings['data-cycle-shuffle-top'] ) .'"' . " \n";
 			} elseif ( $slider_transition_effect == 'tileSlide' || $slider_transition_effect == 'tileBlind'  ) {
-				$transition_attributes .= 'data-cycle-tile-count='.$slider_settings['data-cycle-tile-count']. " \n";
-				$transition_attributes .= 'data-cycle-tile-delay='.$slider_settings['data-cycle-tile-delay']. " \n";
-				$transition_attributes .= 'data-cycle-tile-vertical='.$slider_settings['data-cycle-tile-vertical']. " \n";
+				$transition_attributes .= 'data-cycle-tile-count="'. esc_attr( $slider_settings['data-cycle-tile-count'] ) .'"' . " \n";
+				// Tile Delay 1 to 10 is tenths of a second; the script takes milliseconds
+				$transition_attributes .= 'data-cycle-tile-delay='. ( absint( $slider_settings['data-cycle-tile-delay'] ) * 100 ) . " \n";
+				$transition_attributes .= 'data-cycle-tile-vertical="'. esc_attr( $slider_settings['data-cycle-tile-vertical'] ) .'"' . " \n";
 				// Tile Blind: the strips open and close at a steady rate, so each is a thin line for far less of the change
 				if ( $slider_transition_effect == 'tileBlind' ) $transition_attributes .= 'data-cycle-easing=linear' . " \n";
 			} else {
@@ -106,7 +107,7 @@ class Functions
 		
 		$transition_effect = self::get_slider_transition( $transition_random, $slider_settings );
 		
-		$transition_ouput = ' data-cycle-fx="'.$transition_effect['fx'].'" '.$transition_effect['transition_attributes'].' ';
+		$transition_ouput = ' data-cycle-fx="'. esc_attr( $transition_effect['fx'] ) .'" '.$transition_effect['transition_attributes'].' ';
 		
 		return $transition_ouput;
 		
@@ -124,7 +125,7 @@ class Functions
 		
 		$youtube_url = 'https://www.youtube.com/embed/' . trim( $youtube_code ) . '?version=3&hl=en_US&rel=0&enablejsapi=1&controls=1&modestbranding=1&autohide=1&wmode=opaque';
 		
-		$youtube_iframe = '<div class="video_ojbect_container"><div class="a3-cycle-video-prev"></div><div class="a3-cycle-video-next"></div><iframe class="'. $exclude_lazyload .' video_ojbect" width="640" height="320" src="'. esc_url($youtube_url.'&autoplay='.$autoplay ).'" data-autoplay="'.$autoplay.'" origin_src="'. esc_url( $youtube_url ).'" frameborder="0" allowfullscreen></iframe></div>';
+		$youtube_iframe = '<div class="video_ojbect_container"><div class="a3-cycle-video-prev"></div><div class="a3-cycle-video-next"></div><iframe class="'. esc_attr( $exclude_lazyload ) .' video_ojbect" width="640" height="320" src="'. esc_url($youtube_url.'&autoplay='.$autoplay ).'" data-autoplay="'. esc_attr( $autoplay ) .'" origin_src="'. esc_url( $youtube_url ).'" frameborder="0" allowfullscreen></iframe></div>';
 		
 		return $youtube_iframe;
 	}
@@ -172,6 +173,33 @@ class Functions
 		return 	$sPage;	
 	}
 	
+	/**
+	 * Caption HTML for a slide attribute, to be passed through esc_attr().
+	 * The slider script reads the attribute and writes it into the page as HTML, so every
+	 * ampersand is encoded first and the browser's attribute decode returns the string exactly as built.
+	 * Encoded as &#038;, which esc_attr() leaves as it is on every supported WordPress version.
+	 */
+	public static function caption_attr( $html ) {
+		return str_replace( '&', '&#038;', $html );
+	}
+
+	/**
+	 * Size of a slide image, read only from this site's uploads folder or from a public http(s) address.
+	 */
+	public static function get_image_size( $img_url ) {
+		if ( false === stristr( $img_url, 'http' ) ) {
+			$img_url = is_ssl() ? str_replace( '//', 'https://', $img_url ) : str_replace( '//', 'http://', $img_url );
+		}
+		$upload_dir = wp_upload_dir();
+		$img_path   = str_replace( $upload_dir['baseurl'], $upload_dir['basedir'], $img_url );
+		if ( $img_path !== $img_url ) {
+			$img_path = realpath( $img_path );
+			$base_dir = realpath( $upload_dir['basedir'] );
+			return $img_path && $base_dir && 0 === strpos( $img_path, $base_dir . DIRECTORY_SEPARATOR ) ? wp_getimagesize( $img_path ) : false;
+		}
+		return wp_http_validate_url( $img_url ) ? wp_getimagesize( $img_url ) : false;
+	}
+
 	public static function limit_words( $str, $len, $more ) {
 	   if ($str=="" || $str==NULL) return $str;
 	   if (is_array($str)) return $str;

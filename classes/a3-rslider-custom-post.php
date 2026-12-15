@@ -297,7 +297,7 @@ class Custom_Post
 			if ( ! empty( $slider_id ) ) {
 				$a3_slider_preview = wp_create_nonce("a3-slider-preview");
 				$additional_action = array(
-					'a3_slider_preview' => '<a class="preview-data thickbox" href="' . admin_url( 'admin-ajax.php', 'relative' ) . '?KeepThis=true&view=list&slider_id=' . $slider_id . '&action=a3_slider_preview&security=' . $a3_slider_preview . '&height=500" title="' . $post->post_title . ' - ' .esc_attr( __( 'Slider Preview', 'a3-responsive-slider' ) ) . '">' . __( 'Preview', 'a3-responsive-slider' ) . '</a>'
+					'a3_slider_preview' => '<a class="preview-data thickbox" href="' . admin_url( 'admin-ajax.php', 'relative' ) . '?KeepThis=true&view=list&slider_id=' . $slider_id . '&action=a3_slider_preview&security=' . $a3_slider_preview . '&height=500" name="' . esc_attr( Functions::caption_attr( esc_html( $post->post_title ) ) ) . ' - ' .esc_attr( __( 'Slider Preview', 'a3-responsive-slider' ) ) . '">' . __( 'Preview', 'a3-responsive-slider' ) . '</a>'
 					);
 				$actions = array_merge( $additional_action, $actions );
 			}

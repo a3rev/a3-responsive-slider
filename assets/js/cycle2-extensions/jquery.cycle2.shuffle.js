@@ -30,7 +30,7 @@ $.fn.cycle.transitions.shuffle = {
         // transition slide in 3 steps: move, re-zindex, move
         $( element )
             .animate( props1, speed, opts.easeIn || opts.easing )
-            .queue( 'fx', $.proxy(reIndex, this))
+            .queue( 'fx', reIndex.bind( this ))
             .animate( props2, speed, opts.easeOut || opts.easing, callback );
 
         function reIndex(nextFn) {

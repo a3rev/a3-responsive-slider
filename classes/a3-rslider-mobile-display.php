@@ -50,12 +50,12 @@ class Mobile_Display
 			$lazy_hidden      = '<div class="a3-cycle-lazy-hidden lazy-hidden"></div>';
 		}
 	?>
-    <div class="a3-slider-card-container-mobile a3-slider-card-container-basic-mobile-skin " style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:$z_index !important;"; ?>">
+    <div class="a3-slider-card-container-mobile a3-slider-card-container-basic-mobile-skin " style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:" . esc_attr( $z_index ) . " !important;"; ?>">
 
-    <div id="a3-rslider-container-<?php echo $unique_id; ?>" class="a3-rslider-container a3-rslider-<?php echo $slider_template; ?>" slider-id="<?php echo $unique_id; ?>" is-responsive="1" is-tall-dynamic="0" >
+    <div id="a3-rslider-container-<?php echo absint( $unique_id ); ?>" class="a3-rslider-container a3-rslider-<?php echo esc_attr( $slider_template ); ?>" slider-id="<?php echo absint( $unique_id ); ?>" is-responsive="1" is-tall-dynamic="0" >
     	<?php echo $lazy_hidden;?>
-    	<div style="height:150px" id="a3-cycle-slideshow-<?php echo $unique_id; ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow"
-        	data-cycle-fx="<?php echo $fx; ?>"
+    	<div style="height:150px" id="a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow"
+        	data-cycle-fx="<?php echo esc_attr( $fx ); ?>"
             data-cycle-paused=true
             data-cycle-auto-height=container
 
@@ -71,20 +71,14 @@ class Mobile_Display
 
             <?php if ( 1 == $is_enable_progressive ) { ?>
             data-enable-progressive="1"
-            data-cycle-progressive="#a3-slider-progressive-<?php echo $unique_id; ?>"
+            data-cycle-progressive="#a3-slider-progressive-<?php echo absint( $unique_id ); ?>"
             <?php } ?>
         >
 
-			<?php $upload_dir = wp_upload_dir(); ?>
 			<?php foreach ( $slide_items as $item ) { ?>
 				<?php if ( $item->is_video != 1 ) { ?>
 					<?php
-						$first_img = $item->img_url;
-						if ( false === stristr( $first_img, 'http' ) ) {
-							$first_img = is_ssl() ? str_replace( '//', 'https://', $first_img ) : str_replace( '//', 'http://', $first_img ) ;
-						}
-						$first_img = str_replace( $upload_dir[ 'baseurl' ], $upload_dir[ 'basedir' ], $first_img );
-						$_size     = version_compare( get_bloginfo( 'version' ), '5.7', '>=' ) ? wp_getimagesize( $first_img ) : @getimagesize( $first_img );
+						$_size = Functions::get_image_size( $item->img_url );
 					?>
 					<div class="cycle-sentinel"><img class="cycle-sentinel" style="width:<?php echo $_size[0]; ?>px; max-height:<?php echo $_size[1]; ?>px;" src="<?php echo esc_url( $item->img_url ); ?>"></div>
 					<?php break; ?>
@@ -122,34 +116,30 @@ class Mobile_Display
 					if ( trim( $item->img_link ) != '' ) {
 						if ( stristr( $item->img_link, 'http' ) === FALSE && stristr( $item->img_link, 'https' ) === FALSE )
 							$item->img_link = 'http://' . $item->img_link;
-						$img_title = '<div class="cycle-title"><a target="'.$open_type.'" href="'. trim( $item->img_link ) .'">'. trim( stripslashes( $item->img_title ) ) .'</a></div>';
+						$img_title = '<div class="cycle-title"><a target="'. esc_attr( $open_type ) .'" href="'. esc_url( trim( $item->img_link ) ) .'">'. esc_html( trim( stripslashes( $item->img_title ) ) ) .'</a></div>';
 					} else {
-						$img_title = '<div class="cycle-title">'.trim( stripslashes( $item->img_title ) ).'</div>';
+						$img_title = '<div class="cycle-title">'. esc_html( trim( stripslashes( $item->img_title ) ) ) .'</div>';
 					}
 				}
 
 				$img_description = '';
 				if ( trim( $item->img_description ) != '' ) {
 					$have_caption = true;
-					$img_description = '<div class="cycle-description">' . Functions::limit_words( stripslashes( $item->img_description ), $caption_lenght, '...' ) . '</div>';
+					$img_description = '<div class="cycle-description">' . esc_html( Functions::limit_words( stripslashes( $item->img_description ), $caption_lenght, '...' ) ) . '</div>';
 				}
 
 				$image_click = '';
             	if ( trim( $item->img_link ) != '' ) {
-            		if ( 1 == $item->open_newtab ) {
-						$image_click = ' onclick="window.open(\''.esc_attr( trim( $item->img_link ) ).'\', \'_blank\');" ';
-					} else {
-						$image_click = ' onclick="window.location=\''.esc_attr( trim( $item->img_link ) ).'\';" ';
-					}
+            		$image_click = ' data-a3-rslider-link="' . esc_url( trim( $item->img_link ) ) . '" data-a3-rslider-target="' . esc_attr( $open_type ) . '" ';
 				}
 		?>
-                <img class="a3-rslider-image <?php echo $exclude_lazyload; ?> <?php if ( trim( $item->img_link ) != '' ) { echo 'a3-rslider-image-url'; } ?>" <?php echo $image_click; ?> src="<?php echo esc_url( $item->img_url ); ?>" title="" alt="<?php echo trim( stripslashes( $item->img_alt) ); ?>" style="position:absolute; visibility:hidden; top:0; left:0;" />
+                <img class="a3-rslider-image <?php echo $exclude_lazyload; ?> <?php if ( trim( $item->img_link ) != '' ) { echo 'a3-rslider-image-url'; } ?>" <?php echo $image_click; ?> src="<?php echo esc_url( $item->img_url ); ?>" title="" alt="<?php echo esc_attr( trim( stripslashes( $item->img_alt ) ) ); ?>" style="position:absolute; visibility:hidden; top:0; left:0;" />
 
             <?php
             	if ( 1 == $is_enable_progressive && $total_item > 0 && ! $add_progressive_tag ) {
 					$add_progressive_tag = true;
 					$exclude_lazyload = 'a3-notlazy';
-					echo '<script id="a3-slider-progressive-'.$unique_id.'" type="text/cycle" data-cycle-split="---">';
+					echo '<script id="a3-slider-progressive-'. absint( $unique_id ) .'" type="text/cycle" data-cycle-split="---">';
 				}
             ?>
 

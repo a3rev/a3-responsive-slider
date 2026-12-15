@@ -114,15 +114,15 @@ class Display
 		$lazy_hidden = '<div class="a3-cycle-lazy-hidden lazy-hidden"></div>';
 	}
 	?>
-    <div id="a3-rslider-container-<?php echo $unique_id; ?>" class="a3-rslider-container a3-rslider-<?php echo $slider_template; ?><?php if ( $fill_width ) echo ' a3-rslider-fill-width'; ?>" slider-id="<?php echo $unique_id; ?>" max-height="<?php echo $max_height; ?>" width-of-max-height="<?php echo $width_of_max_height; ?>" is-responsive="<?php echo $is_slider_responsive; ?>" is-tall-dynamic="<?php echo $is_slider_tall_dynamic; ?>" style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:$z_index !important;"; ?> <?php echo $rslider_custom_style; ?>" >
+    <div id="a3-rslider-container-<?php echo absint( $unique_id ); ?>" class="a3-rslider-container a3-rslider-<?php echo esc_attr( $slider_template ); ?><?php if ( $fill_width ) echo ' a3-rslider-fill-width'; ?>" slider-id="<?php echo absint( $unique_id ); ?>" max-height="<?php echo absint( $max_height ); ?>" width-of-max-height="<?php echo absint( $width_of_max_height ); ?>" is-responsive="<?php echo esc_attr( $is_slider_responsive ); ?>" is-tall-dynamic="<?php echo esc_attr( $is_slider_tall_dynamic ); ?>" style="<?php if ( '' !== trim( $z_index ) ) echo "z-index:" . esc_attr( $z_index ) . " !important;"; ?> <?php echo esc_attr( $rslider_custom_style ); ?>" >
     	<?php echo $lazy_hidden;?>
-    	<div style=" <?php echo $rslider_inline_style; ?>" id="a3-cycle-slideshow-<?php echo $unique_id; ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow <?php if ( $is_slider_tall_dynamic == 1 ) { ?>a3-cycle-slideshow-dynamic-tall<?php } ?>"
-        	data-cycle-fx="<?php echo $fx; ?>"
+    	<div style=" <?php echo esc_attr( $rslider_inline_style ); ?>" id="a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow <?php if ( $is_slider_tall_dynamic == 1 ) { ?>a3-cycle-slideshow-dynamic-tall<?php } ?>"
+        	data-cycle-fx="<?php echo esc_attr( $fx ); ?>"
             <?php echo $transition_attributes; ?>
 
-        	data-cycle-timeout=<?php echo $timeout; ?>
-            data-cycle-speed=<?php echo $speed; ?>
-            data-cycle-delay=<?php echo $delay; ?>
+        	data-cycle-timeout="<?php echo absint( $timeout ); ?>"
+            data-cycle-speed="<?php echo absint( $speed ); ?>"
+            data-cycle-delay="<?php echo absint( $delay ); ?>"
             data-cycle-swipe=true
 
             data-cycle-prev="> .a3-cycle-controls .cycle-prev"
@@ -132,38 +132,32 @@ class Display
             <?php if ( 0 == $is_slider_tall_dynamic ) { ?>
             data-cycle-center-vert=true
             <?php  } ?>
-            data-cycle-auto-height=<?php echo $dynamic_tall; ?>
+            data-cycle-auto-height="<?php echo esc_attr( $dynamic_tall ); ?>"
     		data-cycle-center-horz=true
 
-            data-cycle-caption="<?php echo $caption_class; ?>"
+            data-cycle-caption="<?php echo esc_attr( $caption_class ); ?>"
             data-cycle-caption-template="{{name}}"
             data-cycle-caption-plugin="caption2"
-            data-cycle-caption-fx-out="<?php echo $caption_fx_out; ?>"
-            data-cycle-caption-fx-in="<?php echo $caption_fx_in; ?>"
+            data-cycle-caption-fx-out="<?php echo esc_attr( $caption_fx_out ); ?>"
+            data-cycle-caption-fx-in="<?php echo esc_attr( $caption_fx_in ); ?>"
 
-            data-cycle-overlay="<?php echo $overlay_class; ?>"
-			data-cycle-overlay-fx-out="<?php echo $caption_fx_out; ?>"
-			data-cycle-overlay-fx-in="<?php echo $caption_fx_in; ?>"
+            data-cycle-overlay="<?php echo esc_attr( $overlay_class ); ?>"
+			data-cycle-overlay-fx-out="<?php echo esc_attr( $caption_fx_out ); ?>"
+			data-cycle-overlay-fx-in="<?php echo esc_attr( $caption_fx_in ); ?>"
 
             data-cycle-loader=true
 
             <?php if ( 1 == $is_enable_progressive ) { ?>
             data-enable-progressive="1"
-            data-cycle-progressive="#a3-slider-progressive-<?php echo $unique_id; ?>"
+            data-cycle-progressive="#a3-slider-progressive-<?php echo absint( $unique_id ); ?>"
             <?php } ?>
         >
 
 			<?php if ( $is_slider_tall_dynamic == 1 ) { ?>
-				<?php $upload_dir = wp_upload_dir(); ?>
 				<?php foreach ( $slide_items as $item ) { ?>
 	        		<?php if ( $item->is_video != 1 ) { ?>
 						<?php
-							$first_img = $item->img_url;
-							if ( false === stristr( $first_img, 'http' ) ) {
-								$first_img = is_ssl() ? str_replace( '//', 'https://', $first_img ) : str_replace( '//', 'http://', $first_img ) ;
-							}
-							$first_img = str_replace( $upload_dir[ 'baseurl' ], $upload_dir[ 'basedir' ], $first_img );
-							$_size     = version_compare( get_bloginfo( 'version' ), '5.7', '>=' ) ? wp_getimagesize( $first_img ) : @getimagesize( $first_img );
+							$_size = Functions::get_image_size( $item->img_url );
 						?>
 			        	<div class="cycle-sentinel"><img class="cycle-sentinel" style="<?php if ( ! $fill_width ) { ?>width:<?php echo (int) $_size[0]; ?>px; max-height:<?php echo (int) $_size[1]; ?>px;<?php } elseif ( ! empty( $_size[0] ) && ! empty( $_size[1] ) ) { ?>aspect-ratio:<?php echo (int) $_size[0]; ?>/<?php echo (int) $_size[1]; ?>;<?php } ?>" src="<?php echo esc_url( $item->img_url ); ?>"></div>
 						<?php break; ?>
@@ -177,8 +171,8 @@ class Display
             </div>
 
             <div class="a3-cycle-pauseplay">
-                <span class="cycle-pause-control"><span class="cycle-pause" data-cycle-cmd="pause" data-cycle-context="#a3-cycle-slideshow-<?php echo $unique_id; ?>" onclick="return false;" style=" <?php if ( $is_auto_start == 0 ) { echo 'display:none'; } ?>"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M48 64C21.5 64 0 85.5 0 112V400c0 26.5 21.5 48 48 48H80c26.5 0 48-21.5 48-48V112c0-26.5-21.5-48-48-48H48zm192 0c-26.5 0-48 21.5-48 48V400c0 26.5 21.5 48 48 48h32c26.5 0 48-21.5 48-48V112c0-26.5-21.5-48-48-48H240z"/></svg></span></span>
-                <span class="cycle-play-control"><span class="cycle-play" data-cycle-cmd="resume" data-cycle-context="#a3-cycle-slideshow-<?php echo $unique_id; ?>" onclick="return false;" style=" <?php if ( $is_auto_start != 0 ) { echo 'display:none'; } ?>"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></span>
+                <span class="cycle-pause-control"><span class="cycle-pause" data-cycle-cmd="pause" data-cycle-context="#a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" onclick="return false;" style=" <?php if ( $is_auto_start == 0 ) { echo 'display:none'; } ?>"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M48 64C21.5 64 0 85.5 0 112V400c0 26.5 21.5 48 48 48H80c26.5 0 48-21.5 48-48V112c0-26.5-21.5-48-48-48H48zm192 0c-26.5 0-48 21.5-48 48V400c0 26.5 21.5 48 48 48h32c26.5 0 48-21.5 48-48V112c0-26.5-21.5-48-48-48H240z"/></svg></span></span>
+                <span class="cycle-play-control"><span class="cycle-play" data-cycle-cmd="resume" data-cycle-context="#a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" onclick="return false;" style=" <?php if ( $is_auto_start != 0 ) { echo 'display:none'; } ?>"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></span>
             </div>
 
             <?php
@@ -218,9 +212,9 @@ class Display
 					if ( trim( $item->img_link ) != '' ) {
 						if ( stristr( $item->img_link, 'http' ) === FALSE && stristr( $item->img_link, 'https' ) === FALSE )
 							$item->img_link = 'http://' . $item->img_link;
-						$img_title = '<div class="cycle-caption-text"><a target="'.$open_type.'" href="'. trim( $item->img_link ) .'">'. trim( stripslashes( $item->img_title ) ) .'</a></div>';
+						$img_title = '<div class="cycle-caption-text"><a target="'. esc_attr( $open_type ) .'" href="'. esc_url( trim( $item->img_link ) ) .'">'. esc_html( trim( stripslashes( $item->img_title ) ) ) .'</a></div>';
 					} else {
-						$img_title = '<div class="cycle-caption-text">'.trim( stripslashes( $item->img_title ) ).'</div>';
+						$img_title = '<div class="cycle-caption-text">'. esc_html( trim( stripslashes( $item->img_title ) ) ) .'</div>';
 					}
 				}
 
@@ -233,17 +227,17 @@ class Display
 						$read_more_text = $readmore_bt_text;
 					}
 					$read_more_class = 'a3-rslider-read-more '. $read_more_class ;
-					$read_more = esc_attr( '<a target="'.$open_type.'" class="'.$read_more_class.'" href="'. trim( $item->img_link ). '">' . $read_more_text . '</a>' );
+					$read_more = '<a target="'. esc_attr( $open_type ) .'" class="'. esc_attr( $read_more_class ) .'" href="'. esc_url( trim( $item->img_link ) ). '">' . wp_kses_post( $read_more_text ) . '</a>';
 				}
 
 				$img_description = '';
 				if ( trim( $item->img_description ) != '' ) {
 					$have_image_caption = true;
-					$img_description = '<div class="cycle-description">' . Functions::limit_words( stripslashes( $item->img_description ), $caption_lenght, '...' ) . ' '. $read_more . '</div>';
+					$img_description = '<div class="cycle-description">' . esc_html( Functions::limit_words( stripslashes( $item->img_description ), $caption_lenght, '...' ) ) . ' '. $read_more . '</div>';
 				}
 		?>
 
-        	<img class="a3-rslider-image <?php echo $exclude_lazyload; ?> <?php if ( trim( $item->img_link ) != '' ) { echo 'a3-rslider-image-url'; } ?>" src="<?php echo esc_url( $item->img_url ); ?>" name="<?php echo esc_attr( $img_title ); ?>" title="" data-cycle-desc="<?php echo esc_attr( $img_description ); ?>" alt="<?php echo esc_attr( trim( stripslashes( $item->img_alt ) ) ); ?>"
+        	<img class="a3-rslider-image <?php echo $exclude_lazyload; ?> <?php if ( trim( $item->img_link ) != '' ) { echo 'a3-rslider-image-url'; } ?>" src="<?php echo esc_url( $item->img_url ); ?>" name="<?php echo esc_attr( Functions::caption_attr( $img_title ) ); ?>" title="" data-cycle-desc="<?php echo esc_attr( Functions::caption_attr( $img_description ) ); ?>" alt="<?php echo esc_attr( trim( stripslashes( $item->img_alt ) ) ); ?>"
             style="position:absolute; visibility:hidden; top:0; left:0;"
             <?php
 				if ( $fx == 'random' ) {
@@ -251,11 +245,7 @@ class Display
 				}
 
 				if ( trim( $item->img_link ) != '' ) {
-					if ( 1 == $item->open_newtab ) {
-						echo ' onclick="window.open(\''.esc_attr( trim( $item->img_link ) ).'\', \'_blank\');" ';
-					} else {
-						echo ' onclick="window.location=\''.esc_attr( trim( $item->img_link ) ).'\';" ';
-					}
+					echo ' data-a3-rslider-link="' . esc_url( trim( $item->img_link ) ) . '" data-a3-rslider-target="' . esc_attr( $open_type ) . '" ';
 				}
 			?>
             />
@@ -264,7 +254,7 @@ class Display
             	if ( 1 == $is_enable_progressive && $total_item > 0 && ! $add_progressive_tag ) {
 					$add_progressive_tag = true;
 					$exclude_lazyload = 'a3-notlazy';
-					echo '<script id="a3-slider-progressive-'.$unique_id.'" type="text/cycle" data-cycle-split="---">';
+					echo '<script id="a3-slider-progressive-'. absint( $unique_id ) .'" type="text/cycle" data-cycle-split="---">';
 				}
             ?>
 
@@ -282,8 +272,8 @@ class Display
     	if ( $total_item < 2 ) {
     ?>
 	<style type="text/css">
-	#a3-rslider-container-<?php echo $unique_id; ?> .a3-cycle-controls,
-	#a3-rslider-container-<?php echo $unique_id; ?> .cycle-pager-container {
+	#a3-rslider-container-<?php echo absint( $unique_id ); ?> .a3-cycle-controls,
+	#a3-rslider-container-<?php echo absint( $unique_id ); ?> .cycle-pager-container {
 		display: none !important;
 	}
 	</style>
