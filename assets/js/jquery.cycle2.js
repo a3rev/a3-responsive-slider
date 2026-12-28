@@ -1401,7 +1401,7 @@ $(document).on( 'cycle-pre-initialize', function( e, opts ) {
         slides = opts.progressive( opts );
     }
     else if ( type == 'string' ) {
-        scriptEl = $( opts.progressive );
+        scriptEl = opts.container.find( opts.progressive );
         slides = scriptEl.html().trim();
         if ( !slides )
             return;
