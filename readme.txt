@@ -3,7 +3,7 @@ Contributors: a3rev, mrnugyencongtuan, a3rev Software
 Tags: responsive slider, wordpress image slider, responsive image slider, image gallery
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 2.3.9
+Stable tag: 2.3.10
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -164,6 +164,14 @@ The manual installation method involves down loading our plugin and uploading it
 
 
 == Changelog ==
+
+= 2.3.10 - 2026/12/29 =
+* Fix - The slider script now starts only the sliders the plugin prints. Other elements on the page that use the same class names are left as they are
+* Fix - The slider controls now take only the pause and play commands, which are the ones the plugin's own controls use
+* Fix - Clicking a slide image now opens its link only in sliders the plugin prints, and only for web (http, https), email (mailto) and phone (tel) links
+* Fix - A slider now takes its later slides only from inside the slider itself
+* Tweak - The Cycle2 script now loads with the plugin version, so browsers fetch the updated file after the update
+* Tweak - If your site uses a page cache, clear it after the update. Pages held in the cache show their sliders again once the cache is cleared
 
 = 2.3.9 - 2026/12/14 =
 * Security - Slide titles, captions, links and slider settings are escaped everywhere the slider is output

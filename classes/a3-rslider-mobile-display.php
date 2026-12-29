@@ -54,7 +54,7 @@ class Mobile_Display
 
     <div id="a3-rslider-container-<?php echo absint( $unique_id ); ?>" class="a3-rslider-container a3-rslider-<?php echo esc_attr( $slider_template ); ?>" slider-id="<?php echo absint( $unique_id ); ?>" is-responsive="1" is-tall-dynamic="0" >
     	<?php echo $lazy_hidden;?>
-    	<div style="height:150px" id="a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow"
+    	<div style="height:150px" id="a3-cycle-slideshow-<?php echo absint( $unique_id ); ?>" class="cycle-slideshow<?php echo $lazy_load;?> a3-cycle-slideshow" a3-slider="1"
         	data-cycle-fx="<?php echo esc_attr( $fx ); ?>"
             data-cycle-paused=true
             data-cycle-auto-height=container

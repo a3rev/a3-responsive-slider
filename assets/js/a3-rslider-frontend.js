@@ -39,9 +39,13 @@ $(function(){
 
 	a3_RSlider_Frontend.clickPauseResumEvent();
 
-	$(document).on( 'click', '.a3-rslider-image-url', function() {
+	$(document).on( 'click', '.a3-cycle-slideshow[a3-slider] .a3-rslider-image-url', function() {
 		var link = $(this).attr( 'data-a3-rslider-link' );
+		var a = document.createElement( 'a' );
 		if ( ! link ) return;
+		a.href = link;
+		// open only web, mail and phone links
+		if ( -1 === [ 'http:', 'https:', 'mailto:', 'tel:' ].indexOf( a.protocol ) ) return;
 		if ( '_blank' === $(this).attr( 'data-a3-rslider-target' ) ) {
 			window.open( link, '_blank' );
 		} else {
@@ -78,15 +82,15 @@ $(function(){
 				clearInterval(myVar);
 			}, 700 );
 		}
-		$(".a3-cycle-slideshow img.a3-rslider-image").on('lazyload', function(){
-			$(this).parents('.a3-cycle-slideshow').on( 'cycle-pre-initialize', function( event, opts ) {
+		$(".a3-cycle-slideshow[a3-slider] img.a3-rslider-image").on('lazyload', function(){
+			$(this).parents('.a3-cycle-slideshow[a3-slider]').on( 'cycle-pre-initialize', function( event, opts ) {
 				$(this).parent().addClass('cycle-pre-initialized');
 				removeLazyHidden();
 			});
-			$(this).parents('.a3-cycle-slideshow').cycle();
+			$(this).parents('.a3-cycle-slideshow[a3-slider]').cycle();
 		}).lazyLoadXT();
 	} else if($.fn.lazyLoadXT !== undefined ) {
-		$(".a3-cycle-slideshow img.a3-rslider-image").on('lazyload', function(){
+		$(".a3-cycle-slideshow[a3-slider] img.a3-rslider-image").on('lazyload', function(){
 			var current_cycle_slidershow = $(this).parents('.a3-cycle-slideshow');
 			if ( ! current_cycle_slidershow.hasClass('a3-cycle-reinited') ) {
 				current_cycle_slidershow.cycle('reinit');
